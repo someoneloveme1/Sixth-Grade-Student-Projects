@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>:root{color-scheme:light}body{margin:0}[hidden]{display:none!important}</style>
+<title>مشاريعنا</title>
+<meta name="claude:search" content="Arabic project site with four pages: home, projects, review plan and the exam trainer. The plan page has an exam date picker, a day countdown and a daily checklist saved in the browser. The trainer is an English exam memorization quiz built from a school workbook. Calm study look in blue.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: top nav of four pages, one page visible at a time; cards and checklists in one calm column. */
+:root{--bg:#f1f4f9;--surface:#fff;--fg:#14213a;--muted:#55657f;--line:#d3dbe9;--accent:#2b4bb8;--accent-fg:#fff;--soft:#e4e9f7;--ok:#1d7f4e;
+  --f-ar:"Cairo","Segoe UI",Tahoma,sans-serif;--f-en:"Inter",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1526;--surface:#15213a;--fg:#e8eefb;--muted:#9eafca;--line:#27385a;--accent:#7f9fff;--accent-fg:#0d1526;--soft:#1c2b50;--ok:#5fd69a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1526;--surface:#15213a;--fg:#e8eefb;--muted:#9eafca;--line:#27385a;--accent:#7f9fff;--accent-fg:#0d1526;--soft:#1c2b50;--ok:#5fd69a;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-ar);line-height:1.55;
+  padding-block:20px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:900px;margin:0 auto}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem;margin-inline-end:auto}
+.logo{width:42px;height:42px;border-radius:13px;background:var(--accent);color:var(--accent-fg);display:grid;place-items:center;font-size:1.4rem}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:var(--fg);text-decoration:none;font-weight:700;padding:8px 14px;border-radius:10px;border:2px solid transparent;min-height:20px}
+nav a[aria-current="page"]{background:var(--accent);color:var(--accent-fg)}
+nav a:hover{border-color:var(--line)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+h1{margin:0 0 6px;font-size:2rem;line-height:1.25;text-wrap:balance}
+h2{margin:0 0 10px;font-size:1.3rem}
+.sub{color:var(--muted);margin:0 0 18px}
+.hero{background:var(--accent);color:var(--accent-fg);border-radius:18px;padding:24px;margin-bottom:18px;background-image:radial-gradient(circle at 8% 120%,rgba(255,255,255,.18) 0 70px,transparent 71px),radial-gradient(circle at 96% -20%,rgba(255,255,255,.14) 0 90px,transparent 91px)}
+.hero h1{color:inherit}
+.hero p{margin:0 0 16px;opacity:.92}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 18px;border-radius:10px;font:700 1rem var(--f-ar);text-decoration:none;cursor:pointer;border:2px solid var(--accent);background:var(--accent);color:var(--accent-fg)}
+.hero .btn{background:#fff;color:#1b2f7a;border-color:#fff}
+.hero .btn.alt{background:transparent;color:#fff;border-color:#fff}
+.cd{display:inline-block;background:rgba(255,255,255,.2);border-radius:99px;padding:2px 14px;font-weight:700;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card h3{margin:0;font-size:1.2rem;display:flex;gap:10px;align-items:center}
+.ic{width:40px;height:40px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:1.3rem;flex:none}
+.card p{margin:0;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--soft);border-radius:99px;padding:2px 12px;font-size:.9rem;font-weight:600}
+.card .btn{margin-top:auto}
+.next{border:2px dashed var(--line);border-top:2px dashed var(--line);background:transparent;align-items:center;justify-content:center;text-align:center;color:var(--muted);min-height:180px}
+.plus{font-size:2.4rem;line-height:1;color:var(--accent)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:16px}
+.dt{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input[type=date]{font:600 1rem var(--f-en);padding:10px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--fg);min-height:44px}
+.day{border-inline-start:5px solid var(--accent);padding-inline-start:14px;margin-bottom:16px}
+.day h3{margin:0 0 6px;font-size:1.1rem}
+.day.last{border-color:var(--ok)}
+.task{display:flex;gap:10px;align-items:flex-start;padding:6px 0}
+.task input{width:22px;height:22px;margin-top:3px;flex:none;accent-color:var(--accent)}
+.task label{cursor:pointer}
+.task input:checked+label{text-decoration:line-through;color:var(--muted)}
+.frame{width:100%;height:84vh;min-height:560px;border:2px solid var(--line);border-radius:14px;background:var(--surface)}
+.note{color:var(--muted);font-size:.95rem}
+</style>
+</head><body><div class="wrap">
+<div class="top"><div class="brand"><span class="logo" aria-hidden="true">🗂️</span>مشاريعنا</div>
+<nav aria-label="الصفحات"><a href="#home">الرئيسية</a><a href="#projects">المشاريع</a><a href="#plan">خطة المراجعة</a><a href="#exam">التدريب</a></nav></div>
+
+<section id="p-home">
+ <div class="hero"><div id="hcd"></div><h1>تدريب حفظ الامتحان</h1><p>أكثر من 200 سؤال من الكتاب بنصها الحرفي. اختبر نفسك بالإملاء، واحفظ، وراجع أخطاءك.</p>
+ <div class="btns"><a class="btn" href="#exam">ابدأ التدريب</a><a class="btn alt" href="#plan">خطة المراجعة</a></div></div>
+ <div class="grid"><div class="card"><h3><span class="ic" aria-hidden="true">🗓️</span>خطة المراجعة</h3><p>اكتب موعد الامتحان وتظهر لك خطة يومية بالأقسام بترتيب الأهمية.</p><a class="btn" href="#plan">افتح الخطة</a></div>
+ <div class="card"><h3><span class="ic" aria-hidden="true">📚</span>كل المشاريع</h3><p>كل ما نعمله معاً في مكان واحد.</p><a class="btn" href="#projects">المشاريع</a></div></div>
+</section>
+
+<section id="p-projects" hidden>
+ <h1>المشاريع</h1><p class="sub">اضغط على مشروع لتفتحه.</p>
+ <div class="grid"><article class="card"><h3><span class="ic" aria-hidden="true">📚</span>تدريب حفظ الامتحان</h3>
+ <p>اختبار بالإملاء، وحفظ بتغطية الإجابات، وقسم لأخطائك. الأسئلة بنص الكتاب.</p>
+ <div class="chips"><span class="chip">🎓 نموذج الأستاذ</span><span class="chip">⭐ الأهم</span><span class="chip">★ الوزاري</span></div>
+ <a class="btn" href="#exam">افتح المشروع</a></article>
+ <article class="card next"><div class="plus" aria-hidden="true">＋</div><b>مشروع جديد</b><span>قل لي ما هو وأضيفه هنا.</span></article></div>
+</section>
+
+<section id="p-plan" hidden>
+ <h1>خطة المراجعة</h1><p class="sub">اختر يوم الامتحان وتتكوّن الخطة وحدها.</p>
+ <div class="panel"><div class="dt"><label for="ed"><b>موعد الامتحان</b></label><input id="ed" type="date"><span id="pcd" class="chip"></span></div></div>
+ <div id="plan"></div>
+</section>
+
+<section id="p-exam" hidden>
+ <iframe id="fr" class="frame" title="تدريب حفظ الامتحان"></iframe>
+ <p class="note">النتائج والأخطاء تُحفظ في متصفحك أنت فقط.</p>
+</section>
+</div>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)};
+function sget(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function sset(k,v){try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}}
+var pages=['home','projects','plan','exam'],loaded=false;
+function route(){
+  var h=(location.hash||'').slice(1);if(pages.indexOf(h)<0)h='home';
+  pages.forEach(function(p){$('#p-'+p).hidden=p!==h});
+  document.querySelectorAll('nav a').forEach(function(a){if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(h==='exam'&&!loaded){loaded=true;$('#fr').src='exam.html'}
+  window.scrollTo(0,0)}
+function daysLeft(){var v=sget('hub-exam-date');if(!v)return null;var t=new Date(v+'T00:00:00'),n=new Date();n.setHours(0,0,0,0);return Math.round((t-n)/864e5)}
+function cdText(d){return d===null?'':d>1?'باقي '+d+' يوماً على الامتحان':d===1?'الامتحان غداً':d===0?'الامتحان اليوم':'مضى موعد الامتحان'}
+var LISTS=[['🔤','إسقاطات وإملاء'],['📖','تعاريف ومفردات'],['🧩','إكمال الجمل'],['🕵️','أسئلة القطع'],['🎯','اختيار ومطابقة وترتيب']];
+function dayName(i){var d=new Date();d.setDate(d.getDate()+i);try{return d.toLocaleDateString('ar-IQ',{weekday:'long',day:'numeric',month:'long'})}catch(e){return 'اليوم '+(i+1)}}
+function build(d){
+  var n=Math.min(d,14),days=[],i,j;
+  if(d<=1){days.push({t:'اليوم الأخير',last:1,tasks:['🎓 حل «امتحان الأستاذ» كاملاً','⭐ حل «الأهم» حتى تتجاوز 90%','راجع «أخطائي» حتى تصفى','🌙 نم مبكراً']});return days}
+  var study=Math.max(n-1,1);
+  for(i=0;i<n-1;i++)days.push({t:dayName(i),tasks:[]});
+  LISTS.forEach(function(l,k){var di=Math.min(Math.floor(k*(n-1)/LISTS.length),n-2);days[di].tasks.push(l[0]+' '+l[1])});
+  days.forEach(function(x,k){if(!x.tasks.length)x.tasks.push('⭐ حل «الأهم»');x.tasks.push('راجع «أخطائي»')});
+  days.push({t:dayName(n-1)+' (قبل الامتحان)',last:1,tasks:['🎓 حل «امتحان الأستاذ» كاملاً','⭐ حل «الأهم» حتى تتجاوز 90%','راجع «أخطائي» حتى تصفى','🌙 نم مبكراً']});
+  return days}
+function render(){
+  var d=daysLeft(),t=cdText(d);
+  $('#hcd').innerHTML=t?'<span class="cd">⏳ '+t+'</span>':'';
+  $('#pcd').textContent=t;$('#pcd').hidden=!t;
+  var el=$('#plan');
+  if(d===null||d<0){el.innerHTML='<div class="panel note">'+(d<0?'مضى هذا الموعد. اختر موعد الامتحان القادم.':'اختر موعد الامتحان لتظهر الخطة.')+'</div>';return}
+  var key=sget('hub-exam-date'),plan=build(d),h='';
+  plan.forEach(function(x,i){
+    h+='<div class="day'+(x.last?' last':'')+'"><h3>'+x.t+'</h3>';
+    x.tasks.forEach(function(tk,j){var id='t'+i+'_'+j;h+='<div class="task"><input type="checkbox" id="'+id+'" data-k="'+key+'-'+i+'-'+j+'"><label for="'+id+'">'+tk+'</label></div>'});
+    h+='</div>'});
+  el.innerHTML=h;
+  el.querySelectorAll('input').forEach(function(c){c.checked=sget('hub-plan-'+c.dataset.k)==='1';c.onchange=function(){sset('hub-plan-'+c.dataset.k,c.checked?'1':null)}})}
+var ed=$('#ed');ed.value=sget('hub-exam-date')||'';
+ed.onchange=function(){sset('hub-exam-date',ed.value||null);render()};
+window.addEventListener('hashchange',route);route();render();
+})();
+</script>
+</body></html>
