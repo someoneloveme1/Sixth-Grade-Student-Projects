@@ -1,8 +1,5 @@
-<!doctype html>
-<html lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<style>:root{color-scheme:light}body{margin:0}[hidden]{display:none!important}</style>
 <title>مشاريعنا</title>
-<meta name="claude:search" content="Arabic project site with four pages: home, projects, review plan and the exam trainer. The plan page has an exam date picker, a day countdown and a daily checklist saved in the browser. The trainer is an English exam memorization quiz built from a school workbook. Calm study look in blue.">
+<meta name="claude:search" content="Arabic project site with three pages: home, projects and the exam trainer. The trainer is an English exam memorization quiz built from a school workbook. Calm study look in blue.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&family=Inter:wght@400;600&display=swap">
 <style>
@@ -56,15 +53,14 @@ input[type=date]{font:600 1rem var(--f-en);padding:10px 12px;border-radius:10px;
 .frame{width:100%;height:84vh;min-height:560px;border:2px solid var(--line);border-radius:14px;background:var(--surface)}
 .note{color:var(--muted);font-size:.95rem}
 </style>
-</head><body><div class="wrap">
+<div class="wrap">
 <div class="top"><div class="brand"><span class="logo" aria-hidden="true">🗂️</span>مشاريعنا</div>
-<nav aria-label="الصفحات"><a href="#home">الرئيسية</a><a href="#projects">المشاريع</a><a href="#plan">خطة المراجعة</a><a href="#exam">التدريب</a></nav></div>
+<nav aria-label="الصفحات"><a href="#home">الرئيسية</a><a href="#projects">المشاريع</a><a href="#exam">التدريب</a></nav></div>
 
 <section id="p-home">
- <div class="hero"><div id="hcd"></div><h1>تدريب حفظ الامتحان</h1><p>أكثر من 200 سؤال من الكتاب بنصها الحرفي. اختبر نفسك بالإملاء، واحفظ، وراجع أخطاءك.</p>
- <div class="btns"><a class="btn" href="#exam">ابدأ التدريب</a><a class="btn alt" href="#plan">خطة المراجعة</a></div></div>
- <div class="grid"><div class="card"><h3><span class="ic" aria-hidden="true">🗓️</span>خطة المراجعة</h3><p>اكتب موعد الامتحان وتظهر لك خطة يومية بالأقسام بترتيب الأهمية.</p><a class="btn" href="#plan">افتح الخطة</a></div>
- <div class="card"><h3><span class="ic" aria-hidden="true">📚</span>كل المشاريع</h3><p>كل ما نعمله معاً في مكان واحد.</p><a class="btn" href="#projects">المشاريع</a></div></div>
+ <div class="hero"><h1>تدريب حفظ الامتحان</h1><p>أكثر من 200 سؤال من الكتاب بنصها الحرفي. اختبر نفسك بالإملاء، واحفظ، وراجع أخطاءك.</p>
+ <div class="btns"><a class="btn" href="#exam">ابدأ التدريب</a><a class="btn alt" href="#projects">كل المشاريع</a></div></div>
+ <div class="grid"><div class="card"><h3><span class="ic" aria-hidden="true">📚</span>كل المشاريع</h3><p>كل ما نعمله معاً في مكان واحد.</p><a class="btn" href="#projects">المشاريع</a></div></div>
 </section>
 
 <section id="p-projects" hidden>
@@ -74,12 +70,6 @@ input[type=date]{font:600 1rem var(--f-en);padding:10px 12px;border-radius:10px;
  <div class="chips"><span class="chip">🎓 نموذج الأستاذ</span><span class="chip">⭐ الأهم</span><span class="chip">★ الوزاري</span></div>
  <a class="btn" href="#exam">افتح المشروع</a></article>
  <article class="card next"><div class="plus" aria-hidden="true">＋</div><b>مشروع جديد</b><span>قل لي ما هو وأضيفه هنا.</span></article></div>
-</section>
-
-<section id="p-plan" hidden>
- <h1>خطة المراجعة</h1><p class="sub">اختر يوم الامتحان وتتكوّن الخطة وحدها.</p>
- <div class="panel"><div class="dt"><label for="ed"><b>موعد الامتحان</b></label><input id="ed" type="date"><span id="pcd" class="chip"></span></div></div>
- <div id="plan"></div>
 </section>
 
 <section id="p-exam" hidden>
@@ -92,42 +82,13 @@ input[type=date]{font:600 1rem var(--f-en);padding:10px 12px;border-radius:10px;
 var $=function(s){return document.querySelector(s)};
 function sget(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function sset(k,v){try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}}
-var pages=['home','projects','plan','exam'],loaded=false;
+var pages=['home','projects','exam'],loaded=false;
 function route(){
   var h=(location.hash||'').slice(1);if(pages.indexOf(h)<0)h='home';
   pages.forEach(function(p){$('#p-'+p).hidden=p!==h});
   document.querySelectorAll('nav a').forEach(function(a){if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   if(h==='exam'&&!loaded){loaded=true;$('#fr').src='exam.html'}
   window.scrollTo(0,0)}
-function daysLeft(){var v=sget('hub-exam-date');if(!v)return null;var t=new Date(v+'T00:00:00'),n=new Date();n.setHours(0,0,0,0);return Math.round((t-n)/864e5)}
-function cdText(d){return d===null?'':d>1?'باقي '+d+' يوماً على الامتحان':d===1?'الامتحان غداً':d===0?'الامتحان اليوم':'مضى موعد الامتحان'}
-var LISTS=[['🔤','إسقاطات وإملاء'],['📖','تعاريف ومفردات'],['🧩','إكمال الجمل'],['🕵️','أسئلة القطع'],['🎯','اختيار ومطابقة وترتيب']];
-function dayName(i){var d=new Date();d.setDate(d.getDate()+i);try{return d.toLocaleDateString('ar-IQ',{weekday:'long',day:'numeric',month:'long'})}catch(e){return 'اليوم '+(i+1)}}
-function build(d){
-  var n=Math.min(d,14),days=[],i,j;
-  if(d<=1){days.push({t:'اليوم الأخير',last:1,tasks:['🎓 حل «امتحان الأستاذ» كاملاً','⭐ حل «الأهم» حتى تتجاوز 90%','راجع «أخطائي» حتى تصفى','🌙 نم مبكراً']});return days}
-  var study=Math.max(n-1,1);
-  for(i=0;i<n-1;i++)days.push({t:dayName(i),tasks:[]});
-  LISTS.forEach(function(l,k){var di=Math.min(Math.floor(k*(n-1)/LISTS.length),n-2);days[di].tasks.push(l[0]+' '+l[1])});
-  days.forEach(function(x,k){if(!x.tasks.length)x.tasks.push('⭐ حل «الأهم»');x.tasks.push('راجع «أخطائي»')});
-  days.push({t:dayName(n-1)+' (قبل الامتحان)',last:1,tasks:['🎓 حل «امتحان الأستاذ» كاملاً','⭐ حل «الأهم» حتى تتجاوز 90%','راجع «أخطائي» حتى تصفى','🌙 نم مبكراً']});
-  return days}
-function render(){
-  var d=daysLeft(),t=cdText(d);
-  $('#hcd').innerHTML=t?'<span class="cd">⏳ '+t+'</span>':'';
-  $('#pcd').textContent=t;$('#pcd').hidden=!t;
-  var el=$('#plan');
-  if(d===null||d<0){el.innerHTML='<div class="panel note">'+(d<0?'مضى هذا الموعد. اختر موعد الامتحان القادم.':'اختر موعد الامتحان لتظهر الخطة.')+'</div>';return}
-  var key=sget('hub-exam-date'),plan=build(d),h='';
-  plan.forEach(function(x,i){
-    h+='<div class="day'+(x.last?' last':'')+'"><h3>'+x.t+'</h3>';
-    x.tasks.forEach(function(tk,j){var id='t'+i+'_'+j;h+='<div class="task"><input type="checkbox" id="'+id+'" data-k="'+key+'-'+i+'-'+j+'"><label for="'+id+'">'+tk+'</label></div>'});
-    h+='</div>'});
-  el.innerHTML=h;
-  el.querySelectorAll('input').forEach(function(c){c.checked=sget('hub-plan-'+c.dataset.k)==='1';c.onchange=function(){sset('hub-plan-'+c.dataset.k,c.checked?'1':null)}})}
-var ed=$('#ed');ed.value=sget('hub-exam-date')||'';
-ed.onchange=function(){sset('hub-exam-date',ed.value||null);render()};
-window.addEventListener('hashchange',route);route();render();
+window.addEventListener('hashchange',route);route();
 })();
 </script>
-</body></html>
