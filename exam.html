@@ -24,6 +24,8 @@
 body{background:var(--bg);color:var(--fg);font-family:var(--f-ar);font-size:16px;line-height:1.5;
   padding-block:22px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:900px;margin:0 auto}
+.emb .wrap{max-width:1100px}
+.emb,.emb body{background:transparent}
 h1{font-size:1.7rem;margin:0 0 4px;line-height:1.25;text-wrap:balance}
 .sub{color:var(--muted);margin:0 0 18px}
 .en{font-family:var(--f-en);direction:ltr;unicode-bidi:isolate}
@@ -46,8 +48,8 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px soli
 
 /* groups: each list has its own solid deep color, same in both themes so white text stays readable */
 .g-burg{--gc:#8e2f4f}.g-gold{--gc:#936014}.g-indigo{--gc:#2b4bb8}.g-teal{--gc:#0e756b}.g-violet{--gc:#6a3fb5}.g-green{--gc:#25744a}.g-rust{--gc:#b0501d}
-.grp{margin-bottom:14px;border-radius:16px;border:2px solid var(--gc);background:var(--surface);overflow:hidden}
-.grp>.ghd{display:flex;align-items:center;gap:14px;padding:14px 16px;color:#fff;min-height:44px;
+.grp{margin-bottom:14px}
+.grp>.ghd{border-radius:16px;display:flex;align-items:center;gap:14px;padding:14px 16px;color:#fff;min-height:44px;
   background:radial-gradient(circle at 10% 130%,rgba(255,255,255,.2) 0 42px,transparent 43px),radial-gradient(circle at 94% -25%,rgba(255,255,255,.16) 0 56px,transparent 57px),var(--gc)}
 .gi{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:1.6rem;flex:none}
 .gt{flex:1;min-width:0;display:flex;flex-direction:column}
@@ -60,7 +62,9 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px soli
 @media (min-width:700px){.tabs{flex-wrap:wrap;overflow:visible}}
 .tab{flex:none;scroll-snap-align:start;white-space:nowrap;border:2px solid var(--gc);background:transparent;color:var(--fg);border-radius:12px;padding:8px 14px}
 .tab[aria-selected="true"]{background:var(--gc);color:#fff}
-.gb{padding:14px;display:flex;flex-direction:column;gap:14px}
+.gb{padding:14px 0 0;display:flex;flex-direction:column;gap:14px}
+.stt{flex:1;min-width:0}
+.grp .grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .tip{border:2px dashed var(--gc);border-radius:12px;padding:12px 14px;background:var(--bg)}
 .tip ul{margin:6px 0 0;padding-inline-start:20px;display:grid;gap:4px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
@@ -106,9 +110,9 @@ textarea,input{width:100%;box-sizing:border-box;font:600 1.25rem var(--f-en);dir
 .li .pg{font-size:.8rem;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-</head><body><div class="wrap"><div id="app" dir="rtl"><p style="padding:24px;text-align:center">جارٍ التحميل…</p></div></div>
+<div class="wrap"><div id="app" dir="rtl"><p style="padding:24px;text-align:center">جارٍ التحميل…</p></div></div>
 <script>if(window.NodeList&&!NodeList.prototype.forEach){NodeList.prototype.forEach=Array.prototype.forEach}
-window.EX = window.EX || [];
+window.EX = window.EX || [];</script><script>window.EX = window.EX || [];
 EX.push({id:"def",en:"Definitions",ar:"تعاريف المطار",box:"baggage · customs · declare · dispose of · empty · liquids rule · screening · unattended",items:[
 {q:"without someone looking after it = ____",a:"unattended",ar:"بلا مراقبة",p:"p.32 A1"},
 {q:"bags and suitcases that carry your possessions on a journey = ____",a:"baggage",ar:"الأمتعة",p:"p.32 A2"},
@@ -144,7 +148,9 @@ EX.push({id:"txtdef",en:"Definitions from the texts",ar:"تعاريف من ال�
 {q:"to say something is true (Paragraph 5) = ____",a:"claim",ar:"يدّعي",p:"p.45 D7"},
 {q:"actions taken to keep something in good condition (Paragraph 5) = ____",a:"maintenance",ar:"صيانة",p:"p.45 D8",s:1}
 ]});
-</script><script>EX.push({id:"pride",en:"Pride and Prejudice words",ar:"مفردات Pride and Prejudice",items:[
+
+</script>
+<script>EX.push({id:"pride",en:"Pride and Prejudice words",ar:"مفردات Pride and Prejudice",items:[
 {q:"fear = a____",a:"anxiety",ar:"قلق",p:"L3 D1",s:1},
 {q:"missing = l____",a:"lack",ar:"نقص",p:"L3 D2",s:1},
 {q:"messy = u____",a:"untidy",ar:"غير مرتّب",p:"L3 D3"},
@@ -154,7 +160,7 @@ EX.push({id:"txtdef",en:"Definitions from the texts",ar:"تعاريف من ال�
 {q:"money or belongings passed on from someone who has died = i____",a:"inheritance",ar:"إرث",p:"L4 C2"},
 {q:"blame someone of something = a____",a:"accuse",ar:"يتّهم",p:"L4 C3",s:1},
 {q:"something unfair = i____",a:"injustice",ar:"ظلم",p:"L4 C4"},
-{q:"make someone angry = i____",a:"irritated",alt:["irritate"],ar:"يغضب = irritate",p:"L4 C5"},
+{q:"make someone angry = i____",a:"irritated",alt:["irritate"],ar:"يزعج / يغضب (irritate)",p:"L4 C5"},
 {q:"evil = m____",a:"malicious",ar:"خبيث / شرير",p:"L4 C6"},
 {q:"thought = r____",a:"reflection",ar:"تأمّل / تفكير",p:"L4 C7"}
 ]});
@@ -191,13 +197,15 @@ EX.push({id:"vowels",en:"Missing vowels",ar:"حذف أحرف العلة",items:[
 {q:"ftprnts = ____",a:"footprints",ar:"آثار الأقدام",p:"p.46 A",s:1},
 {q:"wtnss ntrvws = ____",a:"witness interviews",ar:"مقابلات الشهود",p:"p.46 A"}
 ]});
-</script><script>EX.push({id:"gaps",en:"Complete the sentences",ar:"إكمال الجمل (الراديو والسلامة)",items:[
+
+</script>
+<script>EX.push({id:"gaps",en:"Complete the sentences",ar:"إكمال الجمل (الراديو والسلامة)",items:[
 {q:"I'll keep an eye on your bags ____ you want.",a:"if",ar:"سأراقب حقائبك إن أردت",p:"p.33 C1"},
 {q:"____ we get a taxi to the airport?",a:"Shall",ar:"هل نأخذ سيارة أجرة إلى المطار؟",p:"p.33 C2"},
 {q:"____ get some magazines to read on the plane!",a:"Let's",ar:"لنشتر بعض المجلات لنقرأها في الطائرة",p:"p.33 C3"},
 {q:"You ____ always keep your passport in the same place.",a:"should",ar:"ينبغي أن تحتفظ بجواز سفرك في المكان نفسه دائماً",p:"p.33 C4"},
 {q:"____ you keep an eye on my bag for a second, please?",a:"Can",ar:"هل تراقب حقيبتي لحظة من فضلك؟",p:"p.33 C5"},
-{q:"____ all passengers with connections follow me, please?",a:"Would",ar:"هل يتبعني جميع المسافرين الذين لديهم رحلات ربط",p:"p.33 C6"},
+{q:"____ all passengers with connections follow me, please?",a:"Would",ar:"هل يتبعني جميع المسافرين الذين لديهم رحلات ربط من فضلكم؟",p:"p.33 C6"},
 {q:"The first use of radar was to find airplanes and ____ in a war.",a:"ships",ar:"السفن",p:"p.44 C1"},
 {q:"A radar speed gun sends radio waves, which hit the car and ____ back.",a:"bounce",ar:"ترتدّ",p:"p.44 C2"},
 {q:"Radar speed guns work in both directions, so you can get a ____ even after you've passed the police officer.",a:"ticket",ar:"مخالفة",p:"p.44 C3"},
@@ -227,10 +235,11 @@ EX.push({id:"gaps2",en:"Jobs and Pride and Prejudice",ar:"إكمال: الوظا
 {q:"Mr Wickham says he had no ____ intention.",a:"malicious",ar:"نية خبيثة",p:"L4 D2"},
 {q:"Elizabeth is surprised they ignored the terms of the ____.",a:"inheritance",ar:"شروط الإرث",p:"L4 D3"},
 {q:"Mr Darcy's father was not as ____ to his son.",a:"attached",ar:"متعلقاً",p:"L4 D4"},
-{q:"Mr Darcy often ____ Elizabeth.",a:"irritated",ar:"يغضب",p:"L4 D5"},
+{q:"Mr Darcy often ____ Elizabeth.",a:"irritated",ar:"أزعج / أغضب",p:"L4 D5"},
 {q:"Elizabeth needed some time for ____.",a:"reflection",ar:"للتأمل",p:"L4 D6"},
 {q:"Mr Wickham can't think of anything he had done to deserve this ____.",a:"injustice",ar:"الظلم",p:"L4 D7"}
 ]});
+
 </script>
 <script>EX.push({id:"choose",en:"Choose the correct option",ar:"اختر الإجابة الصحيحة",items:[
 {q:"____ you give me your passport?",o:["Could","Do"],a:"Could",ar:"هل يمكنك أن تعطيني جواز سفرك؟",p:"p.33 E1"},
@@ -268,7 +277,9 @@ EX.push({id:"order",en:"Put the words in order",ar:"ترتيب الكلمات",i
 {q:"I hope you're hungry, because ____. (having / I'm / some / delivered / pizza)",a:"I'm having some pizza delivered",ar:"آمل أنكم جائعون لأني أطلب بيتزا توصيلاً",p:"p.46 C3"},
 {q:"My ____ before I could go out. (tidy / parents / me / room / my / made)",a:"parents made me tidy my room",ar:"جعلني والداي أرتب غرفتي قبل أن أخرج",p:"p.46 C4"}
 ]});
-</script><script>EX.push({id:"tf",en:"True or false",ar:"صح أو خطأ",items:[
+
+</script>
+<script>EX.push({id:"tf",en:"True or false",ar:"صح أو خطأ",items:[
 {q:"Police departments don't use radar guns anymore.",t:1,a:"F",n:"Radar guns are still very common in law enforcement.",ar:"لا تزال مسدسات الرادار شائعة جداً في إنفاذ القانون",p:"p.44 B1"},
 {q:"Radar guns can only calculate the speed of a car moving towards them.",t:1,a:"F",n:"Radar guns calculate the speed of a car moving towards or away from them.",p:"p.44 B2"},
 {q:"Some radar guns are shaped a bit like guns.",t:1,a:"T",p:"p.44 B3",s:1},
@@ -290,7 +301,7 @@ EX.push({id:"qa",en:"Questions and answers",ar:"أسئلة وأجوبة النص
 {q:"Why is Sue upset that her father's computer was stolen?",a:"Because her Science report was on the hard disk.",ar:"لأن تقرير العلوم الخاص بها كان على القرص الصلب",p:"p.38 B3"},
 {q:"What else did the robber steal?",a:"The robber stole some money and jewellery.",ar:"سرق اللص بعض المال والمجوهرات",p:"p.38 B4"},
 {q:"Why is Sue's father getting the window lock replaced?",a:"Because the police think that the robber got in the house through the window.",ar:"لأن الشرطة تعتقد أن اللص دخل البيت من النافذة",p:"p.38 B5"},
-{q:"Why should people think about home safety?",a:"Because hundreds of houses are robbed every year.",ar:"لأن مئات البيوت تسرق كل عام",p:"p.40 A1"},
+{q:"Why should people think about home safety?",a:"Because hundreds of houses are robbed every year.",ar:"لأن مئات البيوت تتعرض للسرقة كل عام",p:"p.40 A1"},
 {q:"What do thieves usually steal from homes?",a:"Money, jewellery, computers and TV sets.",ar:"المال والمجوهرات والحواسيب وأجهزة التلفاز",p:"p.40 A2"},
 {q:"Who often buys stolen property without realizing it?",a:"People in general.",ar:"عامة الناس",p:"p.40 A3",s:1},
 {q:"How can people prevent burglars from entering through windows?",a:"By using good locks and locking them.",ar:"بأقفال جيدة وإغلاقها دائماً",p:"p.40 A4"},
@@ -308,18 +319,22 @@ EX.push({id:"qa",en:"Questions and answers",ar:"أسئلة وأجوبة النص
 {q:"Why doesn't Mr Wickham disgrace Mr Darcy publicly?",a:"He doesn't disgrace him because of his father.",ar:"لا يفضحه احتراماً لوالده",p:"L4 B5"},
 {q:"What does Elizabeth think of Mr Wickham after he told her what happened?",a:"She thinks he is even more handsome than before.",ar:"ترى أنه أوسم مما كان",p:"L4 B6"}
 ]});
-</script><script>(function(){
+
+</script>
+<script>(function(){
 var P1="The police got a call about a robbery last night. When they got to the ____¹, they found footprints and ____² they think were left by the criminal. They are still ____³ the crime, but they think they will ____⁴ someone soon.";
 var P2="Police caught a ____⁵ who had stolen several wallets and mobile phones at the airport. The same man also stole some baggage that a passenger had left ____⁶ in the waiting room while he bought a magazine. The thief had ____⁷ the stolen property when the police found him, but they spoke to a ____⁸ who said she had seen him steal the items.";
 var d=[["crime scene","مسرح الجريمة"],["fingerprints","بصمات الأصابع"],["investigating","يحقّقون في"],["arrest","يعتقلون"],["pickpocket","نشّال"],["unattended","بلا مراقبة"],["disposed of","تخلّص من"],["witness","شاهدة"]];
 EX.push({id:"art",en:"Complete the articles",ar:"إكمال القطعتين (Test C)",box:"arrest · crime scene · disposed of · fingerprints · investigating · pickpocket · unattended · witness",items:d.map(function(x,i){
 return{q:"("+(i+1)+") "+(i<4?P1:P2),a:x[0],ar:x[1],p:"p.48 C"+(i+1)}})});
 })();
-</script><script>(function(){
+
+</script>
+<script>(function(){
 var BX="arrest – tour guide – fingerprints – witness – wear – disposed of";
 var LB=["the eye test.","designs buildings.","you can work in the tourist industry.","he always loses them.","she should get it by Monday.","to take our passports."];
 var A=[["The thief had ____ the stolen property when the police found him.","disposed of"],["The police are still investigating the crime, but they think they will ____ someone soon.","arrest"],["When you ride a motorcycle, you must ____ a helmet.","wear"],["The police spoke to a ____ who said she had seen him steal the items.","witness"],["The police found footprints and ____ at the crime scene.","fingerprints"],["My sister is a ____. She takes tourists sightseeing in London every day.","tour guide"]];
-var B=[["1. An architect is someone who","designs buildings."],["2. If I lend my brother my earphones","he always loses them."],["3. We mustn't forget","to take our passports."],["4. If you're good at languages","you can work in the tourist industry."],["5. I would have trained as a pilot if I had passed","the eye test."],["6. If you send the letter today,","she should get it by Monday."]];
+var B=[["An architect is someone who","designs buildings."],["If I lend my brother my earphones","he always loses them."],["We mustn't forget","to take our passports."],["If you're good at languages","you can work in the tourist industry."],["I would have trained as a pilot if I had passed","the eye test."],["If you send the letter today,","she should get it by Monday."]];
 var C=[["not allowed by law = i____","illegal"],["mtl dtctr , metal detector ; X-ray mchn , ____","X-ray machine"],["appointment , appt. ; computer , ____","comp.",["comp"]],["investigate , find out ; robber , ____","burglar"],["they are responsible for regulating international trade = c____","customs"],["actions taken to keep something in good condition = m____","maintenance"]];
 var it=[];
 A.forEach(function(x,i){it.push({q:x[0],a:x[1],box:BX,p:"Q3 A"+(i+1)})});
@@ -333,14 +348,18 @@ it.push({q:"hate = dislike; not caring much = i____",a:"indifference",p:"Q4 A5"}
 it.push({q:"Mr Darcy often ____ Elizabeth. ( first letter i )",a:"irritated",p:"Q4 A6"});
 EX.unshift({id:"model",en:"Teacher's model exam",ar:"نموذج امتحان المدرس",items:it});
 })();
-</script><script>(function(){
+
+</script>
+<script>(function(){
 var src=[];
 ["def","txtdef"].forEach(function(id){EX.forEach(function(s){if(s.id===id)src=src.concat(s.items)})});
 var items=src.map(function(it){var o={};for(var k in it)o[k]=it[k];o.q=it.q.replace("____",it.a.charAt(0)+"____");return o});
 var at=0;EX.forEach(function(s,i){if(s.id==="txtdef")at=i+1});
 EX.splice(at,0,{id:"first",en:"Definitions with the first letter",ar:"تعاريف بأول حرف",items:items});
 })();
-</script><script>(function(){
+
+</script>
+<script>(function(){
 var extra=["p.48 C2","p.48 C4","p.48 C7","p.48 C8","p.46 B5","p.72 A5","p.45 D6","p.35 E6","L3 D4","L4 D5","L4 B4","L4 A4"];
 var items=[];
 EX.forEach(function(s){
@@ -350,9 +369,11 @@ EX.forEach(function(s){
   })});
 EX.splice(1,0,{id:"top",en:"Most important",ar:"الأهم",items:items});
 })();
-</script><script>window.SECICON={model:"🎓",top:"⭐",def:"✈️",mean:"🪖",txtdef:"📰",first:"🔠",pride:"🎩",formal:"🎭",abbr:"✂️",vowels:"🔡",gaps:"🧩",gaps2:"💼",art:"🚔",qa:"💬",tf:"⚖️",choose:"🎯",match:"🔗",order:"🔀"};
+
+</script>
+<script>window.SECICON={model:"🎓",top:"⭐",def:"✈️",mean:"🪖",txtdef:"📰",first:"🔠",pride:"🎩",formal:"🎭",abbr:"✂️",vowels:"🔡",gaps:"🧩",gaps2:"💼",art:"🚔",qa:"💬",tf:"⚖️",choose:"🎯",match:"🔗",order:"🔀"};
 window.GROUPS=[
-{id:"exam",c:"burg",ic:"🎓",ar:"امتحان الأستاذ",sub:"ورقة المدرس بنصها",secs:["model"],open:1,tip:{t:"طريقة الحل",b:["حلّه مرتين: مرة بالكتابة، ومرة تغطي فيها الجواب وتتذكر.","الورقة: Q3 A إكمال بصندوق كلمات، Q3 B مطابقة، Q3 C إملاء وأحرف علة، Q4 أسئلة Pride and Prejudice.","كل خطأ يدخل في «أخطائي»، أعده حتى يصفى."]}},
+{id:"exam",c:"burg",ic:"🎓",ar:"امتحان الأستاذ",sub:"ورقة المدرس بنصها",secs:["model"],open:1,tip:{t:"طريقة الحل",b:["حلّه مرتين: مرة بالكتابة، ومرة تغطي فيها الجواب وتتذكر.","الورقة: Q3 A إكمال بصندوق كلمات، Q3 B مطابقة، Q3 C إملاء وأحرف علة، Q4 أسئلة Pride and Prejudice.","كل خطأ يدخل في «أخطائي»، أعده حتى تفرغ القائمة."]}},
 {id:"top",c:"gold",ic:"⭐",ar:"الأهم",sub:"★ الوزاري وما استعمله المدرس",secs:["top"],open:1,tip:{t:"متى تستعمله",b:["إذا ضاق الوقت ابدأ بهذا القسم.","حلّه حتى تتجاوز 90% صح، ثم ارجع لباقي الأقسام."]}},
 {id:"A",c:"indigo",ic:"🔤",ar:"إسقاطات وإملاء",sub:"أحرف العلة · أول حرف · اختصارات · مرادفات",secs:["vowels","first","abbr","formal"],open:1,tip:{t:"طريقة الحفظ",b:["غطِّ الجواب واكتب الكلمة كاملة من ذاكرتك، القراءة وحدها لا تكفي.","في أحرف العلة: انطق الكلمة في رأسك وأرجع a e i o u مكانها.","الرسمي في المرادفات أطول، وغير الرسمي كلمة يومية قصيرة."],chips:["co. = company","comp. = computer","appt. = appointment","exp. = experience","freq. = frequent","occurred → happened","injured → hurt","alerted → called","investigate → find out","property → things","robber → burglar"]}},
 {id:"B",c:"teal",ic:"📖",ar:"تعاريف ومفردات",sub:"المطار · الجيش · البيوت والرادار · Pride and Prejudice",secs:["def","mean","txtdef","pride"],tip:{t:"طريقة الحفظ",b:["قسّمها حسب المكان: المطار 8، الجيش 7، البيوت والرادار 14، Pride and Prejudice 12.","اكتب الكلمة 3 مرات ثم غطّها وأعد كتابتها.","انتبه للإملاء في هذه الكلمات:"],chips:["customs (تنتهي بـ s)","maintenance","jewellery","unbelievably","sentimental value","essential","anxiety","indifference","inheritance","injustice","malicious","reflection","excessive"]}},
@@ -360,8 +381,11 @@ window.GROUPS=[
 {id:"D",c:"green",ic:"🕵️",ar:"أسئلة القطع",sub:"أسئلة وأجوبة · صح وخطأ",secs:["qa","tf"],tip:{t:"طريقة الحفظ",b:["احفظ الجواب جملة كاملة، وكثير منها يبدأ بـ Because.","في الصح والخطأ ركّز على الجمل الخاطئة وملاحظتها تحتها.","أسئلة Pride and Prejudice تدور حول Wickham و Darcy والوصية."]}},
 {id:"E",c:"rust",ic:"🎯",ar:"اختيار ومطابقة وترتيب",sub:"أسهل الأقسام",secs:["choose","match","order"],tip:{t:"طريقة الحفظ",b:["الاختيار: اقرأ الجملة بصوت عالٍ مع كل خيار وخذ الأنسب.","المطابقة: اربط بالمعنى وليس بالترتيب.","ترتيب الكلمات: ابدأ بالفاعل ثم الفعل ثم باقي الجملة."]}}
 ];
-</script><script>(function(){
+
+</script>
+<script>(function(){
 var app=document.getElementById('app');
+try{if(window.top!==window.self)document.documentElement.className+=' emb'}catch(e){}
 var KEY='exam-recall-v1';
 var store={};
 try{store=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){store={}}
@@ -412,7 +436,7 @@ function home(){
     h+='</div><div class="grid">';
     secs.forEach(function(s){
       var si=EX.indexOf(s),sn=s.items.length,st=s.items.filter(function(x){return x.s}).length,z=stats(s);
-      h+='<div class="sec"><h2><span class="si">'+(SECICON[s.id]||'')+'</span> '+T(s.ar)+'</h2><div class="meta en">'+esc(s.en)+'</div>'+
+      h+='<div class="sec"><h2><span class="si">'+(SECICON[s.id]||'')+'</span><span class="stt">'+T(s.ar)+'</span></h2><div class="meta en">'+esc(s.en)+'</div>'+
          '<div class="meta">'+sn+' سؤال'+(st?' · <span class="st">★ '+st+'</span>':'')+'</div>'+
          '<div class="prog"><i style="width:'+Math.round(z.d/sn*100)+'%"></i></div>'+
          '<div class="meta">حفظت '+z.d+' · أخطأت '+z.m+'</div>'+
@@ -510,5 +534,8 @@ function study(sec){
   window.scrollTo(0,0)}
 home();
 })();
+
 </script>
-</body></html>
+
+
+</html>
