@@ -1,5 +1,5 @@
 <title>مشاريعنا</title>
-<meta name="claude:search" content="Arabic project site with three pages: home, projects and the exam trainer. The trainer is an English exam memorization quiz built from a school workbook. Calm study look in blue.">
+<meta name="claude:search" content="Arabic project site: a list of projects, and each project opens its own page. The first project, English Unit 2, holds an exam memorization trainer. The trainer is an English exam memorization quiz built from a school workbook. Calm study look in blue.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&family=Inter:wght@400;600&display=swap">
 <style>
@@ -52,27 +52,27 @@ input[type=date]{font:600 1rem var(--f-en);padding:10px 12px;border-radius:10px;
 .task input:checked+label{text-decoration:line-through;color:var(--muted)}
 .frame{width:100%;height:84vh;min-height:560px;border:2px solid var(--line);border-radius:14px;background:var(--surface)}
 .note{color:var(--muted);font-size:.95rem}
+.back{display:inline-block;color:var(--accent);font-weight:700;text-decoration:none;margin-bottom:10px;padding:6px 0}
+.subnav{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
+.subnav a{background:var(--accent);color:var(--accent-fg);font-weight:700;text-decoration:none;padding:8px 16px;border-radius:10px}
 </style>
 <div class="wrap">
 <div class="top"><div class="brand"><span class="logo" aria-hidden="true">🗂️</span>مشاريعنا</div>
-<nav aria-label="الصفحات"><a href="#home">الرئيسية</a><a href="#projects">المشاريع</a><a href="#exam">التدريب</a></nav></div>
+<nav aria-label="الصفحات"><a href="#projects">مشاريعنا</a></nav></div>
 
-<section id="p-home">
- <div class="hero"><h1>تدريب حفظ الامتحان</h1><p>أكثر من 200 سؤال من الكتاب بنصها الحرفي. اختبر نفسك بالإملاء، واحفظ، وراجع أخطاءك.</p>
- <div class="btns"><a class="btn" href="#exam">ابدأ التدريب</a><a class="btn alt" href="#projects">كل المشاريع</a></div></div>
- <div class="grid"><div class="card"><h3><span class="ic" aria-hidden="true">📚</span>كل المشاريع</h3><p>كل ما نعمله معاً في مكان واحد.</p><a class="btn" href="#projects">المشاريع</a></div></div>
-</section>
-
-<section id="p-projects" hidden>
- <h1>المشاريع</h1><p class="sub">اضغط على مشروع لتفتحه.</p>
- <div class="grid"><article class="card"><h3><span class="ic" aria-hidden="true">📚</span>تدريب حفظ الامتحان</h3>
- <p>اختبار بالإملاء، وحفظ بتغطية الإجابات، وقسم لأخطائك. الأسئلة بنص الكتاب.</p>
- <div class="chips"><span class="chip">🎓 نموذج الأستاذ</span><span class="chip">⭐ الأهم</span><span class="chip">★ الوزاري</span></div>
- <a class="btn" href="#exam">افتح المشروع</a></article>
+<section id="p-projects">
+ <h1>مشاريعنا</h1><p class="sub">اضغط على مشروع لتفتحه.</p>
+ <div class="grid"><article class="card"><h3><span class="ic" aria-hidden="true">📚</span>إنكليزي يونت 2</h3>
+ <p>كل ما يخص الامتحان في مكان واحد.</p>
+ <div class="chips"><span class="chip">🎯 التدريب</span></div>
+ <a class="btn" href="#en-unit2">افتح المشروع</a></article>
  <article class="card next"><div class="plus" aria-hidden="true">＋</div><b>مشروع جديد</b><span>قل لي ما هو وأضيفه هنا.</span></article></div>
 </section>
 
-<section id="p-exam" hidden>
+<section id="p-en-unit2" hidden>
+ <a class="back" href="#projects">← مشاريعنا</a>
+ <h1>إنكليزي يونت 2</h1>
+ <div class="subnav" aria-label="أقسام المشروع"><a href="#en-unit2" aria-current="page">🎯 التدريب</a></div>
  <iframe id="fr" class="frame" title="تدريب حفظ الامتحان"></iframe>
  <p class="note">النتائج والأخطاء تُحفظ في متصفحك أنت فقط.</p>
 </section>
@@ -82,12 +82,12 @@ input[type=date]{font:600 1rem var(--f-en);padding:10px 12px;border-radius:10px;
 var $=function(s){return document.querySelector(s)};
 function sget(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function sset(k,v){try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}}
-var pages=['home','projects','exam'],loaded=false;
+var pages=['projects','en-unit2'],loaded=false;
 function route(){
-  var h=(location.hash||'').slice(1);if(pages.indexOf(h)<0)h='home';
+  var h=(location.hash||'').slice(1);if(h==='exam')h='en-unit2';if(pages.indexOf(h)<0)h='projects';
   pages.forEach(function(p){$('#p-'+p).hidden=p!==h});
-  document.querySelectorAll('nav a').forEach(function(a){if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
-  if(h==='exam'&&!loaded){loaded=true;$('#fr').src='exam.html'}
+  document.querySelectorAll('nav a').forEach(function(a){a.setAttribute('aria-current','page')});
+  if(h==='en-unit2'&&!loaded){loaded=true;$('#fr').src='exam.html'}
   window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);route();
 })();
