@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>:root{color-scheme:light}body{margin:0}[hidden]{display:none!important}</style>
 <title>مشاريعنا</title>
-<meta name="claude:search" content="Arabic project site: a list of projects, and each project opens its own page. The first project, English Unit 2, holds an exam memorization trainer. The trainer is an English exam memorization quiz built from a school workbook. Calm study look in blue.">
+<meta name="claude:search" content="Arabic project site: a list of projects, and each project opens its own page. The first project, English Unit 2, holds an exam memorization trainer and shows how many answers the student got right. The trainer is an English exam memorization quiz built from a school workbook. Calm study look in blue.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&family=Inter:wght@400;600&display=swap">
 <style>
@@ -12,11 +12,14 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1526;--surface:#15213a;--fg:#e8eefb;--muted:#9eafca;--line:#27385a;--accent:#7f9fff;--accent-fg:#0d1526;--soft:#1c2b50;--ok:#5fd69a;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0d1526;--surface:#15213a;--fg:#e8eefb;--muted:#9eafca;--line:#27385a;--accent:#7f9fff;--accent-fg:#0d1526;--soft:#1c2b50;--ok:#5fd69a;color-scheme:dark}
 body{background:var(--bg);color:var(--fg);font-family:var(--f-ar);line-height:1.55;
-  padding-block:20px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  padding-block:12px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1200px;margin:0 auto}
-.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem;margin-inline-end:auto}
-.logo{width:42px;height:42px;border-radius:13px;background:var(--accent);color:var(--accent-fg);display:grid;place-items:center;font-size:1.4rem}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.grow{flex:1}
+.crumb{margin:0;font-size:1.15rem;font-weight:700;color:var(--muted)}
+a.brand{color:inherit;text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem}
+.logo{width:36px;height:36px;border-radius:11px;background:var(--accent);color:var(--accent-fg);display:grid;place-items:center;font-size:1.4rem}
 nav{display:flex;gap:6px;flex-wrap:wrap}
 nav a{color:var(--fg);text-decoration:none;font-weight:700;padding:8px 14px;border-radius:10px;border:2px solid transparent;min-height:20px}
 nav a[aria-current="page"]{background:var(--accent);color:var(--accent-fg)}
@@ -60,11 +63,10 @@ input[type=date]{font:600 1rem var(--f-en);padding:10px 12px;border-radius:10px;
 .subnav a{background:var(--accent);color:var(--accent-fg);font-weight:700;text-decoration:none;padding:8px 16px;border-radius:10px}
 </style>
 <div class="wrap">
-<div class="top"><div class="brand"><span class="logo" aria-hidden="true">🗂️</span>مشاريعنا</div>
-<nav aria-label="الصفحات"><a href="#projects">مشاريعنا</a></nav></div>
+<div class="top"><a class="brand" href="#projects" aria-label="مشاريعنا، الصفحة الرئيسية"><span class="logo" aria-hidden="true">🗂️</span>مشاريعنا</a><h1 id="crumb" class="crumb" hidden>‹ إنكليزي يونت 2</h1><span class="grow"></span><span id="done" class="chip" hidden></span></div>
 
 <section id="p-projects">
- <h1>مشاريعنا</h1><p class="sub">اضغط على مشروع لتفتحه.</p>
+ <p class="sub">اضغط على مشروع لتفتحه.</p>
  <div class="grid"><article class="card"><h3><span class="ic" aria-hidden="true">📚</span>إنكليزي يونت 2</h3>
  <p>كل ما يخص الامتحان في مكان واحد.</p>
  <div class="chips"><span class="chip">🎯 التدريب</span></div>
@@ -73,9 +75,6 @@ input[type=date]{font:600 1rem var(--f-en);padding:10px 12px;border-radius:10px;
 </section>
 
 <section id="p-en-unit2" hidden>
- <a class="back" href="#projects">← مشاريعنا</a>
- <h1>إنكليزي يونت 2</h1>
- <div class="subnav" aria-label="أقسام المشروع"><a href="#en-unit2" aria-current="page">🎯 التدريب</a></div>
  <iframe id="fr" class="frame" title="تدريب حفظ الامتحان"></iframe>
  <p class="note">النتائج والأخطاء تُحفظ في متصفحك أنت فقط.</p>
 </section>
@@ -89,9 +88,12 @@ var pages=['projects','en-unit2'],loaded=false;
 function route(){
   var h=(location.hash||'').slice(1);if(h==='exam')h='en-unit2';if(pages.indexOf(h)<0)h='projects';
   pages.forEach(function(p){$('#p-'+p).hidden=p!==h});
-  document.querySelectorAll('nav a').forEach(function(a){a.setAttribute('aria-current','page')});
+  $('#crumb').hidden=h!=='en-unit2';
   if(h==='en-unit2'&&!loaded){loaded=true;$('#fr').src='exam.html'}
-  window.scrollTo(0,0)}
+  count();window.scrollTo(0,0)}
+function count(){var n=0,d=$('#done');try{var o=JSON.parse(localStorage.getItem('exam-recall-v1')||'{}')||{};for(var k in o){if(o[k]===1)n++}}catch(e){n=0}
+  if(location.hash.slice(1)==='en-unit2'&&n>0){d.textContent='✓ '+n+' إجابة صحيحة';d.hidden=false}else d.hidden=true}
+setInterval(count,1500);
 var fr=$('#fr');
 function fit(){try{var d=fr.contentDocument;if(!d||!d.documentElement)return;var h=Math.max(d.documentElement.scrollHeight,d.body?d.body.scrollHeight:0);if(h>300)fr.style.height=h+'px'}catch(e){}}
 fr.addEventListener('load',function(){fit();setInterval(fit,400)});

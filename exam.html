@@ -392,7 +392,8 @@ function kind(it){return it.t?'tf':it.o?'opt':it.a.length>40?'long':'text'}
 function home(){
   S=null;
   var mc=missed().length,byId={};EX.forEach(function(s){byId[s.id]=s});
-  var h='<h1>تدريب حفظ الامتحان</h1><p class="sub">الأسئلة من الصور بنص الكتاب نفسه. اكتب الجواب بالإملاء الصحيح.</p>';
+  var EMB=false;try{EMB=window.top!==window.self}catch(x){EMB=true}
+  var h=EMB?'':'<h1>تدريب حفظ الامتحان</h1><p class="sub">الأسئلة من الصور بنص الكتاب نفسه. اكتب الجواب بالإملاء الصحيح.</p>';
   h+='<div class="bar"><button class="chip star" id="oStar" aria-pressed="'+opt.star+'">★ الوزاري فقط</button>'+
      '<button class="chip" id="oShuf" aria-pressed="'+opt.shuffle+'">ترتيب عشوائي</button>'+
      '<button class="solid" id="allQ">اختبار كل الأقسام</button>'+
