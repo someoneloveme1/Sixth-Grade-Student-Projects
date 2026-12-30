@@ -571,15 +571,25 @@ mk("verD","نموذج D","Exam Version D","D",[
 })();
 
 </script>
-<script>window.SECICON={model:"🎓",top:"⭐",def:"✈️",mean:"🪖",txtdef:"📰",first:"🔠",pride:"🎩",formal:"🎭",abbr:"✂️",vowels:"🔡",gaps:"🧩",gaps2:"💼",art:"🚔",qa:"💬",tf:"⚖️",choose:"🎯",match:"🔗",order:"🔀",verA:"🅰️",verB:"🅱️",verC:"🌿",verD:"🟣"};
+<script>(function(){
+function byId(id){return EX.filter(function(s){return s.id===id})[0]}
+function isL(i){return /^L\d/.test(i.p||'')}
+function split(id,nid,ar,en){var s=byId(id),L=s.items.filter(isL);s.items=s.items.filter(function(i){return !isL(i)});EX.push({id:nid,ar:ar,en:en,items:L})}
+split('qa','qaL','أسئلة وأجوبة (Pride and Prejudice)','Questions and answers: Pride and Prejudice');
+split('tf','tfL','صح أو خطأ (Pride and Prejudice)','True or false: Pride and Prejudice');
+split('gaps2','gaps2L','إكمال جمل (Pride and Prejudice)','Complete the sentences: Pride and Prejudice');
+var g=byId('gaps2');g.ar='إكمال: الوظائف';g.en='Jobs';
+var pr=byId('pride');pr.ar='مفردات Pride and Prejudice';
+})();
+
+</script>
+<script>window.SECICON={model:"🎓",top:"⭐",def:"✈️",mean:"🪖",txtdef:"📰",first:"🔠",pride:"🎩",formal:"🎭",abbr:"✂️",vowels:"🔡",gaps:"🧩",gaps2:"💼",art:"🚔",qa:"💬",tf:"⚖️",choose:"🎯",match:"🔗",order:"🔀",qaL:"💬",tfL:"⚖️",gaps2L:"✍️",verA:"🅰️",verB:"🅱️",verC:"🌿",verD:"🟣"};
 window.GROUPS=[
 {id:"vers",c:"cocoa",ic:"📝",ar:"نماذج الامتحان",sub:"نماذج رسمية من مدرس المادة نفسه",secs:["model","verA","verB","verC","verD"],tip:{t:"كيف تستعملها",b:["هذي نماذج امتحان رسمية من مدرس المادة نفسه: ورقته مع النماذج A و B و C و D بنص مفاتيحه.","حلّ نموذجاً كاملاً مرة واحدة، ثم أعد أخطاءك من «أخطائي».","كل نموذج فيه Q1 B و Q2 B و Q3 و Q4. القطعة المقروءة (Q1 A) وتحويلات القواعد (Q2 A) غير موجودة هنا.","Q3 B مطابقة: اربط بالمعنى وليس بالترتيب."]}},
 {id:"top",c:"gold",ic:"⭐",ar:"الأهم",sub:"★ الوزاري وما استعمله المدرس",secs:["top"],open:1,tip:{t:"متى تستعمله",b:["إذا ضاق الوقت ابدأ بهذا القسم.","حلّه حتى تتجاوز 90% صح، ثم ارجع لباقي الأقسام."]}},
-{id:"A",c:"indigo",ic:"🔤",ar:"إسقاطات وإملاء",sub:"أحرف العلة · أول حرف · اختصارات · مرادفات",secs:["vowels","first","abbr","formal"],open:1,tip:{t:"طريقة الحفظ",b:["غطِّ الجواب واكتب الكلمة كاملة من ذاكرتك، القراءة وحدها لا تكفي.","في أحرف العلة: انطق الكلمة في رأسك وأرجع a e i o u مكانها.","الرسمي في المرادفات أطول، وغير الرسمي كلمة يومية قصيرة."],chips:["co. = company","comp. = computer","appt. = appointment","exp. = experience","freq. = frequent","occurred → happened","injured → hurt","alerted → called","investigate → find out","property → things","robber → burglar"]}},
-{id:"B",c:"teal",ic:"📖",ar:"تعاريف ومفردات",sub:"المطار · الجيش · البيوت والرادار · Pride and Prejudice",secs:["def","mean","txtdef","pride"],tip:{t:"طريقة الحفظ",b:["قسّمها حسب المكان: المطار 8، الجيش 7، البيوت والرادار 14، Pride and Prejudice 12.","اكتب الكلمة 3 مرات ثم غطّها وأعد كتابتها.","انتبه للإملاء في هذه الكلمات:"],chips:["customs (تنتهي بـ s)","maintenance","jewellery","unbelievably","sentimental value","essential","anxiety","indifference","inheritance","injustice","malicious","reflection","excessive"]}},
-{id:"C",c:"violet",ic:"🧩",ar:"إكمال الجمل",sub:"قطعة الشرطة · الوظائف · الراديو والسلامة",secs:["art","gaps2","gaps"],tip:{t:"طريقة الحفظ",b:["اقرأ الجملة كلها وخمّن الكلمة قبل أن تنظر إلى الصندوق.","كل كلمة في الصندوق تُستعمل مرة واحدة، اشطب ما استعملته.","سلسلة قطعة الشرطة بالترتيب:"],chips:["crime scene → fingerprints → investigating → arrest → pickpocket → unattended → disposed of → witness"]}},
-{id:"D",c:"green",ic:"🕵️",ar:"أسئلة القطع",sub:"أسئلة وأجوبة · صح وخطأ",secs:["qa","tf"],tip:{t:"طريقة الحفظ",b:["احفظ الجواب جملة كاملة، وكثير منها يبدأ بـ Because.","في الصح والخطأ ركّز على الجمل الخاطئة وملاحظتها تحتها.","أسئلة Pride and Prejudice تدور حول Wickham و Darcy والوصية."]}},
-{id:"E",c:"rust",ic:"🎯",ar:"اختيار ومطابقة وترتيب",sub:"أسهل الأقسام",secs:["choose","match","order"],tip:{t:"طريقة الحفظ",b:["الاختيار: اقرأ الجملة بصوت عالٍ مع كل خيار وخذ الأنسب.","المطابقة: اربط بالمعنى وليس بالترتيب.","ترتيب الكلمات: ابدأ بالفاعل ثم الفعل ثم باقي الجملة."]}}
+{id:"ex",c:"indigo",ic:"🔤",ar:"تمارين الكتاب",sub:"أحرف العلة · تعاريف · اختصارات · مرادفات · اختيار · مطابقة · ترتيب",secs:["vowels","first","def","mean","abbr","formal","gaps2","choose","match","order"],tip:{t:"طريقة الحفظ",b:["غطِّ الجواب واكتب الكلمة كاملة من ذاكرتك، القراءة وحدها لا تكفي.","في أحرف العلة: انطق الكلمة في رأسك وأرجع a e i o u مكانها.","الرسمي في المرادفات أطول، وغير الرسمي كلمة يومية قصيرة.","الاختيار: اقرأ الجملة بصوت عالٍ مع كل خيار وخذ الأنسب. المطابقة: اربط بالمعنى وليس بالترتيب.","ترتيب الكلمات: ابدأ بالفاعل ثم الفعل ثم باقي الجملة."],chips:["co. = company","comp. = computer","appt. = appointment","exp. = experience","freq. = frequent","occurred → happened","injured → hurt","alerted → called","investigate → find out","property → things","robber → burglar"]}},
+{id:"reading",c:"teal",ic:"📰",ar:"قطع الكتاب",sub:"السرقة والرادار والسلامة · أسئلة وأجوبة · صح وخطأ · إكمال",secs:["art","qa","tf","txtdef","gaps"],tip:{t:"طريقة الحفظ",b:["احفظ الجواب جملة كاملة، وكثير منها يبدأ بـ Because.","في الصح والخطأ ركّز على الجمل الخاطئة وملاحظتها تحتها.","قطعة الشرطة: اقرأ الجملة كلها وخمّن الكلمة قبل أن تنظر إلى الصندوق، وكل كلمة تُستعمل مرة واحدة.","انتبه للإملاء: customs و maintenance و jewellery و unbelievably و sentimental value و essential.","سلسلة قطعة الشرطة بالترتيب:"],chips:["crime scene → fingerprints → investigating → arrest → pickpocket → unattended → disposed of → witness"]}},
+{id:"lit",c:"burg",ic:"🎩",ar:"الأدب",sub:"Pride and Prejudice · إليزابيث ودارسي وويكهام",secs:["pride","qaL","tfL","gaps2L"],tip:{t:"طريقة الحفظ",b:["أسئلة Pride and Prejudice تدور حول Wickham و Darcy والوصية.","احفظ الجواب جملة كاملة، وركّز في الصح والخطأ على ملاحظة الجملة الخاطئة.","انتبه للإملاء في هذه الكلمات:"],chips:["anxiety","indifference","inheritance","injustice","malicious","reflection","excessive"]}}
 ];
 
 </script>
