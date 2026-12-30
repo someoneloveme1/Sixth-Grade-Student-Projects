@@ -47,7 +47,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px soli
 .st{color:var(--star);font-weight:700}
 
 /* groups: each list has its own solid deep color, same in both themes so white text stays readable */
-.g-burg{--gc:#8e2f4f}.g-gold{--gc:#936014}.g-indigo{--gc:#2b4bb8}.g-teal{--gc:#0e756b}.g-violet{--gc:#6a3fb5}.g-green{--gc:#25744a}.g-rust{--gc:#b0501d}
+.g-burg{--gc:#8e2f4f}.g-gold{--gc:#936014}.g-indigo{--gc:#2b4bb8}.g-teal{--gc:#0e756b}.g-violet{--gc:#6a3fb5}.g-green{--gc:#25744a}.g-rust{--gc:#b0501d}.g-cocoa{--gc:#7a4b2a}
 .grp{margin-bottom:14px}
 .grp>.ghd{border-radius:16px;display:flex;align-items:center;gap:14px;padding:14px 16px;color:#fff;min-height:44px;
   background:radial-gradient(circle at 10% 130%,rgba(255,255,255,.2) 0 42px,transparent 43px),radial-gradient(circle at 94% -25%,rgba(255,255,255,.16) 0 56px,transparent 57px),var(--gc)}
@@ -302,10 +302,10 @@ EX.push({id:"qa",en:"Questions and answers",ar:"أسئلة وأجوبة النص
 {q:"What else did the robber steal?",a:"The robber stole some money and jewellery.",ar:"سرق اللص بعض المال والمجوهرات",p:"p.38 B4"},
 {q:"Why is Sue's father getting the window lock replaced?",a:"Because the police think that the robber got in the house through the window.",ar:"لأن الشرطة تعتقد أن اللص دخل البيت من النافذة",p:"p.38 B5"},
 {q:"Why should people think about home safety?",a:"Because hundreds of houses are robbed every year.",ar:"لأن مئات البيوت تتعرض للسرقة كل عام",p:"p.40 A1"},
-{q:"What do thieves usually steal from homes?",a:"Money, jewellery, computers and TV sets.",ar:"المال والمجوهرات والحواسيب وأجهزة التلفاز",p:"p.40 A2"},
+{q:"What do thieves usually steal from homes?",a:"Money, jewellery, computers and even television sets.",ar:"المال والمجوهرات والحواسيب وأجهزة التلفاز",p:"p.40 A2"},
 {q:"Who often buys stolen property without realizing it?",a:"People in general.",ar:"عامة الناس",p:"p.40 A3",s:1},
 {q:"How can people prevent burglars from entering through windows?",a:"By using good locks and locking them.",ar:"بأقفال جيدة وإغلاقها دائماً",p:"p.40 A4"},
-{q:"Where should people avoid planting trees and bushes for better safety?",a:"Near windows (burglars hide there).",ar:"قرب النوافذ (يختبئ اللصوص خلفها)",p:"p.40 A5",s:1},
+{q:"Where should people avoid planting trees and bushes for better safety?",a:"Near the windows, because burglars can hide behind them.",ar:"قرب النوافذ (يختبئ اللصوص خلفها)",p:"p.40 A5",s:1},
 {q:"When did police officers start using radar speed guns?",a:"Over 70 years ago.",ar:"قبل أكثر من 70 سنة",p:"p.44 A1"},
 {q:"What happens when radio waves from a radar speed gun hit a car that's stopped?",a:"They are the same when they bounce back to the gun.",ar:"تعود الموجات إلى المسدس بالتردد نفسه",p:"p.44 A2"},
 {q:"Can radar guns take pictures?",a:"Some of them can.",ar:"بعضها يستطيع ذلك",p:"p.44 A3"},
@@ -314,9 +314,9 @@ EX.push({id:"qa",en:"Questions and answers",ar:"أسئلة وأجوبة النص
 {q:"How can mistakes with radar speed guns be avoided?",a:"Police officers are trained to use them properly and they are checked and fixed regularly.",ar:"بتدريب الشرطة على استخدامها وفحصها وإصلاحها بانتظام",p:"p.44 A6"},
 {q:"Why was Mr Wickham not able to look for legal advice?",a:"Because the will was informal.",ar:"لأن الوصية كانت غير رسمية",p:"L4 B1",s:1},
 {q:"Why does Mr Wickham think Mr Darcy chose to doubt the will?",a:"Because he disliked him / was jealous of him.",ar:"لأنه كان يكرهه / يغار منه",p:"L4 B2"},
-{q:"How old is Mr Wickham now?",a:"20 years old (he was \"of age\", e.g. 18, two years ago).",ar:"عمره 20 سنة (بلغ سن الرشد: 18 قبل سنتين)",p:"L4 B3"},
+{q:"How old is Mr Wickham now?",a:"He is 20 years old.",n:"He was \"of age\" (18) two years ago.",ar:"عمره 20 سنة (بلغ سن الرشد: 18 قبل سنتين)",p:"L4 B3"},
 {q:"What does Mr Wickham think of himself and Mr Darcy?",a:"He thinks that they are very different sorts of men.",ar:"يظن أنهما نوعان مختلفان جداً من الرجال",p:"L4 B4"},
-{q:"Why doesn't Mr Wickham disgrace Mr Darcy publicly?",a:"He doesn't disgrace him because of his father.",ar:"لا يفضحه احتراماً لوالده",p:"L4 B5"},
+{q:"Why doesn't Mr Wickham disgrace Mr Darcy publicly?",a:"Because of Mr Darcy's father.",ar:"لا يفضحه احتراماً لوالده",p:"L4 B5"},
 {q:"What does Elizabeth think of Mr Wickham after he told her what happened?",a:"She thinks he is even more handsome than before.",ar:"ترى أنه أوسم مما كان",p:"L4 B6"}
 ]});
 
@@ -371,9 +371,210 @@ EX.splice(1,0,{id:"top",en:"Most important",ar:"الأهم",items:items});
 })();
 
 </script>
-<script>window.SECICON={model:"🎓",top:"⭐",def:"✈️",mean:"🪖",txtdef:"📰",first:"🔠",pride:"🎩",formal:"🎭",abbr:"✂️",vowels:"🔡",gaps:"🧩",gaps2:"💼",art:"🚔",qa:"💬",tf:"⚖️",choose:"🎯",match:"🔗",order:"🔀"};
+<script>(function(){
+// Real exam versions A-D (answer keys). Q1 A reading texts and Q2 A grammar are not included.
+function mk(id,ar,en,L,parts){
+  var it=[];
+  parts.forEach(function(P){
+    P.items.forEach(function(x,i){
+      var o={q:x[0],a:x[1],p:L+" · "+P.tag+(i+1)};
+      if(P.kind==="opt")o.o=x[2];
+      if(P.kind==="tf"){o.t=1;o.q=x[0]+" ( True / False )"}
+      if(P.kind==="box")o.box=P.box;
+      if(P.kind==="mat")o.o=P.ends;
+      if(P.kind==="gap"&&x[2])o.alt=x[2];
+      if(P.kind==="mix"){if(x[2])o.o=x[2];if(x[3]){o.t=1;o.q=x[0]+" ( True / False )"}}
+      if(P.kind==="mixalt"){if(x[2])o.alt=x[2]}
+      it.push(o)});
+  });
+  EX.push({id:id,en:en,ar:ar,items:it});
+}
+/* ---------- Version A ---------- */
+mk("verA","نموذج A","Exam Version A","A",[
+{tag:"Q1 B",kind:"mix",items:[
+["Where do pickpockets often commit crimes?","They often commit crimes in crowded areas."],
+["Who called the police?","Mr Smith",["Sue","Mr Smith","Mrs Smith"]],
+["What is a radar detector?","Machines that make a beeping sound when they detect a radar gun."],
+["Why is Sue happy that the robber left before her father went downstairs?","Because he didn't get hurt."],
+["Police departments don't use radar guns anymore.","F",null,1],
+["If used properly and checked regularly, radar speed guns rarely make ____.","mistakes"]]},
+{tag:"Q2 B",kind:"opt",items:[
+["When you get in a car, you ____ put on your seat belt.","must",["must","mustn't","don't have to"]],
+["____ I ask who's calling?","May",["Will","May","Do"]],
+["We left two hours early. We ____ miss the plane.","shouldn't",["should","shouldn't","mustn't"]],
+["____ we take the train to the airport?","Shall",["Shall","Could","Should"]],
+["The wind made the leaves ____.","fall",["fall","to fall","fell"]]]},
+{tag:"Q3 A",kind:"box",box:"wear · unattended · pilot · if · secretary · shall",items:[
+["The thief also stole some baggage that a passenger had left ____ in the waiting room.","unattended"],
+["____ we stop for lunch?","shall"],
+["When you ride a motorcycle, you must ____ a helmet.","wear"],
+["I'll keep an eye on your bags ____ you want.","if"],
+["Salwa works with the director of the company. She writes all his letters and answers the telephone. She is his ____.","secretary"],
+["Captain Yousouf has been a ____ for ten years now. At the moment, he flies planes from Europe to the Gulf.","pilot"]]},
+{tag:"Q3 B",kind:"mat",ends:["he should know how to use this software.","unless you put it in the fridge.","because it's very easy.","scared of heights.","if I drink a lot of coffee.","because I don't want to be late again."],items:[
+["You shouldn't have any trouble doing the work","because it's very easy."],
+["I must get up early tomorrow","because I don't want to be late again."],
+["If he's used computers before,","he should know how to use this software."],
+["I can't get to sleep","if I drink a lot of coffee."],
+["I might have become an engineer if I hadn't been","scared of heights."],
+["Food goes bad","unless you put it in the fridge."]]},
+{tag:"Q3 C",kind:"gap",items:[
+["rules that everybody in the country must follow = l____","laws"],
+["there is nothing in it = e____","empty"],
+["driving lic. , driving licence ; office bldgs. , ____","office buildings"],
+["occurred , happened ; injured , ____","hurt"],
+["not allowed by law = i____","illegal"],
+["scrty grds , security guards ; plc offcrs , ____","police officers"]]},
+{tag:"Q4 A",kind:"mix",items:[
+["Why were Bingley's sisters worried about Elizabeth's appearance?","Because they see it as a sign of status."],
+["Who defends Elizabeth's appearance?","Mr Bingley",["Mr Bingley","Mr Darcy","Mrs Hurst","Caroline"]],
+["Mr Wickham and Mr Darcy were never close.","F",null,1],
+["Why doesn't Mr Wickham disgrace Mr Darcy publicly?","Because of Mr Darcy's father."],
+["hate = dislike ; missing = l____","lack"],
+["Mr Darcy's father was not as ____ to his son. ( first letter: a )","attached"]]}
+]);
+/* ---------- Version B ---------- */
+mk("verB","نموذج B","Exam Version B","B",[
+{tag:"Q1 B",kind:"mix",items:[
+["In what subject will Sue have to rewrite a report?","Science",["English","History","Science"]],
+["Police officers use ____ to make sure people are not driving too fast.","radar speed guns"],
+["Why is Sue upset that her father's computer was stolen?","Because her Science report was on the hard disk."],
+["Some radar guns are shaped a bit like guns.","T",null,1],
+["Who often buys stolen property without realizing it?","People in general."],
+["Radar speed guns work in both directions, so you can get a ____ even after you've passed the police officer.","ticket"]]},
+{tag:"Q2 B",kind:"opt",items:[
+["There's petrol in the car, so you ____ go to the petrol station.","don't have to",["must","mustn't","don't have to"]],
+["____ I help you with your baggage?","Shall",["Shall","Would","Must"]],
+["Good morning. ____ Mr Hazem?","Is that",["Are you","Is that","Is it"]],
+["The police found fingerprints at the scene. They ____ arrest the thief soon.","should",["should","shouldn't","mustn't"]],
+["You've got a lot of bags. I'll stay here with them ____ you want.","if",["if","sure","got"]],
+["A person who fixes and installs pipes for water is a ____.","plumber",["plumber","surgeon","lawyer"]]]},
+{tag:"Q3 A",kind:"box",box:"witness · let's · should · architect · pay · lifeguard",items:[
+["You know, you ____ get a driving licence. You're old enough to drive.","should"],
+["\"Who designed that amazing building?\" \"My uncle. He's a famous ____, you know.\"","architect"],
+["____ get some magazines to read on the plane!","let's"],
+["You must ____ a fine when you get a ticket.","pay"],
+["The police spoke to a ____ who said she had seen him steal the items.","witness"],
+["Jameel nearly drowned at the beach yesterday. Luckily, the ____ saw him and rescued him.","lifeguard"]]},
+{tag:"Q3 B",kind:"mat",ends:["he always loses them.","because there isn't much traffic.","if I come home late.","she should get it by Monday.","on a weekend trip.","scared of blood."],items:[
+["It shouldn't take me more than 15 minutes to drive there","because there isn't much traffic."],
+["You needn't take so much baggage","on a weekend trip."],
+["If you send the letter today,","she should get it by Monday."],
+["If I lend my brother my earphones","he always loses them."],
+["I would have been a doctor if I hadn't been","scared of blood."],
+["My parents get worried","if I come home late."]]},
+{tag:"Q3 C",kind:"gap",items:[
+["get information about a crime = i____","investigate"],
+["bags and suitcases that carry your possessions on a journey = b____","baggage"],
+["avail. at wknds. , available at weekends ; 18 yrs. , ____","18 years"],
+["injured , hurt ; alerted , ____","called"],
+["not friendly = e____","enemy"],
+["mtl dtctr , metal detector ; X-ry mchn , ____","X-ray machine"]]},
+{tag:"Q4 A",kind:"mix",items:[
+["Why is Caroline worried about Mr Darcy's opinion of Elizabeth?","Because she wants to marry him."],
+["Who compliments Elizabeth's eyes?","Mr Darcy",["Mr Bingley","Mr Darcy","Mrs Hurst","Caroline"]],
+["Mr Wickham thinks Mr Darcy is jealous of him.","T",null,1],
+["Why was Mr Wickham not able to look for legal advice?","Because the will was informal."],
+["hate = dislike ; a lot, too much = e____","excessive"],
+["Elizabeth ____ Mr Darcy of being cruel. ( first letter: a )","accused"]]}
+]);
+/* ---------- Version C ---------- */
+mk("verC","نموذج C","Exam Version C","C",[
+{tag:"Q1 B",kind:"mix",items:[
+["Where do police officers go when a crime has been committed?","They go to visit the crime scene."],
+["In a crime scene, they try to find ____, like fingerprints and footprints.","evidence"],
+["When did police officers start using radar speed guns?","Over 70 years ago."],
+["How many robberies had there been before this one?","four",["three","four","five"]],
+["What do thieves usually steal from homes?","Money, jewellery, computers and even television sets."],
+["Radar detectors are not permitted in many places, so you can receive a ____ for having one.","fine"]]},
+{tag:"Q2 B",kind:"opt",items:[
+["Please put out your cigarette. You ____ smoke in the police station.","mustn't",["must","mustn't","needn't"]],
+["____ I see your ticket, please?","Can",["Can","Shall","Will"]],
+["I'm calling ____ your advert in yesterday's paper.","about",["about","because","for"]],
+["He studied hard. He ____ fail the exam.","shouldn't",["should","shouldn't","mustn't"]],
+["The roads are empty, so it ____ take that long.","shouldn't",["should","shouldn't","got"]],
+["I'm ____ my computer repaired.","getting",["getting","get","got"]]]},
+{tag:"Q3 A",kind:"box",box:"let's · pickpocket · drive · should · journalist · tour guide",items:[
+["You mustn't ____ without your seat belt on.","drive"],
+["Police caught a ____ who had stolen several wallets and mobile phones at the airport.","pickpocket"],
+["My sister is a ____. She takes tourists sightseeing in London every day.","tour guide"],
+["That's a good idea. ____ get some petrol, too.","let's"],
+["Have you read the article about dhows in this magazine? It's by my aunt, who is a ____.","journalist"],
+["You ____ always keep your passport in the same place.","should"]]},
+{tag:"Q3 B",kind:"mat",ends:["your job will be to encourage people to buy.","if you want to pass the exam.","so unfit.","to take our passports.","because it's a very nice hotel.","leave so soon."],items:[
+["They should be very comfortable","because it's a very nice hotel."],
+["We mustn't forget","to take our passports."],
+["I don't have to","leave so soon."],
+["If you work in marketing","your job will be to encourage people to buy."],
+["I would have stayed in the police force if I hadn't been","so unfit."],
+["You need to improve your English","if you want to pass the exam."]]},
+{tag:"Q3 C",kind:"gap",items:[
+["put someone in prison = a____","arrest"],
+["say you are carrying something you need to pay duty on = d____","declare"],
+["appointment , appt. ; computer , ____","comp.",["comp"]],
+["alerted , called ; investigate , ____","find out"],
+["people who break the speed limit = s____","speeders"],
+["fngrprnts , fingerprints ; ftprnts , ____","footprints"]]},
+{tag:"Q4 A",kind:"mix",items:[
+["Why does Louisa call Elizabeth 'an excellent walker'?","To make fun of the fact that she walked a long way to the estate."],
+["Who thinks Jane won't marry well?","Mrs Hurst",["Mr Bingley","Mr Darcy","Mrs Hurst","Caroline"]],
+["Mr Darcy's father did not leave anything for his godson.","F",null,1],
+["How old is Mr Wickham now?","He is 20 years old."],
+["hate = dislike ; fear = a____","anxiety"],
+["Elizabeth is surprised they ignored the terms of the ____. ( first letter: i )","inheritance"]]}
+]);
+/* ---------- Version D ---------- */
+mk("verD","نموذج D","Exam Version D","D",[
+{tag:"Q1 B",kind:"mix",items:[
+["How can witnesses help the police?","They can tell the police what a criminal looks like and what time a crime was committed."],
+["What woke Sue up?","a loud noise",["the police","the telephone","a loud noise"]],
+["The police officers watch crowded places where ____ often commit crimes.","pickpockets"],
+["Can radar guns take pictures?","Some of them can."],
+["Radar guns don't need any maintenance.","F",null,1],
+["Where should people avoid planting trees and bushes for better safety?","Near the windows, because burglars can hide behind them."]]},
+{tag:"Q2 B",kind:"opt",items:[
+["If you see an accident, you ____ go to the police station and give a statement as a witness.","have to",["mustn't","have to","needn't"]],
+["You ____ keep your passport in a safe place.","should",["should","shouldn't","mustn't"]],
+["All right then, ____ you like to come in for an appointment?","would",["would","do","will"]],
+["He learnt about computers in the military. He ____ be able to help me fix mine.","should",["should","shouldn't","mustn't"]],
+["But make ____ you check our insurance, too, OK?","sure",["sure","got","if"]],
+["A person who designs buildings is an ____.","architect",["architect","engineer","journalist"]]]},
+{tag:"Q3 A",kind:"box",box:"lifeguard · will · commit · disposed of · shall · journalist",items:[
+["Have you read the article about dhows in this magazine? It's by my aunt, who is a ____.","journalist"],
+["Of course. I ____ show you on the map if you like.","will"],
+["Jameel nearly drowned at the beach yesterday. Luckily, the ____ saw him and rescued him.","lifeguard"],
+["If you ____ a crime, the police will arrest you.","commit"],
+["The thief had ____ the stolen property when the police found him.","disposed of"],
+["____ we get a taxi to the airport?","shall"]]},
+{tag:"Q3 B",kind:"mat",ends:["the eye test.","so I should be able to talk to most of the visitors.","more languages.","to drive a lorry.","wear a uniform at her new job.","you can work in the tourist industry."],items:[
+["I can speak English and Arabic,","so I should be able to talk to most of the visitors."],
+["You need to get a special licence","to drive a lorry."],
+["I would have trained as a pilot if I had passed","the eye test."],
+["If you're good at languages","you can work in the tourist industry."],
+["I could have been a good tour guide if I'd spoken","more languages."],
+["She has to","wear a uniform at her new job."]]},
+{tag:"Q3 C",kind:"gap",items:[
+["a person who saw or heard something at the time of a crime = w____","witness"],
+["when passengers or bags are inspected = s____","screening"],
+["experience , exp. ; frequent , ____","freq.",["freq"]],
+["investigate , find out ; robber , ____","burglar"],
+["to measure using maths = c____","calculate"],
+["cstms ffcrs , customs officers ; cmptr tchncns , ____","computer technicians"]]},
+{tag:"Q4 A",kind:"mix",items:[
+["Why does Elizabeth only like Mr Bingley?","Because he cared about her and Jane."],
+["Who comments on Elizabeth's dirty clothes?","Caroline",["Mr Bingley","Mr Darcy","Mrs Hurst","Caroline"]],
+["Elizabeth thinks Mr Wickham is a good man.","T",null,1],
+["Why does Mr Wickham think Mr Darcy chose to doubt the will?","Because he disliked him / was jealous of him."],
+["hate = dislike ; messy = u____","untidy"],
+["Mr Darcy often ____ Elizabeth. ( first letter: i )","irritated"]]}
+]);
+})();
+
+</script>
+<script>window.SECICON={model:"🎓",top:"⭐",def:"✈️",mean:"🪖",txtdef:"📰",first:"🔠",pride:"🎩",formal:"🎭",abbr:"✂️",vowels:"🔡",gaps:"🧩",gaps2:"💼",art:"🚔",qa:"💬",tf:"⚖️",choose:"🎯",match:"🔗",order:"🔀",verA:"🅰️",verB:"🅱️",verC:"🌿",verD:"🟣"};
 window.GROUPS=[
 {id:"exam",c:"burg",ic:"🎓",ar:"امتحان الأستاذ",sub:"ورقة المدرس بنصها",secs:["model"],open:1,tip:{t:"طريقة الحل",b:["حلّه مرتين: مرة بالكتابة، ومرة تغطي فيها الجواب وتتذكر.","الورقة: Q3 A إكمال بصندوق كلمات، Q3 B مطابقة، Q3 C إملاء وأحرف علة، Q4 أسئلة Pride and Prejudice.","كل خطأ يدخل في «أخطائي»، أعده حتى تفرغ القائمة."]}},
+{id:"vers",c:"cocoa",ic:"📝",ar:"نماذج الامتحان",sub:"النماذج الأربعة A و B و C و D · نص المفاتيح",secs:["verA","verB","verC","verD"],tip:{t:"كيف تستعملها",b:["هذي أسئلة الامتحان الحقيقي بنص مفاتيح المدرس: Q1 B و Q2 B و Q3 و Q4.","القطعة المقروءة (Q1 A) وتحويلات القواعد (Q2 A) غير موجودة هنا.","حلّ نموذجاً كاملاً مرة واحدة، ثم أعد أخطاءك من «أخطائي».","Q3 B مطابقة: اربط بالمعنى وليس بالترتيب."]}},
 {id:"top",c:"gold",ic:"⭐",ar:"الأهم",sub:"★ الوزاري وما استعمله المدرس",secs:["top"],open:1,tip:{t:"متى تستعمله",b:["إذا ضاق الوقت ابدأ بهذا القسم.","حلّه حتى تتجاوز 90% صح، ثم ارجع لباقي الأقسام."]}},
 {id:"A",c:"indigo",ic:"🔤",ar:"إسقاطات وإملاء",sub:"أحرف العلة · أول حرف · اختصارات · مرادفات",secs:["vowels","first","abbr","formal"],open:1,tip:{t:"طريقة الحفظ",b:["غطِّ الجواب واكتب الكلمة كاملة من ذاكرتك، القراءة وحدها لا تكفي.","في أحرف العلة: انطق الكلمة في رأسك وأرجع a e i o u مكانها.","الرسمي في المرادفات أطول، وغير الرسمي كلمة يومية قصيرة."],chips:["co. = company","comp. = computer","appt. = appointment","exp. = experience","freq. = frequent","occurred → happened","injured → hurt","alerted → called","investigate → find out","property → things","robber → burglar"]}},
 {id:"B",c:"teal",ic:"📖",ar:"تعاريف ومفردات",sub:"المطار · الجيش · البيوت والرادار · Pride and Prejudice",secs:["def","mean","txtdef","pride"],tip:{t:"طريقة الحفظ",b:["قسّمها حسب المكان: المطار 8، الجيش 7، البيوت والرادار 14، Pride and Prejudice 12.","اكتب الكلمة 3 مرات ثم غطّها وأعد كتابتها.","انتبه للإملاء في هذه الكلمات:"],chips:["customs (تنتهي بـ s)","maintenance","jewellery","unbelievably","sentimental value","essential","anxiety","indifference","inheritance","injustice","malicious","reflection","excessive"]}},
