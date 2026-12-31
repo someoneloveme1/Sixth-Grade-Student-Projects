@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>:root{color-scheme:light}body{margin:0}[hidden]{display:none!important}</style>
+<title>إنكليزي يونت 1</title>
+<meta name="claude:search" content="Arabic-language memorization trainer for English Unit 1 of the Iraqi Grade 12 workbook. It uses the exact workbook questions: body and health vocabulary, prefixes, phrasal verbs, linking words, reading passages, Pride and Prejudice and the unit test. Study with answers covered, or take a typed quiz that checks spelling. Flashcard and quiz app in blue.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&family=Inter:wght@400;600;700&display=swap">
+<style>
+/* Layout: one column app. Home = grid of section cards; quiz = single large card; study = covered list. */
+:root{
+  --bg:#f3f6fb; --surface:#ffffff; --fg:#13203a; --muted:#52627d; --line:#d6deec;
+  --accent:#1b4bd4; --accent-soft:#e2eafc; --star:#c77a00; --star-soft:#fff0d1;
+  --ok:#14804a; --ok-soft:#dcf5e8; --bad:#c0302f; --bad-soft:#fde4e3;
+  --f-ar:"Cairo","Segoe UI",Tahoma,sans-serif; --f-en:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0c1424; --surface:#141f36; --fg:#e8eefb; --muted:#9bacc8; --line:#263552;
+  --accent:#8fb0ff; --accent-soft:#1b2c52; --star:#ffbf47; --star-soft:#3a2c10;
+  --ok:#5fd69a; --ok-soft:#133b29; --bad:#ff8c88; --bad-soft:#431b1b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c1424; --surface:#141f36; --fg:#e8eefb; --muted:#9bacc8; --line:#263552;
+  --accent:#8fb0ff; --accent-soft:#1b2c52; --star:#ffbf47; --star-soft:#3a2c10;
+  --ok:#5fd69a; --ok-soft:#133b29; --bad:#ff8c88; --bad-soft:#431b1b; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-ar);font-size:16px;line-height:1.5;
+  padding-block:22px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:900px;margin:0 auto}
+.emb .wrap{max-width:1100px}
+.emb,.emb body{background:transparent}
+h1{font-size:1.7rem;margin:0 0 4px;line-height:1.25;text-wrap:balance}
+.sub{color:var(--muted);margin:0 0 18px}
+.en{font-family:var(--f-en);direction:ltr;unicode-bidi:isolate}
+button{font:700 1rem var(--f-ar);cursor:pointer;border-radius:10px;border:2px solid var(--accent);background:var(--accent-soft);color:var(--accent);padding:9px 16px;min-height:44px}
+button.solid{background:var(--accent);color:var(--bg)}
+button.ghost{border-color:var(--line);background:transparent;color:var(--fg)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;align-items:center}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
+.chip.star[aria-pressed="true"]{background:var(--star);border-color:var(--star);color:#1d1400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.sec{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.sec h2{font-size:1.15rem;margin:0}
+.sec .meta{color:var(--muted);font-size:.9rem}
+.prog{height:6px;background:var(--line);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--ok);width:0}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.row button{flex:1}
+.st{color:var(--star);font-weight:700}
+
+/* groups: each list has its own solid deep color, same in both themes so white text stays readable */
+.g-burg{--gc:#8e2f4f}.g-gold{--gc:#936014}.g-indigo{--gc:#2b4bb8}.g-teal{--gc:#0e756b}.g-violet{--gc:#6a3fb5}.g-green{--gc:#25744a}.g-rust{--gc:#b0501d}.g-cocoa{--gc:#7a4b2a}
+.grp{margin-bottom:14px}
+.grp>.ghd{border-radius:16px;display:flex;align-items:center;gap:14px;padding:14px 16px;color:#fff;min-height:44px;
+  background:radial-gradient(circle at 10% 130%,rgba(255,255,255,.2) 0 42px,transparent 43px),radial-gradient(circle at 94% -25%,rgba(255,255,255,.16) 0 56px,transparent 57px),var(--gc)}
+.gi{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:1.6rem;flex:none}
+.gt{flex:1;min-width:0;display:flex;flex-direction:column}
+.gt b{font-size:1.25rem;line-height:1.3}
+.gt small{opacity:.9;font-size:.85rem;line-height:1.4}
+.ring{--p:0;width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;background:conic-gradient(#fff calc(var(--p)*1%),rgba(255,255,255,.3) 0)}
+.ring b{width:41px;height:41px;border-radius:50%;background:var(--gc);display:grid;place-items:center;font-size:.78rem;color:#fff}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin-bottom:6px;scroll-snap-type:x proximity;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+@media (min-width:700px){.tabs{flex-wrap:wrap;overflow:visible}}
+.tab{flex:none;scroll-snap-align:start;white-space:nowrap;border:2px solid var(--gc);background:transparent;color:var(--fg);border-radius:12px;padding:8px 14px}
+.tab[aria-selected="true"]{background:var(--gc);color:#fff}
+.gb{padding:14px 0 0;display:flex;flex-direction:column;gap:14px}
+.stt{flex:1;min-width:0}
+.grp .grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.tip{border:2px dashed var(--gc);border-radius:12px;padding:12px 14px;background:var(--bg)}
+.tip ul{margin:6px 0 0;padding-inline-start:20px;display:grid;gap:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cp{background:var(--gc);color:#fff;border-radius:99px;padding:3px 12px;font-size:.92rem;font-weight:600}
+.grp .sec{border-top:5px solid var(--gc)}
+.grp .sec h2{display:flex;gap:8px;align-items:center}
+.si{font-size:1.35rem}
+.grp .prog i{background:var(--gc)}
+.grp .row button.solid{background:var(--gc);border-color:var(--gc);color:#fff}
+.grp .row button.ghost{border-color:var(--gc);color:var(--fg)}
+/* quiz */
+.top{display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.top .t{flex:1;min-width:0;font-weight:700}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.tag{display:flex;gap:8px;align-items:center;font-size:.85rem;color:var(--muted)}
+.badge{background:var(--star-soft);color:var(--star);border-radius:99px;padding:1px 10px;font-weight:700}
+.box{direction:ltr;font-family:var(--f-en);background:var(--accent-soft);color:var(--accent);border-radius:10px;padding:10px 14px;font-size:.95rem;overflow-wrap:anywhere}
+.q{direction:ltr;text-align:left;font-family:var(--f-en);font-size:1.4rem;line-height:1.45;font-weight:600;overflow-wrap:anywhere}
+.blank{display:inline-block;min-width:3.2em;border-bottom:3px solid var(--accent);margin:0 3px}
+textarea,input{width:100%;box-sizing:border-box;font:600 1.25rem var(--f-en);direction:ltr;padding:12px 14px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--fg);resize:vertical}
+.opts{display:grid;gap:10px}
+.opts button{direction:ltr;text-align:left;font-family:var(--f-en);font-size:1.1rem;font-weight:600;border-color:var(--line);background:var(--bg);color:var(--fg)}
+.opts button.right{border-color:var(--ok);background:var(--ok-soft)}
+.opts button.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.tfb{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tfb button{font-size:1.3rem;padding:16px}
+.hint{color:var(--muted);font-size:1.05rem}
+.fb{border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.fb.ok{background:var(--ok-soft);color:var(--fg);border:1px solid var(--ok)}
+.fb.no{background:var(--bad-soft);color:var(--fg);border:1px solid var(--bad)}
+.fb b.h{font-size:1.1rem}
+.fb .ans{direction:ltr;text-align:left;font-family:var(--f-en);font-size:1.75rem;line-height:1.3;font-weight:700;overflow-wrap:anywhere}
+.fb .you{direction:ltr;text-align:left;font-family:var(--f-en);color:var(--muted);overflow-wrap:anywhere}
+.score{font-size:3rem;font-weight:700;color:var(--accent);margin:0}
+/* study */
+.list{display:grid;gap:10px}
+.li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:6px;min-width:0}
+.li .q{font-size:1.15rem}
+.li .a{direction:ltr;text-align:left;font-family:var(--f-en);font-weight:700;color:var(--accent);font-size:1.6rem;line-height:1.3;overflow-wrap:anywhere}
+.li .ar{color:var(--muted);font-size:1.15rem}
+.li.h .cv{filter:blur(9px);cursor:pointer;user-select:none}
+.li .tg{justify-self:start;min-height:40px;padding:6px 14px;font-size:.95rem}
+.li .pg{font-size:.8rem;color:var(--muted)}
+/* design pass */
+.cp{border-radius:12px;line-height:1.45}
+.sum{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:14px;display:flex;flex-direction:column;gap:8px}
+.sum b{color:var(--ok);font-size:1.2rem}
+.tab .pc{direction:ltr;unicode-bidi:isolate;font-style:normal;font-size:.75rem;font-weight:700;margin-inline-start:6px;padding:1px 7px;border-radius:99px;background:rgba(127,127,127,.2)}
+.tab[aria-selected="true"] .pc{background:rgba(255,255,255,.28)}
+.qz{max-width:820px;margin-inline:auto}
+.qz .prog{height:10px}
+.qz .prog i{background:var(--accent);background:var(--gc,var(--accent));transition:width .3s}
+.qz .card{border-top:5px solid var(--accent);border-top-color:var(--gc,var(--accent))}
+.qz .solid{background:var(--gc,var(--accent));border-color:var(--gc,var(--accent));color:#fff}
+.qz .li{border-inline-start:5px solid var(--accent);border-inline-start-color:var(--gc,var(--accent))}
+#fb .row{margin-top:10px}
+.fb .you{direction:rtl;text-align:right}
+.fb .you bdi{font-family:var(--f-en);direction:ltr}
+.rring{--p:0;width:150px;height:150px;border-radius:50%;margin:4px auto;display:grid;place-items:center;background:conic-gradient(var(--ok) calc(var(--p)*1%),var(--line) 0)}
+.rring b{width:120px;height:120px;border-radius:50%;background:var(--surface);display:grid;place-items:center;font-size:2.2rem}
+.res{text-align:center;align-items:stretch}
+.res .score{font-size:2.2rem;margin:0}
+.res .msg{font-size:1.25rem;font-weight:700}
+@keyframes pop{from{transform:scale(.97);opacity:.4}to{transform:none;opacity:1}}
+@keyframes shake{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+.fb{animation:pop .22s ease-out}.fb.no{animation:shake .3s}
+@media (prefers-reduced-motion:reduce){.fb,.fb.no{animation:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<div class="wrap"><div id="app" dir="rtl"><p style="padding:24px;text-align:center">جارٍ التحميل…</p></div></div>
+<script>if(window.NodeList&&!NodeList.prototype.forEach){NodeList.prototype.forEach=Array.prototype.forEach}
+window.EX = window.EX || [];</script><script>window.EX = window.EX || [];
+function I(q,a,ar,p,x){var o={q:q,a:a};if(ar)o.ar=ar;if(p)o.p=p;if(x)for(var k in x)o[k]=x[k];return o}
+function TF(q,a,p,ar){var o={q:q,t:1,a:a,p:p};if(ar)o.ar=ar;return o}
+function MC(q,o,a,p,ar){var r={q:q,o:o,a:a,p:p};if(ar)r.ar=ar;return r}
+function S(id,en,ar,items,box){var s={id:id,en:en,ar:ar,items:items};if(box)s.box=box;EX.push(s)}
+
+/* ===== تمارين الكتاب ===== */
+(function(){
+var SETS=["Treatment","Joints","Verbs","Inside and outside the body"];
+var w=[["cream",0,"كريم"],["medicine",0,"دواء"],["plaster",0,"لصقة طبية"],["pills",0,"حبوب"],
+["elbow",1,"المرفق"],["knee",1,"الركبة"],["shoulder",1,"الكتف"],["wrist",1,"المعصم"],
+["cough",2,"يسعل"],["faint",2,"يُغمى عليه"],["sneeze",2,"يعطس"],["swallow",2,"يبتلع"],
+["heart",3,"القلب"],["skin",3,"الجلد"],["stomach",3,"المعدة"]];
+S("sets","Words in sets · Lesson 1 A","المجموعات",w.map(function(x,i){return MC("Which set does “"+x[0]+"” belong to?",SETS,SETS[x[1]],"AB p.4 A"+(i+1),x[2])}));
+})();
+
+S("l1c","Complete with a word from the box · Lesson 1 C","إكمال من الصندوق",[
+I("‘Have you got a cold?’ ‘No, I always ____ when I put pepper on my food.’","sneeze","أعطس","AB p.5 C1"),
+I("He was ____ three times in the night. I think the food at the restaurant where he ate wasn’t very fresh.","sick","تقيّأ / مريض","AB p.5 C2"),
+I("She cut her hand while she was chopping vegetables. It was a very deep cut, and it was ____ a lot, so she had to go to hospital and have it stitched.","bleeding","ينزف","AB p.5 C3"),
+I("My back ____ all the time. It only feels OK when I am lying down.","hurts","يؤلم","AB p.5 C4"),
+I("She can’t play tennis. She has ____ her right arm.","broken","كسرت","AB p.5 C5"),
+I("I went swimming yesterday, and now my eyes are ____ from the chemicals in the pool.","sore","ملتهبة / تؤلم","AB p.5 C6"),
+I("Where exactly is the ____, and how long have you had it?","pain","الألم","AB p.5 C7"),
+I("It was a very hot day, and she hadn’t eaten or drunk anything all day. That’s why she suddenly went pale and felt ____ during the lesson.","dizzy","دائخة","AB p.5 C8")
+],"bleeding · broken · dizzy · hurts · pain · sick · sneeze · sore");
+
+(function(){
+var P=["un","in","im"];
+var w=[["correct","in"],["moral","im"],["fair","un"],["efficient","in"],["fortunate","un"],["patient","im"],["usual","un"],["polite","im"],["healthy","un"],["dependent","in"],["convenient","in"],["pleasant","un"]];
+var ar={correct:"غير صحيح",moral:"غير أخلاقي",fair:"غير عادل",efficient:"غير كفؤ",fortunate:"سيئ الحظ",patient:"قليل الصبر",usual:"غير معتاد",polite:"وقح",healthy:"غير صحي",dependent:"مستقل",convenient:"غير مريح",pleasant:"غير لطيف"};
+var items=w.map(function(x,i){return MC("____"+x[0],P,x[1],"AB p.11 "+(i+1),ar[x[0]])});
+var r=[["Go and say hello. Don’t be ____polite.","im","وقح"],["This exercise isn’t ____possible, but it’s very hard.","im","مستحيل"],["It’s not ____usual to see birds like that around here.","un","غير معتاد"],["I’m afraid your answer is ____correct. Try again.","in","غير صحيحة"],["It’s ____legal to sell cigarettes to teenagers.","il","غير قانوني"]];
+r.forEach(function(x,i){items.push(MC(x[0],["il","im","un","in"],x[1],"AB p.23 F"+(i+1),x[2]))});
+S("prefix","Prefixes meaning not · un- in- im- il-","البادئات",items);
+})();
+
+S("phrasal","Phrasal verbs · Revision A","الأفعال المركبة",[
+I("This puzzle is too difficult! I think I’m just going to ____ ____.","give up","يستسلم","AB p.22 A1"),
+I("Dad, can you ____ me ____ from football practice today?","pick up","يأخذني بالسيارة","AB p.22 A2"),
+I("I need you to ____ ____ your little sister for a couple of hours tonight. OK?","look after","يعتني بـ","AB p.22 A3"),
+I("Halfway through the race, Aysha was already really tired, but she decided to ____ ____ running.","carry on","تواصل","AB p.22 A4"),
+I("Can you ____ ____ the TV, please? I’m trying to study!","turn off","يطفئ","AB p.22 A5"),
+I("I don’t know what happened, but I’m going to ____ ____.","find out","يكتشف","AB p.22 A6")
+],"carry · find · give · look · pick · turn  +  after · off · on · out · up (x2)");
+
+(function(){
+var P="In my ____¹, everyone should go jogging for many reasons. ____², it’s great for your heart ____³ of its pace – not too slow, but not too fast either. ____⁴, it also helps with your mental well-being. One ____⁵ is that it reduces stress. In ____⁶, it’s the perfect activity to do with friends. You’re not out of breath the whole time, and as a ____⁷, you can have a chat while you are jogging. Last but not ____⁸, it’s really easy! Generally ____⁹, most people can start jogging today!";
+var d=[["opinion","رأيي"],["Firstly","أولاً"],["because","بسبب"],["Secondly","ثانياً"],["reason","سبب"],["addition","إضافةً إلى ذلك"],["result","نتيجة"],["least","الأقل"],["speaking","بشكل عام"]];
+S("link","Complete the text · Revision C","إكمال النص بكلمات الربط",d.map(function(x,i){return I("("+(i+1)+") "+P,x[0],x[1],"AB p.22 C"+(i+1))}),"addition · because · firstly · least · opinion · reason · result · secondly · speaking");
+})();
+
+/* ===== قطع الكتاب ===== */
+S("amQA","Ammar’s blog post: questions","أسئلة قطعة عمّار",[
+I("What was Ammar’s life like when he was 16? Why?","It was great because he was part of the school basketball team and had lots of friends.","","AB p.8 A1"),
+I("How did Ammar hurt himself?","He jumped off a bridge and hit the bottom because the river wasn’t deep enough.","","AB p.8 A2"),
+I("How did Ammar feel about his progress in therapy? Why?","He felt upset because he wasn’t making enough progress.","","AB p.8 A3"),
+I("What technology did the doctors want to try with Ammar?","An exoskeleton.","","AB p.8 A4"),
+I("Why did Ammar feel more motivated to continue his treatment?","Because he was making great progress.","","AB p.8 A5"),
+I("What do Ammar’s doctors think will happen in the future?","They think exoskeletons will replace wheelchairs completely.","","AB p.8 A6")
+]);
+S("amMC","Ammar’s blog post: choose","اختر الإجابة (قطعة عمّار)",[
+MC("Ammar decided to jump off the bridge because",["it didn’t look very high looking down from above.","he didn’t want to feel embarrassed in front of his friends.","he was a good swimmer and wasn’t scared of high places."],"he didn’t want to feel embarrassed in front of his friends.","AB p.8 B1"),
+MC("Ammar hurt his back because",["he fell into the water in a bad position.","he hit the side of the bridge when he fell.","he hit the bottom of the river when he dived."],"he hit the bottom of the river when he dived.","AB p.8 B2"),
+MC("On the day he woke up in hospital, Ammar",["was told he would wear an exoskeleton.","knew he would never be able to walk again.","realized how one choice could change the rest of his life."],"realized how one choice could change the rest of his life.","AB p.8 B3"),
+MC("The thing Ammar most wanted to do was",["play basketball again.","hang out with his friends again.","go back to school."],"play basketball again.","AB p.8 B4"),
+MC("On the day Ammar tried the exoskeleton, he was able to",["only stand up.","stand up and walk.","play basketball."],"stand up and walk.","AB p.8 B5")
+]);
+S("smoke","Smoking: write the questions · Lesson 4 A","اكتب السؤال (التدخين)",[
+I("Q: In which ____? — A: It’s highest in the 25–34 age group.","age group is smoking highest","","AB p.10 A1"),
+I("Q: Under what age ____ to? — A: 18.","is it illegal to sell cigarettes","","AB p.10 A2"),
+I("Q: When ____ start smoking? — A: When they are teenagers.","do more than 80% of smokers","","AB p.10 A3"),
+I("Q: How much earlier ____ than people who have never smoked? — A: They die seven years earlier on average.","do smokers die","","AB p.10 A4"),
+I("Q: How much earlier do smokers die than ____? — A: They die seven years earlier on average.","people who have never smoked","","AB p.10 A4"),
+I("Q: ____ e-cigarettes? — A: One in nine.","How many British children have tried","","AB p.10 A5"),
+I("Q: ____? — A: As many as from Covid-19.","How many people died from smoking in 2020","","AB p.10 A6")
+]);
+S("dtLink","Linking words · Lesson 7","كلمات الربط (مقال الحمية)",[
+I("____ that people are eating food that contains too much fat, sugar and salt.","The main reason is","السبب الرئيسي هو","SB p.12 gap 2"),
+I("____ unhealthy diet, 60% of British people are overweight and, therefore, at risk of becoming diabetic.","As a result of this","نتيجةً لهذا","SB p.12 gap 3"),
+I("The number of diabetics goes up every year. … 60% … at risk of becoming diabetic. ____ exercise.","Next, we need to look at","بعد ذلك نحتاج أن ننظر إلى","SB p.12 gap 4"),
+I("____, people used to walk more or use a bicycle to get around.","In the past","في الماضي","SB p.12 gap 5"),
+I("____ everyone gets in their car instead of walking, even if the distance is just a kilometre or two.","Now","الآن","SB p.12 gap 6"),
+I("____, children spend hours playing TV and computer games instead of running about outside.","Furthermore","علاوةً على ذلك","SB p.12 gap 7"),
+I("____ we all know that regular exercise helps us to control our weight and keep our heart healthy.","Yet","ومع ذلك","SB p.12 gap 8"),
+I("____ smoking. There’s almost nothing that’s worse for your health than this habit.","Finally, let’s talk about","وأخيراً، دعونا نتحدث عن","SB p.12 gap 9"),
+I("____, the government should not give free healthcare to people who don’t take care of themselves.","In my opinion","في رأيي","SB p.12 gap 10")
+],"As a result of this · Finally, let’s talk about · Furthermore · In my opinion · In the past · Let’s start with · Next, we need to look at · Now · The main reason is · Yet");
+S("dtMC","The article: choose the ending · Lesson 7 A","اختر النهاية (مقال الحمية)",[
+MC("The government spends millions on",["anti-smoking campaigns.","people who have made themselves ill.","people who never take exercise."],"people who have made themselves ill.","AB p.16 A1"),
+MC("Because of their bad diet, 60% of British people",["are diabetic.","are overweight and could get diabetes.","are very unhealthy."],"are overweight and could get diabetes.","AB p.16 A2"),
+MC("People",["no longer take enough exercise.","watch TV all day long.","should stop using their cars."],"no longer take enough exercise.","AB p.16 A3"),
+MC("Smoking",["is a dirty habit.","is a very expensive habit.","is destroying a lot of people’s health."],"is destroying a lot of people’s health.","AB p.16 A4"),
+MC("The government shouldn’t pay for people’s healthcare",["unless they take proper care of themselves.","unless they have children.","unless they and their children are unhealthy."],"unless they take proper care of themselves.","AB p.16 A5")
+]);
+S("dtGap","The article: complete · Lesson 7 C","إكمال الجمل (مقال الحمية)",[
+I("Dr Ramzi argues that many ____ are due to bad habits.","illnesses","أمراض","AB p.17 C1"),
+I("There are more and more ____ in the UK every year.","diabetics","مرضى السكري","AB p.17 C2"),
+I("____ per cent of British people are at risk of becoming diabetic.","Sixty","ستون","AB p.17 C3"),
+I("Dr Ramzi says that, in the past, people used to ____ or cycle more.","walk","يمشون","AB p.17 C4"),
+I("He argues that exercise keeps your ____ in good shape.","heart","القلب","AB p.17 C5"),
+I("He believes that ____ is the worst habit for your health.","smoking","التدخين","AB p.17 C6"),
+I("He argues that those who don’t take care of themselves should pay for their own ____.","healthcare","الرعاية الصحية","AB p.17 C7")
+]);
+S("dtDef","The article: definitions · Lesson 7 D","التعاريف (مقال الحمية)",[
+I("____ (noun) = what you eat","diet","الحمية / النظام الغذائي","AB p.17 D1"),
+I("____ (adjective) = weighing more than you should","overweight","زائد الوزن","AB p.17 D2"),
+I("____ (adjective) = when you do something often","regular","منتظم","AB p.17 D3"),
+I("____ (noun) = the part of your body responsible for breathing","lungs","الرئتان","AB p.17 D4"),
+I("____ (noun) = people who don’t smoke","non-smokers","غير المدخنين","AB p.17 D5"),
+I("____ (phrasal verb) = to raise (children)","bring up","يربّي","AB p.17 D6")
+]);
+S("dtDlg","The conversation: one word · Lesson 7 E","حوار مريم وحمزة",[
+I("Maryam: ____ my opinion, Dr Ramzi is completely right.","In","في","AB p.17 E1"),
+I("Hamzah: I don’t agree. Many people have unhealthy lifestyles ____ a result of other things, not just because they don’t want to be healthy.","as","","AB p.17 E2"),
+I("Maryam: Maybe, but generally ____, it’s their fault.","speaking","","AB p.17 E3"),
+I("Hamzah: In the ____ place, nobody’s perfect, we all make bad decisions.","first","","AB p.17 E4"),
+I("____ top of that, people who buy cigarettes, for example, already pay extra tax on them.","On","","AB p.17 E5"),
+I("Maryam: As they should. Our health system is under a lot of pressure, and this is caused ____ people not caring about themselves.","by","","AB p.17 E6")
+]);
+S("najQA","Najla: questions · Lesson 9 A","أسئلة قطعة نجلاء",[
+I("What did Najla like to do as a little girl?","Najla liked to wait at her doorstep for her father to arrive from work.","","AB p.20 A1"),
+I("What happened to Najla as a result of the bomb attack?","She lost much of her right arm and both legs.","","AB p.20 A2"),
+I("How did the Iraqi healthcare system help Najla?","They helped with the necessary treatments and medication.","","AB p.20 A3"),
+I("How did Najla’s life change a second time?","She discovered table tennis.","","AB p.20 A4"),
+I("Why did the prostheses help Najla play better?","Because she could play standing.","","AB p.20 A5"),
+I("How did Najla win the Paralympic gold medal?","She beat the Tokyo 2020 champion three sets to one.","","AB p.20 A6"),
+I("What did Najla say in an interview before the Paralympics?","That we can do anything with determination and resolve.","","AB p.20 A7")
+]);
+S("najMC","Najla: choose · Lesson 9 B","اختر الإجابة (قطعة نجلاء)",[
+MC("What did Najla want to do but couldn’t anymore?",["go to school","run around","use a wheelchair"],"run around","AB p.20 B1"),
+MC("How old was Najla when she started playing table tennis?",["10","16","19"],"10","AB p.20 B2"),
+MC("When Najla earned a place in the Iraqi Paralympic team, she started receiving",["financial support.","educational support.","support from the Paralympic Games."],"financial support.","AB p.20 B3"),
+MC("The prostheses allowed Najla to",["play in a different position.","hold the racket with her other hand.","take part in competitions."],"play in a different position.","AB p.20 B4"),
+MC("Najla won the Paris Paralympic gold medal in",["2020.","2022.","2024."],"2024.","AB p.20 B5")
+]);
+S("najGap","Najla: complete · Lesson 9 C","إكمال الجمل (قطعة نجلاء)",[
+I("Najla was only ____ years old when a bomb changed her life forever.","three","ثلاث","AB p.21 C1"),
+I("Najla had to learn to live in a ____.","wheelchair","كرسي متحرك","AB p.21 C2"),
+I("When Najla started playing table tennis, she had to learn how to hold the racket in her ____ hand.","left","اليسرى","AB p.21 C3"),
+I("Najla joined the Iraqi Paralympic team when she was ____.","12","","AB p.21 C4"),
+I("At 16, she won the ____ medal in the 2022 Asian Para Games.","gold","ذهبية","AB p.21 C5"),
+I("Her opponent in the final match of the Paris Paralympics had won first place in the Games in ____.","Tokyo 2020","","AB p.21 C6")
+]);
+
+/* ===== الأدب ===== */
+(function(){
+var g=[["something silly, crazy","nonsense","هراء","p.101"],["to compliment something or someone","flatter","يتملّق / يمدح","p.101"],["the amount of something that is acceptable for one person","share","حصّة","p.101"],["people who are new to a place","newcomers","الوافدون الجدد","p.101"],["someone who is not educated or does not know much","ignorant","جاهل","p.101"],["understanding someone’s feelings","sympathy","التعاطف","p.101"],
+["someone who is hard to please","picky","صعب الإرضاء","p.103"],["be sure of something","swear","يُقسم","p.103"],["be brave enough to say something","dare","يجرؤ","p.103"],["nice, attractive","pleasant","لطيف","p.103"],["crazy, silly","ridiculous","سخيف / مضحك","p.103"],["very attractive/nice","charming","ساحر","p.103"],["a thin material tied around a dress","lace","الدانتيل","p.103"],["an outfit, usually a dress","gown","ثوب","p.103"],["to stop someone","interrupt","يقاطع","p.103"],["something that is bigger, more dramatic than the truth","exaggeration","مبالغة","p.103"],["with a very high opinion of oneself","conceited","مغرور","p.103"]];
+S("gloss","Glossary · Pride and Prejudice","مفردات الرواية (المسرد)",g.map(function(x){return I(x[0]+" = ____",x[1],x[2],"SB "+x[3])}));
+})();
+S("pp1tf","True or false · Section 1","صح أو خطأ (القسم 1)",[
+TF("Mr Bingley is looking to live in the Bennets’ estate.","F","AB p.168 A1"),
+TF("Mr Bennet is jealous of Mrs Bennet and Mr Bingley.","F","AB p.168 A2"),
+TF("Mr Bennet wants to visit Mr Bingley.","F","AB p.168 A3"),
+TF("Mrs Bennet thinks Mr Bennet prefers Lizzy over their other daughters.","T","AB p.168 A4"),
+TF("Mrs Bennet often loses her patience with Mr Bennet.","T","AB p.168 A5"),
+TF("Mr Bennet is visiting 20 men in the neighbourhood.","F","AB p.168 A6")
+]);
+S("pp1qa","Questions and answers · Section 1","أسئلة وأجوبة (القسم 1)",[
+I("How much money does Mr Bingley earn yearly?","Four or five thousand pounds a year.","","AB p.168 B1"),
+I("Why is Mr Bingley’s arrival a good thing for the Bennet girls?","Because he might marry one of them.","","AB p.168 B2"),
+I("Why does Mr Bennet think Mr Bingley might like Mrs Bennet best of all?","Because she is as beautiful as any of their daughters.","","AB p.168 B3"),
+I("What does Mr Bennet think of women who give up thinking of their own beauty?","That they often don’t have much beauty to think of.","","AB p.168 B4"),
+I("Why is it strange that Sir William and Lady Lucas want to visit Mr Bingley?","Because they don’t usually visit newcomers.","","AB p.168 B5"),
+I("Why does Mrs Bennet want Mr Bennet to visit Mr Bingley?","So she can visit him with her daughters.","","AB p.168 B6"),
+I("Why does Mr Bennet think Lizzy is different from her sisters?","Because they are all silly and ignorant like other girls, but Lizzy is quicker than her sisters.","","AB p.168 B7")
+]);
+S("pp1w","Find a word · Section 1","كلمة بمعنى (القسم 1)",[
+I("a large amount of money = f____","fortune","ثروة","AB p.169 C1"),
+I("something that has a good chance of happening = l____","likely","محتمل","AB p.169 C2"),
+I("adult = g____-u____","grown-up","بالغ","AB p.169 C3"),
+I("unusual = e____","extraordinary","غير عادي","AB p.169 C4"),
+I("think about = c____","consider","يفكر في","AB p.169 C5"),
+I("unfairly treating one person better than others = p____","preference","تفضيل","AB p.169 C6"),
+I("friendly = g____-h____","good-humoured","لطيف المزاج","AB p.169 C7"),
+I("refer = m____","mention","يذكر","AB p.169 C8")
+]);
+S("pp1d","Complete · Section 1","إكمال الجمل (القسم 1)",[
+I("Mrs Bennet wants her daughters to marry into ____.","fortune","ثروة","AB p.169 D1"),
+I("Mr Bennet is not ____ to visit Mr Bingley.","likely","","AB p.169 D2"),
+I("Mrs Bennet thinks Mr Bennet gives Lizzy the ____.","preference","","AB p.169 D3"),
+I("Mr Bennet wants to ____ Lizzy to Mr Bingley.","mention","","AB p.169 D4"),
+I("The five Bennet daughters are all ____.","grown-ups","","AB p.169 D5"),
+I("Sir William and Lady Lucas’ visiting a new neighbour is ____.","extraordinary","","AB p.169 D6"),
+I("Mr Bennet is ____.","good-humoured","","AB p.169 D7"),
+I("Mrs Bennet wants Mr Bingley to ____ Jane and Lydia as well.","consider","","AB p.169 D8")
+]);
+S("pp2mc","Choose · Section 2","اختر الإجابة (القسم 2)",[
+MC("Why doesn’t Mr Darcy want to dance?",["He does not like the women in the room.","He knows his partner too well.","He is engaged to Mr Bingley’s sister."],"He does not like the women in the room.","AB p.170 A1"),
+MC("Who does Mr Darcy think is the only beautiful girl in the room?",["Elizabeth","Lydia","Jane"],"Jane","AB p.170 A2"),
+MC("How does Elizabeth react to Mr Darcy’s comment?",["She felt ridiculous.","She found it funny.","She found it very friendly."],"She found it funny.","AB p.170 A3"),
+MC("What did Mrs Bennet think of Mr Bingley?",["She was curious.","She was delighted.","She was disappointed."],"She was delighted.","AB p.170 A4"),
+MC("What did Mrs Bennet think of Mr Darcy?",["She thought he wasn’t handsome.","She thought he was great.","She thought he was too proud."],"She thought he was too proud.","AB p.170 A5")
+]);
+S("pp2tf","True or false · Section 2","صح أو خطأ (القسم 2)",[
+TF("Both Bingley sisters have husbands.","F","AB p.170 B1"),
+TF("Mr Bingley thinks Mr Darcy is too difficult to please.","T","AB p.170 B2"),
+TF("Mr Bingley thinks Elizabeth is pretty.","T","AB p.170 B3"),
+TF("Mr Darcy thinks Elizabeth is the only beautiful girl in the room.","F","AB p.170 B4"),
+TF("Elizabeth found Mr Darcy lively and playful.","F","AB p.170 B5"),
+TF("Mr Bingley danced with all the girls twice.","F","AB p.170 B6"),
+TF("Mrs Bennet thought Mr Darcy was so great.","F","AB p.170 B7")
+]);
+S("pp2w","Find a word · Section 2","كلمة بمعنى (القسم 2)",[
+I("a good number of = s____","several","عدة","AB p.171 C1"),
+I("help two people meet = i____","introduce","يعرّف / يقدّم","AB p.171 C2"),
+I("in a rude way, not very warm = c____","coldly","ببرود","AB p.171 C3"),
+I("full of energy = l____","lively","مفعم بالحيوية","AB p.171 C4"),
+I("wanted, liked = a____","admired","مُعجَب به","AB p.171 C5"),
+I("fancy = e____","elegant","أنيق","AB p.171 C6"),
+I("dress = g____","gown","ثوب","AB p.171 C7")
+]);
+(function(){
+var C=["Elizabeth","Mr Darcy","Mr Bingley","Mrs Bennet","Mr Bennet"];
+var d=[["danced with Jane twice","Mr Bingley"],["did not attend the ball","Mr Bennet"],["thought the ball was a waste of time","Mr Darcy"],["was interested in the women’s dresses","Mrs Bennet"],["laughed with their friends about Mr Darcy","Elizabeth"]];
+S("pp2d","Which character? · Section 2","من الشخصية؟ (القسم 2)",d.map(function(x,i){return MC("Which character … "+x[0]+"?",C,x[1],"AB p.171 D"+(i+1))}));
+})();
+
+/* ===== اختبار الوحدة (Test) ===== */
+S("tA","Test A: complete with a word from the box","أ: إكمال من الصندوق",[
+I("After he twisted his ankle, Tom’s foot became very ____.","swollen","متورمة","AB p.24 A1"),
+I("Her leg is ____ after she broke it in a car accident.","in plaster","في الجبس","AB p.24 A2"),
+I("After the surgery, I needed ____ to strengthen my muscles.","physical therapy","علاج طبيعي","AB p.24 A3"),
+I("Scientists are developing an advanced ____ to help paralyzed patients to walk.","exoskeleton","هيكل خارجي","AB p.24 A4"),
+I("Regular ____ with the doctor can help detect health problems early.","check-ups","فحوصات دورية","AB p.24 A5"),
+I("High ____ can increase the risk of heart disease.","blood pressure","ضغط الدم","AB p.24 A6")
+],"blood pressure · check-ups · exoskeleton · in plaster · physical therapy · swollen");
+S("tB","Test B: opposites with prefixes","ب: الأضداد بالبادئات",[
+I("Our next English test is on (regular) ____ verbs.","irregular","شاذة","AB p.24 B1"),
+I("You’ve finished tidying your room already? That’s (possible) ____!","impossible","مستحيل","AB p.24 B2"),
+I("It’s (legal) ____ to use your phone while driving.","illegal","غير قانوني","AB p.24 B3"),
+I("I think people who don’t take care of their health are (responsible) ____.","irresponsible","غير مسؤولين","AB p.24 B4"),
+I("I need to get back to the gym. I’m feeling very (fit) ____.","unfit","غير لائق بدنياً","AB p.24 B5"),
+I("I can’t believe Talal has hidden my phone again. He’s so (mature) ____!","immature","غير ناضج","AB p.24 B6")
+]);
+S("tC","Test C: write the correct words","ج: اكتب الكلمات الصحيحة",[
+I("Name three joints in the arm: w____","wrist","المعصم","AB p.24 C1"),
+I("Name three joints in the arm: e____","elbow","المرفق","AB p.24 C1"),
+I("Name three joints in the arm: s____","shoulder","الكتف","AB p.24 C1"),
+I("Name two joints in the leg: k____","knee","الركبة","AB p.24 C2"),
+I("Name two joints in the leg: a____","ankle","الكاحل","AB p.24 C2"),
+I("Name two things for covering a cut: pl____","plaster","لصقة","AB p.24 C3"),
+I("Name two things for covering a cut: ba____","bandage","ضمادة","AB p.24 C3")
+]);
+S("tD","Test D: complete the words","د: أكمل الكلمات",[
+I("I feel dizzy. I think I am going to f____nt.","faint","يُغمى عليّ","AB p.24 D1"),
+I("I can’t swallow. I have a sore th____ and a t…re of 39 degrees.","throat","الحلق","AB p.24 D2"),
+I("I can’t swallow. I have a sore th…t and a t____re of 39 degrees.","temperature","حرارة","AB p.24 D2"),
+I("You have to take two of these p____s three times a day.","pills","حبوب","AB p.24 D3"),
+I("The sk____ on my legs is very dry, so I have to put this cr…m on every day.","skin","الجلد","AB p.24 D4"),
+I("The sk…n on my legs is very dry, so I have to put this cr____ on every day.","cream","كريم","AB p.24 D4"),
+I("We often say ‘Bless you!’ when somebody sn____s. But we don’t say it if somebody c…ghs.","sneezes","يعطس","AB p.24 D5"),
+I("We often say ‘Bless you!’ when somebody sn…zes. But we don’t say it if somebody c____ghs.","coughs","يسعل","AB p.24 D5")
+]);
+
+</script>
+<script>/* ===== القواعد (من كتاب النشاط، يونت 1) ===== */
+(function(){
+function G(id,en,ar,rows,page,box){
+  S(id,en,ar,rows.map(function(r,i){var o=I(r[0],r[1],r[2]||"",page+(r[4]||(i+1)));if(r[3])o.alt=r[3];if(r[5])o.n=r[5];return o}),box);
+}
+G("pcB","Past continuous and past simple · Lesson 2 B","الماضي المستمر والبسيط",[
+["While Ali (have) a shower, somebody (knock) at the front door.","was having / knocked","",["was having, knocked"]],
+["I (clean) my room, and I (find) £30 under my bed.","was cleaning / found","",["was cleaning, found"]],
+["Luckily, Reema (not drive) very fast when the child (run) into the road.","wasn’t driving / ran","",["wasn’t driving, ran"]],
+["A thief (take) our clothes while we (swim).","took / were swimming","",["took, were swimming"]],
+["She (tell) us to be quiet as we (make) too much noise.","told / were making","",["told, were making"]],
+["My sister (hide) my purse under the bed while I (not look).","hid / wasn’t looking","",["hid, wasn’t looking"]],
+["As she (carry) the shopping from the car, my grandmother (slip) and (break) her ankle.","was carrying / slipped and broke","",["was carrying, slipped and broke"],"AB p.7 B8"]
+].map(function(r,i){r[4]="B"+(i+2);return r}),"AB p.7 ","");
+G("pcC","Complete with your own ideas · Lesson 2 C","أكمل بأفكارك (ماضي بسيط)",[
+["I was running, and ____.","I fell down","وقعتُ"],
+["I wasn’t looking where I was going, and ____.","I fell down","وقعتُ"],
+["I was getting ready for school when ____.","the school bus arrived","وصلت حافلة المدرسة"],
+["My little brother was playing football when ____.","he broke his leg","كسر ساقه"],
+["I was thinking about ____ when the teacher suddenly ____.","the answer / asked me","الجواب / سألني"],
+["While I was waiting for the bus, ____.","I saw my friend","رأيتُ صديقي"]
+],"AB p.7 C");
+G("pcD","Past simple or past continuous · Revision D","الماضي البسيط أو المستمر (نص)",[
+["Yesterday, I (skateboard) ____ with my friends","was skateboarding"],
+["when I (have) ____ a small accident.","had"],
+["I (try) ____ hard to do something really difficult,","was trying"],
+["and one time, I (fall off) ____","fell off"],
+["and (hit) ____ my hand on the ground.","hit"],
+["I (not feel) ____ much at the time,","didn’t feel"],
+["but a couple of hours later, my hand (hurt) ____ a lot.","hurt"],
+["My dad (take) ____ me to the hospital.","took"],
+["Luckily, it (not be) ____ busy:","wasn’t","","wasn’t waiting","","المفتاح مكتوب wasn’t waiting، والجواب الصحيح قواعدياً wasn’t. الاثنين مقبولين هنا."],
+["only a couple of people (wait) ____ there,","were waiting"],
+["so the doctor (see) ____ me quickly.","saw"],
+["She (tell) ____ me that I had broken a couple of bones in my hand.","told"]
+].map(function(r,i){r[3]=r[3]?[r[3]]:null;r[4]="D"+(i+1);return r}),"AB p.23 ");
+G("pcE","Past continuous or past simple · Test E","ماضي مستمر أو بسيط (الاختبار)",[
+["Last year, my friend Zeina (get) ____ hurt in a car accident.","got"],
+["This is how it (happen) ____.","happened"],
+["She and her brother Salam and her sister Khaleda had spent the afternoon at Zubair, and they (return) ____ to Basra.","were returning"],
+["Salam (drive) ____,","was driving"],
+["and Khaleda (sit) ____ next to him in front.","was sitting"],
+["They (go) ____ very fast,","were going"],
+["when suddenly, a little boy (run) ____ on to the road.","ran"],
+["Salam (put) ____ his foot on the brake really hard,","put"],
+["and the car (stop) ____ dead.","stopped"],
+["Luckily, he (not hit) ____ the little boy.","didn’t hit"],
+["Salam and Khaleda (wear) ____ seat belts,","were wearing"],
+["so they (not get) ____ hurt.","didn’t get"],
+["But Zeina (not wear) ____ hers.","wasn’t wearing"],
+["She (hit) ____ her face hard against the side window.","hit"],
+["After the accident, they (be) ____ all very shocked.","were"],
+["Khaleda (look) ____ for her mobile to phone their father when a passing car (slow) ____ down.","was looking / slowed"],
+["Zeina (recognize) ____ the driver. It was a family friend, Dr Latifa Mahmoud.","recognized"],
+["She (tell) ____ Zeina to get in the car with her,","told"],
+["and she (drive) ____ her to the Accident and Emergency Department.","drove"]
+].map(function(r,i){r[4]="E"+(i+1);return r}),"AB p.25 ");
+G("used","Used to · Lesson 6 A","used to (حوار هدى وجدتها)",[
+["Which TV programmes (you/watch) ____ when you were little, Grandma?","did you use to watch"],
+["We didn’t have a television when I was a little girl, dear. We (do) ____ things.","used to do"],
+["We (not sit) ____ around watching a box!","didn’t use to sit"],
+["What (you/do) ____?","did you use to do"],
+["We (help) ____ mother with the housework and cooking.","used to help"],
+["But how (you/have) ____ fun?","did you use to have"],
+["We (play) ____ the drums and sing and dance.","used to play"],
+["Families (have) ____ real conversations in those days.","used to have"],
+["(you/go out) ____ with your friends?","Did you use to go out"],
+["Yes, dear. We (go) ____ shopping in the souqs with my sister Wafa and my friend Layla.","used to go"],
+["Then we all (come) ____ home for tea and cakes.","used to come"],
+["We (talk) ____ about everything.","used to talk"],
+["We (not walk) ____ around talking on these silly mobile things like young people today.","didn’t use to walk"]
+],"AB p.14 A");
+G("usedB","Rewrite with used to · Revision B","أعد الكتابة بـ used to",[
+["Do you remember Manar? She was a student at our school. → She ____ at our school.","used to be"],
+["I didn’t talk much to Hazem before, but now we’re good friends. → I didn’t ____ to Hazem before.","use to talk"],
+["There was a café here before, but now there’s a shoe shop. → This ____ a café, but now it’s a shoe shop.","used to be"],
+["Was your hair this short last year? → Did your hair ____ last year?","use to be"],
+["I play this game a lot now, but I didn’t before. → I ____ this game a lot before, but now I do.","didn’t use to play"]
+],"AB p.22 B");
+G("usedG","Used to and present or past simple · Test G","used to مع الماضي أو المضارع",[
+["He (have) his hair cut at the hairdresser’s, but now his wife (cut) it for him.","used to have / cuts"],
+["I (have) a bicycle, but someone (steal) it last month.","used to have / stole"],
+["He (like) going out, but now he always (want) to stay at home.","used to like / wants"],
+["She (wear) glasses, but now she (have) contact lenses.","used to wear / has"],
+["She (not talk) so much, but now she never (stop) talking.","didn’t use to talk / stops"],
+["There (be) a house here, but they (knock) it down two years ago.","used to be / knocked"],
+["She (not be) so thin, but she (get) very ill last year and (lose) a lot of weight.","didn’t use to be / got / lost"]
+],"AB p.26 G");
+G("comp","Comparing adjectives · Lesson 6 B","المقارنة (حديث الجد)",[
+["Life was (difficult) ____ back then.","more difficult"],
+["We had to work (hard) ____ than teenagers today.","harder"],
+["Families were much (big) ____ than now.","bigger"],
+["We didn’t use to have mobile phones, so we were (active) ____,","more active"],
+["Maybe life is (interesting) ____ now,","more interesting"],
+["but I think life used to be (good) ____ than today.","better"]
+],"AB p.14–15 B");
+G("compC","Compare life today and 50 years ago · Lesson 6 C","قارن الحياة اليوم قبل 50 سنة",[
+["life (easy/hard/slow/fast) – sentence 1","Life is faster now than it used to be."],
+["life (easy/hard/slow/fast) – sentence 2","Life isn’t as easy as it used to be."],
+["films (funny/boring/violent/romantic) – sentence 1","Films are funnier now than they used to be."],
+["films (funny/boring/violent/romantic) – sentence 2","Films are more romantic now than they used to be."],
+["streets (noisy/quiet/clean/dirty/safe/dangerous) – sentence 1","Streets aren’t as clean as they used to be."],
+["streets (noisy/quiet/clean/dirty/safe/dangerous) – sentence 2","Streets aren’t as safe as they used to be."],
+["towns (big/small/crowded/polluted) – sentence 1","Towns are bigger now than they used to be."],
+["towns (big/small/crowded/polluted) – sentence 2","Towns aren’t as small as they used to be."],
+["doctors (good/expensive/cheap/well-trained) – sentence 1","Doctors are more expensive now than they used to be."],
+["doctors (good/expensive/cheap/well-trained) – sentence 2","Doctors are better now than they used to be."]
+],"AB p.15 C");
+G("muchMany","Much or many · Lesson 5 C","much أو many",[
+["How ____ food do we need to bring to the picnic?","much"],
+["How ____ apples do we need?","many"],
+["How ____ meals do you eat a day?","many"],
+["How ____ sleep did you get last night?","much"],
+["How ____ exercise does he take a week?","much"],
+["How ____ hours’ sleep did you get the night before?","many"],
+["How ____ time do you spend on your homework?","much"],
+["How ____ times a week do you wash your hair?","many"]
+],"AB p.12–13 C");
+G("fewLittle","A few or a little · Lesson 5 D","a few أو a little",[
+["There were only ____ people at the party.","a few"],
+["I’ve got ____ work to finish, so can you wait a minute?","a little"],
+["You’ll have to wait ____ minutes.","a few"],
+["There’s only ____ orange juice left in the bottle.","a little"],
+["How much money have you got left? Just ____.","a little"],
+["I’ve met her ____ times.","a few"],
+["Put your case in the car. There’s still ____ space left.","a little"],
+["We need ____ more oranges.","a few"]
+],"AB p.13 D");
+G("mmfl","Much, many, few or little · Test F","much أو many أو few أو little",[
+["Hurry up. There isn’t ____ time before the bus leaves.","much"],
+["Can you lend me a ____ money? I’ve left my purse at home.","little"],
+["How ____ times do I have to tell you my phone number? Why can’t you remember it?","many"],
+["We need a ____ more fruit to take on the picnic. Can you buy some, please?","little"],
+["I don’t think I can fit in that parking place. There isn’t ____ space.","much"],
+["There weren’t ____ people at the meeting. I think quite a ____ had left early.","many / few","",["many, few"],"","المفتاح يعتمد على المعنى: اعتقد القليل منهم غادر."]
+].map(function(r,i){r[4]=r[4]||"F"+(i+1);return r}),"AB p.26 ");
+(function(){
+var C=["Only with countable nouns","Only with uncountable nouns","With both countable and uncountable nouns"];
+var w=[["a few",0],["a little",1],["a lot of",2],["any",2],["enough",2],["plenty of",2]];
+S("quant","Expressions of quantity · Revision E","جدول التعابير الكمية",w.map(function(x,i){return MC("Where does “"+x[0]+"” go in the table?",C,C[x[1]],"AB p.23 E"+(i+1))}));
+})();
+G("ing","Adjectives ending in -ing or -ed · Lesson 3 D","صفات تنتهي بـ ed أو ing",[
+["She is not very (interested / interesting) in fashion. She prefers books and music.","interested"],
+["I saw a very (excited / exciting) film on TV last night.","exciting"],
+["This book is very (bored / boring). I fall asleep whenever I try to read it.","boring"],
+["We were very (frightened / frightening) when our car broke down in the desert.","frightened"],
+["He’s a very (interested / interesting) person. He has lots of great stories to tell.","interesting"]
+],"AB p.9 D");
+G("ful","Adjectives and adverbs ending in -ful and -fully · Lesson 3 E, F","صفات وظروف ful و fully",[
+["Four more adjectives ending in -ful: colour____","colourful","ملوّن"],
+["Four more adjectives ending in -ful: joy____","joyful","مبتهج"],
+["Four more adjectives ending in -ful: hope____","hopeful","متفائل"],
+["Four more adjectives ending in -ful: care____","careful","حذر"],
+["This is a very (peaceful / peacefully) area of town.","peaceful"],
+["You should always speak (respectful / respectfully) to older people.","respectfully"],
+["Be (careful / carefully) when you cycle on the road.","careful"],
+["After many tries, we managed to do the experiment (successful / successfully).","successfully"]
+],"AB p.9 ");
+G("edIng","Choose the correct option · Revision G","اختر الصحيح (ed و ing و ful)",[
+["My dad wasn’t very (interested / interesting) in the film and fell asleep on the sofa.","interested"],
+["Please lift that vase very (careful / carefully). It was my great-grandmother’s.","carefully"],
+["Why is Zaid always interrupting me? He’s so (annoyed / annoying)!","annoying","","","","المفتاح: ing تعبّر عن الشخص الذي يسبب الشعور."],
+["Hamed is such a (helpful / helpfully) boy. He’s always doing jobs around the house.","helpful"],
+["This is a bit (embarrassed / embarrassing), but, I’m afraid, I forgot my books!","embarrassing"]
+],"AB p.23 G");
+(function(){
+var P=["un","in","im"];
+var w=[["Smoking is terrible. You should / give up / it.","You should give it up."],
+["When did you / take up / stamp collecting?","When did you take stamp collecting up?","When did you take up stamp collecting?"],
+["I can’t remember when I / took up / it.","I can’t remember when I took it up."],
+["I like these shoes. Can I / try on / them?","I like these shoes. Can I try them on?"],
+["Can you / turn down / the music?","Can you turn down the music?","Can you turn the music down?"],
+["I’ll / turn down / it / in a minute.","I’ll turn it down in a minute."]];
+S("order","Phrasal verbs: put the words in order · Lesson 4 B","ترتيب الأفعال المركبة",w.map(function(x,i){var o=I(x[0],x[1],"","AB p.11 B"+(i+1));if(x[2])o.alt=[x[2]];return o}));
+})();
+})();
+
+</script>
+<script>/* ===== الكتابة (Lesson 8) ===== */
+(function(){
+var P="AB p.18 A";
+var r=[
+["There are ____ of car accidents a year, which cause serious injuries.","thousands","آلاف"],
+["Most of these accidents have one of the ____ following causes.","causes","أسباب","","المفتاح مكتوب causes."],
+["Firstly, the driver is driving ____ and can’t stop the vehicle in time.","too fast","بسرعة زائدة"],
+["Or sometimes, the driver is distracted by their ____ or is changing the music in the car.","mobile phone","هاتفه المحمول"],
+["A third cause of accidents is when the driver doesn’t follow the ____, like the stop signal and red lights.","rules","القوانين"],
+["Last but not least, cars are often badly maintained. It can be especially dangerous if the ____ don’t work properly, for example.","brakes","المكابح"],
+["There are several ways ____ could deal with this problem.","the government","الحكومة"],
+["Firstly, they could increase the number of traffic police officers and ____ on the streets and highways.","speed cameras","كاميرات السرعة"],
+["Furthermore, they could make ____ harder to pass","driving tests","اختبارات القيادة"],
+["and impose ____ on those who break the law.","higher fines","غرامات أعلى"]
+];
+S("essay","Car accidents: complete the essay · Lesson 8 A","إكمال مقال حوادث السيارات",r.map(function(x,i){var o=I(x[0],x[1],x[2],P+(i+1));if(x[4])o.n=x[4];return o}),"");
+var M=[
+["Introduction","Car accidents are one of the biggest problems in the world today. In my opinion, the most important way to reduce them is to pay full attention while driving.","تُعَدُّ حوادث السيارات واحدة من أكبر المشكلات في العالم اليوم. برأيي، أهم طريقة لتقليلها هي الانتباه الكامل أثناء القيادة."],
+["Firstly","Firstly, drivers should never use their mobile phones behind the wheel. Even hands-free phones can be distracting and may lead to accidents. Therefore, it is better to keep phones away before starting the car.","أولاً، يجب على السائقين ألا يستخدموا هواتفهم المحمولة خلف المقود. حتى الهواتف التي تعمل بدون استخدام اليدين قد تكون مشتتة وتؤدي إلى الحوادث، لذلك من الأفضل إبعاد الهاتف قبل تشغيل السيارة."],
+["Secondly","Secondly, speed limits must always be respected because driving too fast is a major cause of serious crashes. Moreover, wearing seat belts can save many lives in case of an accident. In addition, governments should punish drivers who break the law and cause danger to others.","ثانياً، يجب دائماً الالتزام بحدود السرعة، لأن القيادة بسرعة كبيرة تُعَدُّ سبباً رئيسياً للحوادث الخطيرة. علاوة على ذلك، فإن ارتداء أحزمة الأمان يمكن أن ينقذ الكثير من الأرواح في حال وقوع حادث. بالإضافة إلى ذلك، ينبغي على الحكومات معاقبة السائقين الذين يخالفون القوانين ويعرضون الآخرين للخطر."],
+["Finally","Finally, raising awareness about road safety through campaigns and education is also very important. In conclusion, safe driving requires responsibility, patience, and respect for rules.","وأخيراً، فإن نشر الوعي حول السلامة على الطرق من خلال الحملات والتثقيف أمر مهم جداً. في الختام، القيادة الآمنة تتطلب المسؤولية والصبر والالتزام بالقوانين."]
+];
+S("model","How to Reduce the Number of Car Accidents · model text","نموذج المقال (حفظ)",M.map(function(x,i){return I("How to Reduce the Number of Car Accidents – "+x[0],x[1],x[2],"AB p.19 ¶"+(i+1),{long:1})}),"");
+})();
+
+</script>
+<script>window.SECICON={pcB:"⏳",pcC:"✏️",pcD:"🛹",pcE:"🚗",used:"👵",usedB:"🔁",usedG:"🔂",comp:"⚖️",compC:"🆚",muchMany:"🧺",fewLittle:"🥤",mmfl:"🔢",quant:"📊",ing:"😴",ful:"🌈",edIng:"🎭",order:"🔀",essay:"🚗",model:"📝",sets:"🩺",l1c:"🤕",prefix:"➖",phrasal:"🔧",link:"🔗",amQA:"💬",amMC:"🎯",smoke:"🚭",dtLink:"🔗",dtMC:"🎯",dtGap:"🧩",dtDef:"📖",dtDlg:"🗣️",najQA:"💬",najMC:"🎯",najGap:"🧩",gloss:"🎩",pp1tf:"⚖️",pp1qa:"💬",pp1w:"🔠",pp1d:"✍️",pp2mc:"🎯",pp2tf:"⚖️",pp2w:"🔠",pp2d:"🧑‍🤝‍🧑",tA:"🅰️",tB:"➖",tC:"✏️",tD:"🔡"};
+window.GROUPS=[
+{id:"book",c:"indigo",ic:"🔤",ar:"تمارين الكتاب",sub:"المجموعات · الصندوق · البادئات · الأفعال المركبة · كلمات الربط",secs:["sets","l1c","prefix","phrasal","link"],open:1,tip:{t:"طريقة الحفظ",b:["غطِّ الجواب واكتب الكلمة كاملة من ذاكرتك، القراءة وحدها لا تكفي.","المجموعات الأربع كما في الكتاب:","البادئات: im قبل m و p فقط، و il قبل l فقط، و ir قبل r فقط، و un تدخل قبل أي حرف."],chips:["Treatment: bandage · cream · medicine · plaster · pills","Joints: ankle · elbow · knee · shoulder · wrist","Verbs: breathe · cough · faint · sneeze · swallow","Inside and outside the body: blood · bones · heart · skin · stomach","give up · pick up · look after · carry on · turn off · find out"]}},
+{id:"grammar",c:"rust",ic:"📐",ar:"القواعد",sub:"الماضي المستمر · used to · المقارنة · much و many · البادئات · ed و ing",secs:["pcB","pcC","pcD","pcE","used","usedB","usedG","comp","compC","muchMany","fewLittle","mmfl","quant","ing","ful","edIng","order"],tip:{t:"طريقة الحفظ",b:["القواعد تحفظها أنت، وهذا القسم يدرّبك على تطبيقها بنفس جمل الكتاب.","ماضي مستمر + ماضي بسيط: الفعل الأطول was/were + ing، والأقصر ماضي بسيط. and في الغالب تربط فعلين وليس جملتين.","much وmany: many مع المعدود، much مع غير المعدود. a few للمعدود وa little لغير المعدود.","used to: في السؤال والنفي نحذف d (did you use to / didn’t use to)."],chips:["was + ing","used to","more … than","much / many","a few / a little"]}},
+{id:"reading",c:"teal",ic:"📰",ar:"قطع الكتاب",sub:"عمّار · التدخين · مقال الحمية · نجلاء",secs:["amQA","amMC","smoke","dtLink","dtMC","dtGap","dtDef","dtDlg","najQA","najMC","najGap"],tip:{t:"طريقة الحفظ",b:["احفظ الجواب جملة كاملة، وكثير منها يبدأ بـ Because.","كلمات الربط: اقرأ الجملة كلها وخمّن العبارة قبل أن تنظر إلى الصندوق.","انتبه للإملاء: exoskeleton و prostheses و diabetics و healthcare و determination."],chips:["Giving opinions: In my opinion · I feel that · Personally, I think · Generally speaking","Listing: Firstly · Let’s start with · Secondly · Next · In addition · Furthermore · Finally · Last but not least","Causes: One reason is that · Because of · This is caused by","Results: As a result · Consequently · Therefore"]}},
+{id:"writing",c:"green",ic:"✍️",ar:"الكتابة",sub:"مقال حوادث السيارات · Lesson 8",secs:["essay","model"],tip:{t:"طريقة الحفظ",b:["أول قسم إكمال المقال، وبعده نص المقال النموذجي مع ترجمته. احفظه فقرة فقرة.","كلمات الربط تتكرر: Firstly · Secondly · Moreover · In addition · Finally · In conclusion."]}},
+{id:"lit",c:"burg",ic:"🎩",ar:"الأدب",sub:"Pride and Prejudice · القسم 1 والقسم 2",secs:["gloss","pp1tf","pp1qa","pp1w","pp1d","pp2mc","pp2tf","pp2w","pp2d"],tip:{t:"طريقة الحفظ",b:["ابدأ بالمفردات (المسرد) لأن تمارين الكلمات تعتمد عليها.","في تمارين الحرف الأول اكتب الكلمة كاملة، وانتبه لـ grown-up و good-humoured بالشرطة.","في الصح والخطأ ركّز على من قال ماذا: السيد بينيت أم السيدة بينيت أم دارسي."],chips:["fortune","extraordinary","preference","good-humoured","conceited","exaggeration","ridiculous"]}},
+{id:"test",c:"violet",ic:"📝",ar:"اختبار الوحدة",sub:"صفحة Test من الكتاب · المفردات",secs:["tA","tB","tC","tD"],tip:{t:"طريقة الحفظ",b:["هذي أسئلة صفحة Test في نهاية الوحدة، وقسم المفردات منها.","Test C و D: أكمل الإملاء وانطق الكلمة في رأسك.","في Test B تذكّر: irregular و impossible و illegal و irresponsible و unfit و immature."],chips:["wrist","elbow","shoulder","knee","ankle","plaster","bandage","throat","temperature"]}}
+];
+
+</script>
+<script>(function(){
+var app=document.getElementById('app');
+try{if(window.top!==window.self)document.documentElement.className+=' emb'}catch(e){}
+var KEY='unit1-recall-v1';
+var store={};
+try{store=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){store={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
+var opt={star:false,shuffle:true};
+var curTab='';try{curTab=localStorage.getItem(KEY+'-tab')||''}catch(e){}
+var openG={};try{openG=JSON.parse(localStorage.getItem(KEY+'-open')||'{}')||{}}catch(e){openG={}}
+var S=null; // quiz session
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function T(s){return esc(s).replace(/[A-Za-z][A-Za-z' -]*[A-Za-z]/g,'<bdi dir="ltr">$&</bdi>')}
+function norm(s){return String(s).toLowerCase().replace(/[\u2019\u2018`\u00b4]/g,"'").replace(/[\u201c\u201d]/g,'"').replace(/\s+/g,' ').trim().replace(/[.!?]+$/,'').trim()}
+function letters(s){return norm(s).replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim()}
+function accepted(it){return [it.a].concat(it.alt||[])}
+function grade(it,v){
+  var n=norm(v),l=letters(v);if(!n)return 0;
+  var A=accepted(it),i;
+  for(i=0;i<A.length;i++){if(norm(A[i])===n)return 2}
+  for(i=0;i<A.length;i++){if(letters(A[i])===l)return 1}
+  return 0}
+function key(sec,i){return sec.id+'-'+i}
+function items(sec){return sec.items.map(function(it,i){return{it:it,sec:sec,k:key(sec,i)}})}
+function pool(secs){var o=[];secs.forEach(function(s){o=o.concat(items(s))});if(opt.star)o=o.filter(function(x){return x.it.s});return o}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function qhtml(it){return esc(it.q).replace(/____/g,'<span class="blank"></span>')}
+function missed(){var o=[];EX.forEach(function(s){items(s).forEach(function(x){if(store[x.k]===0)o.push(x)})});return o}
+function stats(sec){var d=0,m=0;items(sec).forEach(function(x){if(store[x.k]===1)d++;else if(store[x.k]===0)m++});return{d:d,m:m}}
+function gOf(sec){var r=GROUPS[0];GROUPS.forEach(function(g){if(g.secs.indexOf(sec.id)>-1)r=g});return r}
+function gStat(g){var n=0,d=0;EX.forEach(function(s){if(g.secs.indexOf(s.id)>-1){n+=s.items.length;d+=stats(s).d}});return{n:n,d:d,p:n?Math.round(d/n*100):0}}
+function kind(it){return it.t?'tf':it.o?'opt':it.a.length>40?'long':'text'}
+function home(){
+  S=null;
+  var mc=missed().length,byId={};EX.forEach(function(s){byId[s.id]=s});
+  var EMB=false;try{EMB=window.top!==window.self}catch(x){EMB=true}
+  var h=EMB?'':'<h1>إنكليزي يونت 1</h1><p class="sub">الأسئلة من الكتاب بنصه. اكتب الجواب بالإملاء الصحيح.</p>';
+  var HS=EX.some(function(s){return s.items.some(function(x){return x.s})});
+  h+='<div class="bar">'+(HS?'<button class="chip star" id="oStar" aria-pressed="'+opt.star+'">★ الوزاري فقط</button>':'')+
+     '<button class="chip" id="oShuf" aria-pressed="'+opt.shuffle+'">ترتيب عشوائي</button>'+
+     '<button class="solid" id="allQ">اختبار كل الأقسام</button>'+
+     '<button id="miss"'+(mc?'':' disabled')+'>أخطائي ('+mc+')</button></div>';
+  var cur=GROUPS.filter(function(g){return g.id===curTab})[0]||GROUPS[0];
+  var T0=0,D0=0;GROUPS.forEach(function(g){var z=gStat(g);T0+=z.n;D0+=z.d});
+  h+='<div class="sum"><div><b>'+D0+'</b> من '+T0+' سؤال أجبته صح</div><div class="prog"><i style="width:'+(T0?Math.round(D0/T0*100):0)+'%"></i></div></div>';
+  h+='<div class="tabs" role="tablist">'+GROUPS.map(function(g){var z=gStat(g);return'<button class="tab g-'+g.c+'" role="tab" data-t="'+g.id+'" aria-selected="'+(g===cur)+'"><span>'+g.ic+'</span> '+T(g.ar)+(z.p?'<em class="pc">'+z.p+'%</em>':'')+'</button>'}).join('')+'</div>';
+  (function(g){
+    var secs=g.secs.map(function(id){return byId[id]}).filter(Boolean),n=0,d=0;
+    secs.forEach(function(s){n+=s.items.length;d+=stats(s).d});
+    var pc=n?Math.round(d/n*100):0;
+    h+='<div class="grp g-'+g.c+'" role="tabpanel"><div class="ghd"><span class="gi">'+g.ic+'</span>'+
+       '<span class="gt"><b>'+T(g.ar)+'</b><small>'+T(g.sub)+' · '+n+' سؤال</small></span>'+
+       '<span class="ring" style="--p:'+pc+'"><b>'+pc+'%</b></span></div><div class="gb">';
+    h+='<div class="tip"><b>💡 '+esc(g.tip.t)+'</b><ul>'+g.tip.b.map(function(x){return'<li>'+T(x)+'</li>'}).join('')+'</ul>';
+    if(g.tip.chips)h+='<div class="chips">'+g.tip.chips.map(function(c){return'<span class="cp en">'+esc(c)+'</span>'}).join('')+'</div>';
+    h+='</div><div class="grid">';
+    secs.forEach(function(s){
+      var si=EX.indexOf(s),sn=s.items.length,st=s.items.filter(function(x){return x.s}).length,z=stats(s);
+      h+='<div class="sec"><h2><span class="si">'+(SECICON[s.id]||'')+'</span><span class="stt">'+T(s.ar)+'</span></h2><div class="meta en">'+esc(s.en)+'</div>'+
+         '<div class="meta">'+sn+' سؤال'+(st?' · <span class="st">★ '+st+'</span>':'')+'</div>'+
+         '<div class="prog"><i style="width:'+Math.round(z.d/sn*100)+'%"></i></div>'+
+         '<div class="meta">حفظت '+z.d+' · أخطأت '+z.m+'</div>'+
+         '<div class="row"><button class="solid" data-q="'+si+'">اختبار</button><button class="ghost" data-s="'+si+'">حفظ</button></div></div>';
+    });
+    h+='</div></div></div>';
+  })(cur);
+  app.innerHTML=h;
+  var os=document.getElementById('oStar');if(os)os.onclick=function(){opt.star=!opt.star;home()};
+  document.getElementById('oShuf').onclick=function(){opt.shuffle=!opt.shuffle;home()};
+  document.getElementById('allQ').onclick=function(){start(pool(EX),'كل الأقسام')};
+  document.getElementById('miss').onclick=function(){start(missed(),'أخطائي')};
+  app.querySelectorAll('[data-q]').forEach(function(b){b.onclick=function(){var s=EX[+b.dataset.q];start(pool([s]),s.ar)}});
+  app.querySelectorAll('[data-s]').forEach(function(b){b.onclick=function(){study(EX[+b.dataset.s])}});
+  var at=app.querySelector('.tab[aria-selected="true"]');if(at&&at.scrollIntoView)at.scrollIntoView({inline:'center',block:'nearest'});
+  app.querySelectorAll('[data-t]').forEach(function(b){b.onclick=function(){curTab=b.dataset.t;try{localStorage.setItem(KEY+'-tab',curTab)}catch(e){}home()}});
+  window.scrollTo(0,0)}
+function start(deck,title){
+  if(!deck.length){alert_(title);return}
+  S={deck:opt.shuffle?shuffle(deck):deck,i:0,ok:0,bad:[],title:title,done:false};
+  quiz()}
+function alert_(t){app.innerHTML='<div class="card"><b>لا توجد أسئلة هنا بعد.</b><p class="hint">'+(opt.star?'جرّب إيقاف فلتر ★ الوزاري.':'')+'</p><button class="solid" id="bk">رجوع</button></div>';document.getElementById('bk').onclick=home}
+function quiz(){
+  if(S.i>=S.deck.length)return results();
+  var x=S.deck[S.i],it=x.it,sec=x.sec,kd=kind(it);
+  var h='<div class="qz g-'+gOf(sec).c+'"><div class="top"><button class="ghost" id="back">رجوع</button><div class="t">'+T(S.title)+'</div><div class="hint"><bdi dir="ltr">'+(S.i+1)+' / '+S.deck.length+'</bdi></div></div>';
+  h+='<div class="prog" style="margin-bottom:14px"><i style="width:'+Math.round(S.i/S.deck.length*100)+'%"></i></div>';
+  h+='<div class="card"><div class="tag"><span class="en">'+esc(it.p||'')+'</span>'+(it.s?'<span class="badge">★ وزاري</span>':'')+'</div>';
+  var bx=it.box||sec.box;if(bx&&kd!=='opt')h+='<div class="box">'+esc(bx)+'</div>';
+  h+='<div class="q">'+qhtml(it)+'</div>';
+  if(kd==='tf')h+='<div class="tfb"><button data-v="T">T · صح</button><button data-v="F">F · خطأ</button></div>';
+  else if(kd==='opt'){h+='<div class="opts">'+it.o.map(function(o,i){return'<button data-o="'+i+'">'+esc(o)+'</button>'}).join('')+'</div>'}
+  else{
+    h+=(kd==='long'?'<textarea id="ans" rows="3"':'<input id="ans" type="text"')+' autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="اكتب الجواب"'+(kd==='long'?'></textarea>':'>');
+    h+='<div class="row"><button class="solid" id="chk">تحقق</button>'+(it.ar?'<button class="ghost" id="hnt">تلميح بالعربي</button>':'')+'<button class="ghost" id="shw">أظهر الجواب</button></div><div class="hint" id="hbox"></div>'}
+  h+='<div id="fb"></div></div></div>';
+  app.innerHTML=h;
+  document.getElementById('back').onclick=home;
+  var done=false;
+  function finish(ok,you,ans,note){
+    if(done)return;done=true;
+    store[x.k]=ok?1:0;save();
+    if(ok)S.ok++;else S.bad.push(x);
+    var f='<div class="fb '+(ok?'ok':'no')+'"><b class="h">'+(ok?'صح ✓':'غلط ✗')+'</b>';
+    if(!ok&&you)f+='<div class="you">إجابتك: <bdi>'+esc(you)+'</bdi></div>';
+    f+='<div class="ans">'+esc(ans)+'</div>';
+    if(note)f+='<div class="hint en">'+esc(note)+'</div>';
+    if(it.ar)f+='<div class="hint">'+esc(it.ar)+'</div>';
+    f+='</div><div class="row">'+(!ok&&kd!=='tf'&&kd!=='opt'?'<button class="ghost" id="ovr">اعتبرها صحيحة</button>':'')+'<button class="solid" id="nx">التالي</button></div>';
+    document.getElementById('fb').innerHTML=f;
+    var nx=document.getElementById('nx');nx.focus();nx.onclick=function(){S.i++;quiz()};
+    var ov=document.getElementById('ovr');
+    if(ov)ov.onclick=function(){S.bad=S.bad.filter(function(b){return b!==x});S.ok++;store[x.k]=1;save();document.querySelector('.fb').className='fb ok';document.querySelector('.fb .h').textContent='صح ✓ (حسبتها لك)';ov.remove()}}
+  if(kd==='tf')app.querySelectorAll('[data-v]').forEach(function(b){b.onclick=function(){var ok=b.dataset.v===it.a;finish(ok,b.dataset.v,it.a==='T'?'T · صح':'F · خطأ',it.n)}});
+  else if(kd==='opt')app.querySelectorAll('[data-o]').forEach(function(b){b.onclick=function(){
+    var v=it.o[+b.dataset.o],ok=v===it.a;
+    app.querySelectorAll('[data-o]').forEach(function(c){if(it.o[+c.dataset.o]===it.a)c.classList.add('right');c.disabled=true});
+    if(!ok)b.classList.add('wrong');
+    finish(ok,v,it.a)}});
+  else{
+    var inp=document.getElementById('ans');inp.focus();
+    function check(){var v=inp.value;if(!v.trim())return;var g=grade(it,v);
+      finish(g>0,v,it.a,g===1?'الحروف صحيحة، راجع علامات الترقيم: '+it.a:'')}
+    document.getElementById('chk').onclick=check;
+    inp.onkeydown=function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();check()}};
+    var hn=document.getElementById('hnt');if(hn)hn.onclick=function(){document.getElementById('hbox').textContent=it.ar};
+    document.getElementById('shw').onclick=function(){finish(false,inp.value,it.a)}}
+  window.scrollTo(0,0)}
+function results(){
+  var n=S.deck.length,p=Math.round(S.ok/n*100);
+  var msg=p>=90?'ممتاز 🎉':p>=70?'جيد جداً 👏':p>=50?'جيد، أعد الأخطاء':'كمّل، التكرار يثبّت الحفظ';
+  var h='<div class="qz"><div class="card res"><div class="tag">'+T(S.title)+'</div><div class="rring" style="--p:'+p+'"><b>'+p+'%</b></div><p class="score"><bdi dir="ltr">'+S.ok+' / '+n+'</bdi></p><div class="msg">'+msg+'</div>'+
+    '<div class="row">'+(S.bad.length?'<button class="solid" id="rt">أعد الأخطاء ('+S.bad.length+')</button>':'')+'<button id="hm">القائمة</button></div></div></div>';
+  app.innerHTML=h;
+  var rt=document.getElementById('rt');if(rt)rt.onclick=function(){start(S.bad,'أخطاء هذه الجولة')};
+  document.getElementById('hm').onclick=home;window.scrollTo(0,0)}
+function study(sec){
+  var h='<div class="qz g-'+gOf(sec).c+'"><div class="top"><button class="ghost" id="back">رجوع</button><div class="t">'+T(sec.ar)+'</div></div>';
+  h+='<div class="bar"><button class="chip" id="cvr" aria-pressed="false">غطِّ كل الإجابات</button><span class="hint">وتحت كل سؤال زر لإخفاء جوابه أو إظهاره.</span></div>';
+  if(sec.box)h+='<div class="box" style="margin-bottom:12px">'+esc(sec.box)+'</div>';
+  h+='<div class="list" id="lst">';
+  sec.items.forEach(function(it){
+    if(opt.star&&!it.s)return;
+    var ans=it.t?(it.a==='T'?'T · صح':'F · خطأ')+(it.n?' — '+it.n:''):it.a;
+    h+='<div class="li">'+(it.box?'<div class="box">'+esc(it.box)+'</div>':'')+'<div class="pg en">'+esc(it.p||'')+(it.s?' · ★':'')+'</div><div class="q">'+qhtml(it)+'</div><div class="cv"><div class="a">'+esc(ans)+'</div>'+(it.ar?'<div class="ar">'+esc(it.ar)+'</div>':'')+'</div><button class="ghost tg" type="button">أخفِ الجواب</button></div>'});
+  app.innerHTML=h+'</div></div>';
+  document.getElementById('back').onclick=home;
+  var l=document.getElementById('lst'),b=document.getElementById('cvr');
+  function setLi(li,hide){li.classList.toggle('h',hide);li.querySelector('.tg').textContent=hide?'أظهر الجواب':'أخفِ الجواب'}
+  var all=false;
+  b.onclick=function(){all=!all;b.setAttribute('aria-pressed',all);b.textContent=all?'أظهر كل الإجابات':'غطِّ كل الإجابات';l.querySelectorAll('.li').forEach(function(li){setLi(li,all)})};
+  l.addEventListener('click',function(e){
+    var t=e.target.closest('.tg'),c=e.target.closest('.cv'),li=e.target.closest('.li');
+    if(t)setLi(li,!li.classList.contains('h'));
+    else if(c&&li.classList.contains('h'))setLi(li,false)});
+  window.scrollTo(0,0)}
+home();
+})();
+
+</script>
+
+
+</html>

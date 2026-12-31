@@ -1,8 +1,6 @@
-<!doctype html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<style>:root{color-scheme:light}body{margin:0}[hidden]{display:none!important}</style>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0}[hidden]{display:none!important}</style>
 <title>مشاريعنا</title>
-<meta name="claude:search" content="Arabic project site: a list of projects, and each project opens its own page. The first project, English Unit 2, holds an exam memorization trainer and shows how many answers the student got right. The trainer is an English exam memorization quiz built from a school workbook. Calm study look in blue.">
+<meta name="claude:search" content="Arabic project site: a list of projects, and each project opens its own page. A list of projects. The English folder holds English Unit 1 and English Unit 2, each hold a memorization trainer built from a school workbook and show how many answers the student got right. Calm study look in blue.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&family=Inter:wght@400;600&display=swap">
 <style>
@@ -18,6 +16,7 @@ body{background:var(--bg);color:var(--fg);font-family:var(--f-ar);line-height:1.
 .grow{flex:1}
 .crumb{margin:0;font-size:1.15rem;font-weight:700;color:var(--muted)}
 a.brand{color:inherit;text-decoration:none}
+.crumb a{color:inherit;text-decoration:none}.crumb a:hover{text-decoration:underline}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem}
 .logo{width:36px;height:36px;border-radius:11px;background:var(--accent);color:var(--accent-fg);display:grid;place-items:center;font-size:1.4rem}
 nav{display:flex;gap:6px;flex-wrap:wrap}
@@ -37,7 +36,7 @@ h2{margin:0 0 10px;font-size:1.3rem}
 .hero .btn.alt{background:transparent;color:#fff;border-color:#fff}
 .cd{display:inline-block;background:rgba(255,255,255,.2);border-radius:99px;padding:2px 14px;font-weight:700;margin-bottom:12px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
-.card{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card{--c:var(--accent);transition:transform .15s,box-shadow .15s;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .card h3{margin:0;font-size:1.2rem;display:flex;gap:10px;align-items:center}
 .ic{width:40px;height:40px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:1.3rem;flex:none}
 .card p{margin:0;color:var(--muted)}
@@ -61,42 +60,107 @@ input[type=date]{font:600 1rem var(--f-en);padding:10px 12px;border-radius:10px;
 .back{display:inline-block;color:var(--accent);font-weight:700;text-decoration:none;margin-bottom:10px;padding:6px 0}
 .subnav{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
 .subnav a{background:var(--accent);color:var(--accent-fg);font-weight:700;text-decoration:none;padding:8px 16px;border-radius:10px}
+.card:not(.next):hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(20,33,58,.12)}
+.c-teal{--c:#0e756b}.c-indigo{--c:#2b4bb8}.c-folder{--c:#6a3fb5}.c-burg{--c:#8a2b45}.c-burg .ic{background:rgba(138,43,69,.16)}.c-gold{--c:#936014}.c-gold .ic{background:rgba(147,96,20,.16)}
+.c-teal .ic{background:rgba(14,117,107,.16)}.c-indigo .ic{background:rgba(43,75,184,.16)}.c-folder .ic{background:rgba(106,63,181,.16)}
+.pbar{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.pbar i{display:block;height:100%;width:0;background:var(--c);transition:width .5s}
+.pn{font-size:.9rem;color:var(--muted)}.pn bdi{font-weight:700;color:var(--fg)}
+.card .btn{background:var(--c);border-color:var(--c);color:#fff}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:not(.next):hover{transform:none}.pbar i{transition:none}}
 </style>
 <div class="wrap">
-<div class="top"><a class="brand" href="#projects" aria-label="مشاريعنا، الصفحة الرئيسية"><span class="logo" aria-hidden="true">🗂️</span>مشاريعنا</a><h1 id="crumb" class="crumb" hidden>‹ إنكليزي يونت 2</h1><span class="grow"></span><span id="done" class="chip" hidden></span></div>
+<div class="top"><a class="brand" href="#projects" aria-label="مشاريعنا، الصفحة الرئيسية"><span class="logo" aria-hidden="true">🗂️</span>مشاريعنا</a><h1 id="crumb" class="crumb" hidden></h1><span class="grow"></span><span id="done" class="chip" hidden></span></div>
 
 <section id="p-projects">
  <p class="sub">اضغط على مشروع لتفتحه.</p>
- <div class="grid"><article class="card"><h3><span class="ic" aria-hidden="true">📚</span>إنكليزي يونت 2</h3>
- <p>كل ما يخص الامتحان في مكان واحد.</p>
- <div class="chips"><span class="chip">🎯 التدريب</span></div>
- <a class="btn" href="#en-unit2">افتح المشروع</a></article>
+ <div class="grid"><article class="card c-folder"><h3><span class="ic" aria-hidden="true">📚</span>إنكليزي</h3>
+ <p>كل يونتات الإنكليزي في مكان واحد.</p>
+ <div class="chips"><span class="chip">يونت 1</span><span class="chip">يونت 2</span><span class="chip">يونت 3</span></div>
+ <div class="pbar"><i data-bar="all"></i></div><div class="pn" data-txt="all"></div>
+ <a class="btn" href="#english">افتح القائمة</a></article>
+ <article class="card c-burg"><h3><span class="ic" aria-hidden="true">📝</span>الامتحانات</h3>
+ <p>نماذج الامتحانات الشهرية، خارج اليونتات.</p>
+ <div class="chips"><span class="chip">الشهر الثاني · يونت 2 و3</span></div>
+ <div class="pbar"><i data-bar="all-ex"></i></div><div class="pn" data-txt="all-ex"></div>
+ <a class="btn" href="#exams">افتح القائمة</a></article>
  <article class="card next"><div class="plus" aria-hidden="true">＋</div><b>مشروع جديد</b><span>قل لي ما هو وأضيفه هنا.</span></article></div>
 </section>
 
+<section id="p-english" hidden>
+ <p class="sub">اختر اليونت.</p>
+ <div class="grid">
+ <article class="card c-teal"><h3><span class="ic" aria-hidden="true">🩺</span>إنكليزي يونت 1</h3>
+ <p>مفردات الصحة والقواعد والقطع والكتابة والأدب واختبار الوحدة.</p>
+ <div class="chips"><span class="chip">🔤 تمارين الكتاب</span><span class="chip">📐 القواعد</span><span class="chip">📰 قطع الكتاب</span><span class="chip">✍️ الكتابة</span><span class="chip">🎩 الأدب</span><span class="chip">📝 اختبار الوحدة</span></div>
+ <div class="pbar"><i data-bar="en-unit1"></i></div><div class="pn" data-txt="en-unit1"></div>
+ <a class="btn" href="#en-unit1">افتح المشروع</a></article>
+ <article class="card c-indigo"><h3><span class="ic" aria-hidden="true">✈️</span>إنكليزي يونت 2</h3>
+ <p>الأهم والكتاب والقطع والأدب.</p>
+ <div class="chips"><span class="chip">⭐ الأهم</span><span class="chip">🔤 تمارين الكتاب</span><span class="chip">📰 قطع الكتاب</span><span class="chip">🎩 الأدب</span></div>
+ <div class="pbar"><i data-bar="en-unit2"></i></div><div class="pn" data-txt="en-unit2"></div>
+ <a class="btn" href="#en-unit2">افتح المشروع</a></article>
+ <article class="card c-gold"><h3><span class="ic" aria-hidden="true">💼</span>إنكليزي يونت 3</h3>
+ <p>الوظائف والمترجم الفوري واختبار الوحدة.</p>
+ <div class="chips"><span class="chip">🔤 تمارين الكتاب</span><span class="chip">📰 قطع الكتاب</span><span class="chip">📝 اختبار الوحدة</span></div>
+ <div class="pbar"><i data-bar="en-unit3"></i></div><div class="pn" data-txt="en-unit3"></div>
+ <a class="btn" href="#en-unit3">افتح المشروع</a></article>
+ <article class="card next"><div class="plus" aria-hidden="true">＋</div><b>يونت جديد</b><span>ارسل لي صفحاته وأضيفه هنا.</span></article>
+ </div>
+</section>
+
+<section id="p-exams" hidden>
+ <p class="sub">اختر الامتحان.</p>
+ <div class="grid">
+ <article class="card c-burg"><h3><span class="ic" aria-hidden="true">📝</span>امتحان الشهر الثاني</h3>
+ <p>يشمل يونت 2 و3: نموذج المدرس والنماذج A و B و C و D.</p>
+ <div class="chips"><span class="chip">🎓 نموذج المدرس</span><span class="chip">📝 النماذج A–D</span></div>
+ <div class="pbar"><i data-bar="ex-m2"></i></div><div class="pn" data-txt="ex-m2"></div>
+ <a class="btn" href="#ex-m2">افتح الامتحان</a></article>
+ <article class="card next"><div class="plus" aria-hidden="true">＋</div><b>امتحان جديد</b><span>ارسل لي ورقته (مثل يونت 1 و2) وأضيفه هنا.</span></article>
+ </div>
+</section>
+
+<section id="p-ex-m2" hidden>
+ <iframe id="fr4" class="frame" title="امتحان الشهر الثاني"></iframe>
+</section>
+
 <section id="p-en-unit2" hidden>
- <iframe id="fr" class="frame" title="تدريب حفظ الامتحان"></iframe>
+ <iframe id="fr" class="frame" title="إنكليزي يونت 2"></iframe>
+</section>
+<section id="p-en-unit3" hidden>
+ <iframe id="fr3" class="frame" title="إنكليزي يونت 3"></iframe>
+</section>
+<section id="p-en-unit1" hidden>
+ <iframe id="fr1" class="frame" title="إنكليزي يونت 1"></iframe>
 </section>
 </div>
 <script>
 (function(){
 var $=function(s){return document.querySelector(s)};
-function sget(k){try{return localStorage.getItem(k)}catch(e){return null}}
-function sset(k,v){try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}}
-var pages=['projects','en-unit2'],loaded=false;
+var P={'en-unit2':{t:'إنكليزي يونت 2',f:'exam.html',k:'exam-recall-v1',fr:'#fr',n:247},'en-unit1':{t:'إنكليزي يونت 1',f:'unit1.html',k:'unit1-recall-v1',fr:'#fr1',n:372},'en-unit3':{t:'إنكليزي يونت 3',f:'unit3.html',k:'unit3-recall-v1',fr:'#fr3',n:95},'ex-m2':{t:'امتحان الشهر الثاني',f:'exams.html',k:'exams-m2-recall-v1',fr:'#fr4',n:167,par:'exams',pt:'الامتحانات'}};
+var pages=['projects','english','en-unit2','en-unit1','en-unit3','exams','ex-m2'],loaded={};
+function cur(){var h=(location.hash||'').slice(1);if(h==='exam')h='en-unit2';return pages.indexOf(h)<0?'projects':h}
 function route(){
-  var h=(location.hash||'').slice(1);if(h==='exam')h='en-unit2';if(pages.indexOf(h)<0)h='projects';
+  var h=cur();
   pages.forEach(function(p){$('#p-'+p).hidden=p!==h});
-  $('#crumb').hidden=h!=='en-unit2';
-  if(h==='en-unit2'&&!loaded){loaded=true;$('#fr').src='exam.html'}
+  var c=$('#crumb');c.hidden=h==='projects';c.innerHTML=h==='exams'?'‹ الامتحانات':P[h]?'<a href="#'+(P[h].par||'english')+'">‹ '+(P[h].pt||'إنكليزي')+'</a> ‹ '+P[h].t:'‹ إنكليزي';
+  if(P[h]&&!loaded[h]){loaded[h]=1;$(P[h].fr).src=P[h].f}
   count();window.scrollTo(0,0)}
-function count(){var n=0,d=$('#done');try{var o=JSON.parse(localStorage.getItem('exam-recall-v1')||'{}')||{};for(var k in o){if(o[k]===1)n++}}catch(e){n=0}
-  if(location.hash.slice(1)==='en-unit2'&&n>0){d.textContent='✓ '+n+' إجابة صحيحة';d.hidden=false}else d.hidden=true}
+function got(k){var n=0;try{var o=JSON.parse(localStorage.getItem(k)||'{}')||{};for(var x in o){if(o[x]===1)n++}}catch(e){n=0}return n}
+function paint(){var tot=0,all=0,tx=0,ax=0;Object.keys(P).forEach(function(id){var g=got(P[id].k),t=P[id].n;if(id.indexOf('ex-')===0){tx+=g;ax+=t}else{tot+=g;all+=t}
+  var b=document.querySelector('[data-bar="'+id+'"]'),x=document.querySelector('[data-txt="'+id+'"]');
+  if(b)b.style.width=Math.round(g/t*100)+'%';if(x)x.innerHTML='<bdi dir="ltr">'+g+' / '+t+'</bdi> أجبتها صح'});
+  var b=document.querySelector('[data-bar="all"]'),x=document.querySelector('[data-txt="all"]');
+  if(b)b.style.width=Math.round(tot/all*100)+'%';if(x)x.innerHTML='<bdi dir="ltr">'+tot+' / '+all+'</bdi> أجبتها صح';
+  var b2=document.querySelector('[data-bar="all-ex"]'),x2=document.querySelector('[data-txt="all-ex"]');
+  if(b2)b2.style.width=Math.round(tx/ax*100)+'%';if(x2)x2.innerHTML='<bdi dir="ltr">'+tx+' / '+ax+'</bdi> أجبتها صح'}
+function count(){paint();var h=cur(),n=0,d=$('#done');if(!P[h]){d.hidden=true;return}
+  try{var o=JSON.parse(localStorage.getItem(P[h].k)||'{}')||{};for(var k in o){if(o[k]===1)n++}}catch(e){n=0}
+  if(n>0){d.textContent='✓ '+n+' إجابة صحيحة';d.hidden=false}else d.hidden=true}
 setInterval(count,1500);
-var fr=$('#fr');
-function fit(){try{var d=fr.contentDocument;if(!d||!d.documentElement)return;var h=Math.max(d.documentElement.scrollHeight,d.body?d.body.scrollHeight:0);if(h>300)fr.style.height=h+'px'}catch(e){}}
-fr.addEventListener('load',function(){fit();setInterval(fit,400)});
-window.addEventListener('resize',fit);
+function fit(fr){try{var d=fr.contentDocument;if(!d||!d.documentElement)return;var h=Math.max(d.documentElement.scrollHeight,d.body?d.body.scrollHeight:0);if(h>300)fr.style.height=h+'px'}catch(e){}}
+['#fr','#fr1','#fr3','#fr4'].forEach(function(s){var fr=$(s);fr.addEventListener('load',function(){fit(fr);setInterval(function(){fit(fr)},400)});window.addEventListener('resize',function(){fit(fr)})});
 window.addEventListener('hashchange',route);route();
 })();
 </script>

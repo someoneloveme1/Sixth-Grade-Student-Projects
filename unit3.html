@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>:root{color-scheme:light}body{margin:0}[hidden]{display:none!important}</style>
+<title>إنكليزي يونت 3</title>
+<meta name="claude:search" content="Arabic-language memorization trainer for English Unit 3 of the Iraqi Grade 12 workbook. It uses the exact workbook questions: jobs and their duties, definitions, adjectives, the email, the conference interpreter text and the unit test vocabulary. Study with answers covered, or take a typed quiz that checks spelling. Flashcard and quiz app in blue.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&family=Inter:wght@400;600;700&display=swap">
+<style>
+/* Layout: one column app. Home = grid of section cards; quiz = single large card; study = covered list. */
+:root{
+  --bg:#f3f6fb; --surface:#ffffff; --fg:#13203a; --muted:#52627d; --line:#d6deec;
+  --accent:#1b4bd4; --accent-soft:#e2eafc; --star:#c77a00; --star-soft:#fff0d1;
+  --ok:#14804a; --ok-soft:#dcf5e8; --bad:#c0302f; --bad-soft:#fde4e3;
+  --f-ar:"Cairo","Segoe UI",Tahoma,sans-serif; --f-en:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0c1424; --surface:#141f36; --fg:#e8eefb; --muted:#9bacc8; --line:#263552;
+  --accent:#8fb0ff; --accent-soft:#1b2c52; --star:#ffbf47; --star-soft:#3a2c10;
+  --ok:#5fd69a; --ok-soft:#133b29; --bad:#ff8c88; --bad-soft:#431b1b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c1424; --surface:#141f36; --fg:#e8eefb; --muted:#9bacc8; --line:#263552;
+  --accent:#8fb0ff; --accent-soft:#1b2c52; --star:#ffbf47; --star-soft:#3a2c10;
+  --ok:#5fd69a; --ok-soft:#133b29; --bad:#ff8c88; --bad-soft:#431b1b; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-ar);font-size:16px;line-height:1.5;
+  padding-block:22px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:900px;margin:0 auto}
+.emb .wrap{max-width:1100px}
+.emb,.emb body{background:transparent}
+h1{font-size:1.7rem;margin:0 0 4px;line-height:1.25;text-wrap:balance}
+.sub{color:var(--muted);margin:0 0 18px}
+.en{font-family:var(--f-en);direction:ltr;unicode-bidi:isolate}
+button{font:700 1rem var(--f-ar);cursor:pointer;border-radius:10px;border:2px solid var(--accent);background:var(--accent-soft);color:var(--accent);padding:9px 16px;min-height:44px}
+button.solid{background:var(--accent);color:var(--bg)}
+button.ghost{border-color:var(--line);background:transparent;color:var(--fg)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;align-items:center}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
+.chip.star[aria-pressed="true"]{background:var(--star);border-color:var(--star);color:#1d1400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.sec{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.sec h2{font-size:1.15rem;margin:0}
+.sec .meta{color:var(--muted);font-size:.9rem}
+.prog{height:6px;background:var(--line);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--ok);width:0}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.row button{flex:1}
+.st{color:var(--star);font-weight:700}
+
+/* groups: each list has its own solid deep color, same in both themes so white text stays readable */
+.g-burg{--gc:#8e2f4f}.g-gold{--gc:#936014}.g-indigo{--gc:#2b4bb8}.g-teal{--gc:#0e756b}.g-violet{--gc:#6a3fb5}.g-green{--gc:#25744a}.g-rust{--gc:#b0501d}.g-cocoa{--gc:#7a4b2a}
+.grp{margin-bottom:14px}
+.grp>.ghd{border-radius:16px;display:flex;align-items:center;gap:14px;padding:14px 16px;color:#fff;min-height:44px;
+  background:radial-gradient(circle at 10% 130%,rgba(255,255,255,.2) 0 42px,transparent 43px),radial-gradient(circle at 94% -25%,rgba(255,255,255,.16) 0 56px,transparent 57px),var(--gc)}
+.gi{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:1.6rem;flex:none}
+.gt{flex:1;min-width:0;display:flex;flex-direction:column}
+.gt b{font-size:1.25rem;line-height:1.3}
+.gt small{opacity:.9;font-size:.85rem;line-height:1.4}
+.ring{--p:0;width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;background:conic-gradient(#fff calc(var(--p)*1%),rgba(255,255,255,.3) 0)}
+.ring b{width:41px;height:41px;border-radius:50%;background:var(--gc);display:grid;place-items:center;font-size:.78rem;color:#fff}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin-bottom:6px;scroll-snap-type:x proximity;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+@media (min-width:700px){.tabs{flex-wrap:wrap;overflow:visible}}
+.tab{flex:none;scroll-snap-align:start;white-space:nowrap;border:2px solid var(--gc);background:transparent;color:var(--fg);border-radius:12px;padding:8px 14px}
+.tab[aria-selected="true"]{background:var(--gc);color:#fff}
+.gb{padding:14px 0 0;display:flex;flex-direction:column;gap:14px}
+.stt{flex:1;min-width:0}
+.grp .grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.tip{border:2px dashed var(--gc);border-radius:12px;padding:12px 14px;background:var(--bg)}
+.tip ul{margin:6px 0 0;padding-inline-start:20px;display:grid;gap:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cp{background:var(--gc);color:#fff;border-radius:99px;padding:3px 12px;font-size:.92rem;font-weight:600}
+.grp .sec{border-top:5px solid var(--gc)}
+.grp .sec h2{display:flex;gap:8px;align-items:center}
+.si{font-size:1.35rem}
+.grp .prog i{background:var(--gc)}
+.grp .row button.solid{background:var(--gc);border-color:var(--gc);color:#fff}
+.grp .row button.ghost{border-color:var(--gc);color:var(--fg)}
+/* quiz */
+.top{display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.top .t{flex:1;min-width:0;font-weight:700}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.tag{display:flex;gap:8px;align-items:center;font-size:.85rem;color:var(--muted)}
+.badge{background:var(--star-soft);color:var(--star);border-radius:99px;padding:1px 10px;font-weight:700}
+.box{direction:ltr;font-family:var(--f-en);background:var(--accent-soft);color:var(--accent);border-radius:10px;padding:10px 14px;font-size:.95rem;overflow-wrap:anywhere}
+.q{direction:ltr;text-align:left;font-family:var(--f-en);font-size:1.4rem;line-height:1.45;font-weight:600;overflow-wrap:anywhere}
+.blank{display:inline-block;min-width:3.2em;border-bottom:3px solid var(--accent);margin:0 3px}
+textarea,input{width:100%;box-sizing:border-box;font:600 1.25rem var(--f-en);direction:ltr;padding:12px 14px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--fg);resize:vertical}
+.opts{display:grid;gap:10px}
+.opts button{direction:ltr;text-align:left;font-family:var(--f-en);font-size:1.1rem;font-weight:600;border-color:var(--line);background:var(--bg);color:var(--fg)}
+.opts button.right{border-color:var(--ok);background:var(--ok-soft)}
+.opts button.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.tfb{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tfb button{font-size:1.3rem;padding:16px}
+.hint{color:var(--muted);font-size:1.05rem}
+.fb{border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.fb.ok{background:var(--ok-soft);color:var(--fg);border:1px solid var(--ok)}
+.fb.no{background:var(--bad-soft);color:var(--fg);border:1px solid var(--bad)}
+.fb b.h{font-size:1.1rem}
+.fb .ans{direction:ltr;text-align:left;font-family:var(--f-en);font-size:1.75rem;line-height:1.3;font-weight:700;overflow-wrap:anywhere}
+.fb .you{direction:ltr;text-align:left;font-family:var(--f-en);color:var(--muted);overflow-wrap:anywhere}
+.score{font-size:3rem;font-weight:700;color:var(--accent);margin:0}
+/* study */
+.list{display:grid;gap:10px}
+.li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:6px;min-width:0}
+.li .q{font-size:1.15rem}
+.li .a{direction:ltr;text-align:left;font-family:var(--f-en);font-weight:700;color:var(--accent);font-size:1.6rem;line-height:1.3;overflow-wrap:anywhere}
+.li .ar{color:var(--muted);font-size:1.15rem}
+.li.h .cv{filter:blur(9px);cursor:pointer;user-select:none}
+.li .tg{justify-self:start;min-height:40px;padding:6px 14px;font-size:.95rem}
+.li .pg{font-size:.8rem;color:var(--muted)}
+/* design pass */
+.cp{border-radius:12px;line-height:1.45}
+.sum{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:14px;display:flex;flex-direction:column;gap:8px}
+.sum b{color:var(--ok);font-size:1.2rem}
+.tab .pc{direction:ltr;unicode-bidi:isolate;font-style:normal;font-size:.75rem;font-weight:700;margin-inline-start:6px;padding:1px 7px;border-radius:99px;background:rgba(127,127,127,.2)}
+.tab[aria-selected="true"] .pc{background:rgba(255,255,255,.28)}
+.qz{max-width:820px;margin-inline:auto}
+.qz .prog{height:10px}
+.qz .prog i{background:var(--accent);background:var(--gc,var(--accent));transition:width .3s}
+.qz .card{border-top:5px solid var(--accent);border-top-color:var(--gc,var(--accent))}
+.qz .solid{background:var(--gc,var(--accent));border-color:var(--gc,var(--accent));color:#fff}
+.qz .li{border-inline-start:5px solid var(--accent);border-inline-start-color:var(--gc,var(--accent))}
+#fb .row{margin-top:10px}
+.fb .you{direction:rtl;text-align:right}
+.fb .you bdi{font-family:var(--f-en);direction:ltr}
+.rring{--p:0;width:150px;height:150px;border-radius:50%;margin:4px auto;display:grid;place-items:center;background:conic-gradient(var(--ok) calc(var(--p)*1%),var(--line) 0)}
+.rring b{width:120px;height:120px;border-radius:50%;background:var(--surface);display:grid;place-items:center;font-size:2.2rem}
+.res{text-align:center;align-items:stretch}
+.res .score{font-size:2.2rem;margin:0}
+.res .msg{font-size:1.25rem;font-weight:700}
+@keyframes pop{from{transform:scale(.97);opacity:.4}to{transform:none;opacity:1}}
+@keyframes shake{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+.fb{animation:pop .22s ease-out}.fb.no{animation:shake .3s}
+@media (prefers-reduced-motion:reduce){.fb,.fb.no{animation:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<div class="wrap"><div id="app" dir="rtl"><p style="padding:24px;text-align:center">جارٍ التحميل…</p></div></div>
+<script>if(window.NodeList&&!NodeList.prototype.forEach){NodeList.prototype.forEach=Array.prototype.forEach}
+window.EX = window.EX || [];</script><script>window.EX = window.EX || [];
+function I(q,a,ar,p,x){var o={q:q,a:a};if(ar)o.ar=ar;if(p)o.p=p;if(x)for(var k in x)o[k]=x[k];return o}
+function TF(q,a,p,ar){var o={q:q,t:1,a:a,p:p};if(ar)o.ar=ar;return o}
+function S(id,en,ar,items,box){var s={id:id,en:en,ar:ar,items:items};if(box)s.box=box;EX.push(s)}
+
+/* ===== تمارين الكتاب ===== */
+(function(){
+var j=[["designs buildings","architect","مهندس معماري"],["operates the camera for films or TV programmes","cameraman","مصوّر","camera man"],["designs and builds machines, engines or roads","engineer","مهندس"],["looks after passengers on a plane","flight attendant","مضيفة طيران"],["writes articles for newspapers and magazines","journalist","صحفي"],["gives advice to people about the law","lawyer","محامٍ"],["is responsible for the safety of swimmers","lifeguard","حارس السباحة"],["flies a plane","pilot","طيّار"],["fixes and installs pipes for water","plumber","سبّاك"],["operates on people in hospital","surgeon","جرّاح"],["does general office work","secretary","سكرتير"],["shows tourists around","tour guide","مرشد سياحي"]];
+S("jobs","Jobs and duties · Lesson 1 A","الوظائف ومهامها",j.map(function(x,i){var it=I("What do you call a person who "+x[0]+"?",x[1],x[2],"AB p.52 A"+(i+1));if(x[3])it.alt=[x[3]];return it}));
+})();
+S("defs","Definitions of jobs · Lesson 1 C","تعريف الوظائف",[
+I("A nurse ____.","is someone who looks after sick people and helps doctors","ممرضة","AB p.53 C1"),
+I("A fashion designer ____.","is someone who designs clothes","مصمم أزياء","AB p.53 C2"),
+I("A hotel manager ____.","is someone who is responsible for running a hotel","مدير فندق","AB p.53 C3"),
+I("A salesperson ____.","is someone who sells things in a shop","مندوب مبيعات","AB p.53 C4"),
+I("A TV presenter ____.","is someone who introduces programmes on television","مقدّم برامج","AB p.53 C5"),
+I("A marketing manager ____.","is someone who is responsible for advertising and selling products","مدير تسويق","AB p.53 C6"),
+I("A cartoonist ____.","is someone who draws amusing pictures","رسّام كاريكاتير","AB p.53 C7")
+]);
+S("accom","Accommodation form · Lesson 7 A","استمارة السكن",[
+I("(If you answer yes to any of the questions below, please give ____.)","details","التفاصيل","AB p.64 A6",{n:"ما له جواب مكتوب بالكتاب، لكن الصندوق يعطي جواباً واحداً ممكناً."}),
+I("Do you have any special ____ requirements?","dietary","غذائية","AB p.64 A7",{n:"ما له جواب مكتوب بالكتاب، لكن الصندوق يعطي جواباً واحداً ممكناً."}),
+I("Do you have a ____ condition?","medical","طبية","AB p.64 A8",{n:"ما له جواب مكتوب بالكتاب، لكن الصندوق يعطي جواباً واحداً ممكناً."}),
+I("Do you have any ____?","allergies","حساسية","AB p.64 A9",{n:"ما له جواب مكتوب بالكتاب، لكن الصندوق يعطي جواباً واحداً ممكناً."}),
+I("(Please note. Most private homestays do not ____ smoking indoors.)","permit","يسمحون","AB p.64 A10",{n:"ما له جواب مكتوب بالكتاب، لكن الصندوق يعطي جواباً واحداً ممكناً."})
+],"allergies · details · dietary · medical · permit");
+S("adj","Adjectives from nouns · Lesson 7 C","صفات من أسماء",[
+I("All our teachers and other staff members are (qualification) ____.","qualified","مؤهَّلون","AB p.65 C1"),
+I("Our (residence) ____ accommodation includes three meals a day.","residential","سكني","AB p.65 C2"),
+I("The rooms are very (comfort) ____ and have a desk and a bathroom.","comfortable","مريحة","AB p.65 C3"),
+I("There is also an (experience) ____ site manager available at all times.","experienced","ذو خبرة","AB p.65 C4"),
+I("Our (tailor) ____ lessons will help you learn quickly.","tailored","مفصَّلة حسب الحاجة","AB p.65 C5"),
+I("All our staff members are really (friend) ____ and will make you feel at home.","friendly","ودودون","AB p.65 C6")
+]);
+S("revA","One word in each gap · Revision A","كلمة واحدة في كل فراغ",[
+I("I’m hungry. Let’s have lunch in the college ____.","canteen","مقصف","AB p.70 A1"),
+I("You’ll really enjoy studying there. All the ____ are really friendly and helpful.","teachers","المعلمون","AB p.70 A2"),
+I("Please fill in this application ____. Write your name here and the other information underneath.","form","استمارة","AB p.70 A3"),
+I("Our course is ____ for each student, so you learn only what you need.","tailored","مفصَّلة حسب الحاجة","AB p.70 A4"),
+I("I would like to go on a computer ____ to improve my skills.","course","دورة","AB p.70 A5"),
+I("I didn’t know what to do after leaving school, but one of my teachers gave me some very good ____.","advice","نصيحة","AB p.70 A6"),
+I("They didn’t know which class I should be in, so I did a test to find out what ____ my English was.","level","مستوى","AB p.70 A7"),
+I("I can’t get that job because I don’t have the right ____.","qualifications","مؤهلات","AB p.70 A8"),
+I("I want to go to ____ and get a Science degree.","university","الجامعة","AB p.70 A9"),
+I("I am interested in the environment. I would like a ____ in ecology.","career","مهنة","AB p.70 A10")
+]);
+
+/* ===== قطع الكتاب ===== */
+S("email","Email to a friend · Lesson 8 A","الرسالة الإلكترونية (Lesson 8)",[
+I("Dear ____,","Layla","","AB p.66 A1"),
+I("I was thinking of going for ____ weeks in (…).","three","","AB p.66 A2",{alt:["three weeks"]}),
+I("I was thinking of going for (…) weeks in ____.","summer","","AB p.66 A3"),
+I("Personally, I would prefer to be in ____ because (…), but, of course, I don’t mind if you have a strong opinion about where you would like to go.","a city","","AB p.66 A4"),
+I("Personally, I would prefer to be in (…) because ____, but, of course, I don’t mind if you have a strong opinion about where you would like to go.","there is so much more to do and places to visit","","AB p.66 A5"),
+I("There is also a choice of accommodation. We can either stay ____, or we can stay (…).","in a home","","AB p.66 A6"),
+I("There is also a choice of accommodation. We can either stay (…), or we can stay ____.","in a college","","AB p.66 A7"),
+I("Personally, I would prefer ____ because (…), but I am open to your suggestions.","at home","","AB p.66 A8"),
+I("Personally, I would prefer (…) because ____, but I am open to your suggestions.","we will have the opportunity to experience family life in the UK","","AB p.66 A9"),
+I("We will also need to take plenty of pocket money for shopping, ____ and souvenirs.","food / gifts","","AB p.66 A10",{alt:["food","gifts","food and gifts"]}),
+I("I definitely think it will be worth it even if it does cost a lot of money. We will learn ____ and visit some wonderful places.","the language","","AB p.66 A11"),
+I("Best wishes, ____","Halima","","AB p.66 A12")
+]);
+S("intQA","Conference interpreter: questions · Lesson 9 A","أسئلة قطعة المترجم الفوري",[
+I("Why do interpreters need to read about the subject beforehand?","to be familiar with the technical terms.","","AB p.68 A1"),
+I("What languages can Samira speak? How did she learn them?","Arabic and English; she was born in Britain, but both parents are from Iraq.","","AB p.68 A2"),
+I("How many students who start an interpreting course finish the course?","only 50%.","","AB p.68 A3",{alt:["only 50 per cent","only fifty per cent"]}),
+I("What does an interpreter’s salary depend on?","who they’re working for and how many interpreters are working.","","AB p.68 A4"),
+I("How did Samira translate the phrase ‘Akl il-inab habba habba’?","One step at a time.","","AB p.68 A5"),
+I("What does the text say about the Arabic language?","It is a language very much in demand.","","AB p.68 A6")
+]);
+S("intTF","Conference interpreter: true or false · Lesson 9 B","صح أو خطأ (المترجم الفوري)",[
+TF("A good interpreter follows the news and is well informed on many topics.","T","AB p.68 B1"),
+TF("Interpreters have to have a degree before they do an interpreting diploma.","T","AB p.68 B2"),
+TF("It is very easy to get a place on an interpreting course.","F","AB p.68 B3"),
+TF("Interpreters must have three active languages.","F","AB p.68 B4"),
+TF("Conference interpreters must translate each word literally.","F","AB p.68 B5")
+]);
+S("intC","Conference interpreter: words from the box · Lesson 9 C","إكمال من الصندوق (المترجم الفوري)",[
+I("To be an interpreter, you should do a degree in a language and then do a ____ course in interpreting.","postgraduate","دراسات عليا","AB p.68 C1"),
+I("Interpreters often work in pairs because it is less ____.","stressful","مُجهِد","AB p.68 C2"),
+I("Interpreters don’t use the ____ of a word or phrase if it won’t make sense to the listeners.","literal translation","الترجمة الحرفية","AB p.69 C3"),
+I("Most ____ interpreters work freelance so they can choose their clients.","conference","المؤتمرات","AB p.69 C4"),
+I("You need to read about the topic of the event so that you know the ____ of the field.","technical terms","المصطلحات التقنية","AB p.69 C5"),
+I("You don’t need to come from an international family to be an interpreter, as long as you have a ____ in interpreting.","diploma","دبلوم","AB p.69 C6")
+],"conference · diploma · literal translation · postgraduate · stressful · technical terms");
+S("intD","Conference interpreter: find words · Lesson 9 D","كلمات بمعنى (المترجم الفوري)",[
+I("yearly = ____","annual","سنوي","AB p.69 D1"),
+I("things you put over your ears to listen privately = ____","headphones","سماعات الرأس","AB p.69 D2"),
+I("the box-like room where interpreters work = ____","booth","كابينة الترجمة","AB p.69 D3"),
+I("in a difficult situation = ____","under pressure","تحت الضغط","AB p.69 D4"),
+I("give an idea of the meaning = ____","convey the sense","نقل بالمعنى","AB p.69 D5"),
+I("wanted and needed = ____","in demand","مطلوب","AB p.69 D6"),
+I("unemployed = ____","out of a job","عاطل عن العمل","AB p.69 D7")
+]);
+S("intE","Conference interpreter: use the words · Lesson 9 E","جمل بكلمات القطعة (المترجم الفوري)",[
+I("Skilled nurses and doctors are always ____ at hospitals.","in demand","","AB p.69 E1"),
+I("The production team was ____ to finish the project before the deadline so that the books could be printed.","under pressure","","AB p.69 E2"),
+I("I am on ____ leave at the moment, and I will come back at the end of the month.","annual","","AB p.69 E3"),
+I("After the company closed down, many employees found themselves ____.","out of a job","","AB p.69 E4"),
+I("I always have my ____ when I am on public transport, so I can listen to music without disturbing other people.","headphones","","AB p.69 E5")
+]);
+
+/* ===== اختبار الوحدة (Test) ===== */
+S("tA","Test A: complete with a word from the box","أ: إكمال من الصندوق",[
+I("Salwa works with the director of the company. She writes all his letters and answers the telephone. She is his ____.","secretary","سكرتيرة","AB p.72 A1"),
+I("Captain Yousouf has been a ____ for ten years now. At the moment, he flies planes from Europe to the Gulf.","pilot","طيّار","AB p.72 A2"),
+I("Jameel nearly drowned at the beach yesterday. Luckily, the ____ saw him and rescued him.","lifeguard","حارس السباحة","AB p.72 A3"),
+I("‘Who designed that amazing building?’ ‘My uncle. He’s a famous ____, you know.’","architect","مهندس معماري","AB p.72 A4"),
+I("My sister is a ____. She takes tourists sightseeing in London every day.","tour guide","مرشدة سياحية","AB p.72 A5"),
+I("Have you read the article about dhows in this magazine? It’s by my aunt, who is a ____.","journalist","صحفية","AB p.72 A6")
+],"architect · engineer · flight attendant · journalist · lawyer · lifeguard · pilot · plumber · secretary · surgeon · tour guide");
+S("tB","Test B: the first and last letters are given","ب: الحرف الأول والأخير معطى",[
+I("I’d like to work in information t____y in the future, like a computer programmer, for example.","technology","تكنولوجيا","AB p.72 B1"),
+I("Samira is now doing scientific r____h in her area at university.","research","بحث","AB p.72 B2"),
+I("Our English teachers are h____y qualified and experienced.","highly","بدرجة عالية","AB p.72 B3"),
+I("I’m sure you will find that the accommodation suits your n____s perfectly.","needs","احتياجاتك","AB p.72 B4"),
+I("The school also offers an on-site c____n, where you can buy sandwiches and drinks.","canteen","مقصف","AB p.72 B5"),
+I("To study at our school, simply fill out our a____n form, and we’ll be in touch.","application","طلب التقديم","AB p.72 B6"),
+I("I failed my driving test because I exceeded the speed l____t – twice!","limit","حدّ السرعة","AB p.72 B7"),
+I("My cousin Basim speaks English so well that he works as a conference i____r.","interpreter","مترجم فوري","AB p.72 B8")
+]);
+
+</script>
+<script>window.SECICON={jobs:"👷",defs:"📖",accom:"📋",adj:"🔤",revA:"🧩",email:"✉️",intQA:"💬",intTF:"⚖️",intC:"🧩",intD:"📖",intE:"✍️",tA:"🅰️",tB:"🔡"};
+window.GROUPS=[
+{id:"book",c:"indigo",ic:"🔤",ar:"تمارين الكتاب",sub:"الوظائف · التعاريف · الاستمارة · الصفات · المراجعة",secs:["jobs","defs","accom","adj","revA"],open:1,tip:{t:"طريقة الحفظ",b:["اربط كل وظيفة بعملها: اقرأ العمل واكتب الوظيفة من ذاكرتك.","تعريف الوظيفة دائماً يبدأ بـ is someone who، احفظه كقالب واحد.","الصفات: qualified و residential و comfortable و experienced و tailored و friendly."],chips:["architect · cameraman · engineer · flight attendant · journalist · lawyer","lifeguard · pilot · plumber · surgeon · secretary · tour guide","nurse · fashion designer · hotel manager · salesperson · TV presenter · marketing manager · cartoonist"]}},
+{id:"reading",c:"teal",ic:"📰",ar:"قطع الكتاب",sub:"الرسالة الإلكترونية · المترجم الفوري",secs:["email","intQA","intTF","intC","intD","intE"],tip:{t:"طريقة الحفظ",b:["الرسالة: احفظ الترتيب (الأسابيع، الموسم، المكان، السكن، السعر، التعلم).","المترجم الفوري: احفظ الجواب جملة كاملة، وركّز على الكلمات الست في القسم C.","كلمات القطعة: annual و headphones و booth و under pressure و in demand و out of a job."],chips:["technical terms","literal translation","postgraduate","diploma","conference","stressful","convey the sense"]}},
+{id:"test",c:"violet",ic:"📝",ar:"اختبار الوحدة",sub:"صفحة Test من الكتاب · المفردات",secs:["tA","tB"],tip:{t:"طريقة الحفظ",b:["هذي صفحة Test في نهاية الوحدة، وقسم المفردات منها.","في القسم ب اكتب الكلمة كاملة، والحرف الأول والأخير يساعدونك."],chips:["technology","research","highly","needs","canteen","application","limit","interpreter"]}}
+];
+
+</script>
+<script>(function(){
+var app=document.getElementById('app');
+try{if(window.top!==window.self)document.documentElement.className+=' emb'}catch(e){}
+var KEY='unit3-recall-v1';
+var store={};
+try{store=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){store={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
+var opt={star:false,shuffle:true};
+var curTab='';try{curTab=localStorage.getItem(KEY+'-tab')||''}catch(e){}
+var openG={};try{openG=JSON.parse(localStorage.getItem(KEY+'-open')||'{}')||{}}catch(e){openG={}}
+var S=null; // quiz session
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function T(s){return esc(s).replace(/[A-Za-z][A-Za-z' -]*[A-Za-z]/g,'<bdi dir="ltr">$&</bdi>')}
+function norm(s){return String(s).toLowerCase().replace(/[\u2019\u2018`\u00b4]/g,"'").replace(/[\u201c\u201d]/g,'"').replace(/\s+/g,' ').trim().replace(/[.!?]+$/,'').trim()}
+function letters(s){return norm(s).replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim()}
+function accepted(it){return [it.a].concat(it.alt||[])}
+function grade(it,v){
+  var n=norm(v),l=letters(v);if(!n)return 0;
+  var A=accepted(it),i;
+  for(i=0;i<A.length;i++){if(norm(A[i])===n)return 2}
+  for(i=0;i<A.length;i++){if(letters(A[i])===l)return 1}
+  return 0}
+function key(sec,i){return sec.id+'-'+i}
+function items(sec){return sec.items.map(function(it,i){return{it:it,sec:sec,k:key(sec,i)}})}
+function pool(secs){var o=[];secs.forEach(function(s){o=o.concat(items(s))});if(opt.star)o=o.filter(function(x){return x.it.s});return o}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function qhtml(it){return esc(it.q).replace(/____/g,'<span class="blank"></span>')}
+function missed(){var o=[];EX.forEach(function(s){items(s).forEach(function(x){if(store[x.k]===0)o.push(x)})});return o}
+function stats(sec){var d=0,m=0;items(sec).forEach(function(x){if(store[x.k]===1)d++;else if(store[x.k]===0)m++});return{d:d,m:m}}
+function gOf(sec){var r=GROUPS[0];GROUPS.forEach(function(g){if(g.secs.indexOf(sec.id)>-1)r=g});return r}
+function gStat(g){var n=0,d=0;EX.forEach(function(s){if(g.secs.indexOf(s.id)>-1){n+=s.items.length;d+=stats(s).d}});return{n:n,d:d,p:n?Math.round(d/n*100):0}}
+function kind(it){return it.t?'tf':it.o?'opt':it.a.length>40?'long':'text'}
+function home(){
+  S=null;
+  var mc=missed().length,byId={};EX.forEach(function(s){byId[s.id]=s});
+  var EMB=false;try{EMB=window.top!==window.self}catch(x){EMB=true}
+  var h=EMB?'':'<h1>إنكليزي يونت 3</h1><p class="sub">الأسئلة من الكتاب بنصه. اكتب الجواب بالإملاء الصحيح.</p>';
+  var HS=EX.some(function(s){return s.items.some(function(x){return x.s})});
+  h+='<div class="bar">'+(HS?'<button class="chip star" id="oStar" aria-pressed="'+opt.star+'">★ الوزاري فقط</button>':'')+
+     '<button class="chip" id="oShuf" aria-pressed="'+opt.shuffle+'">ترتيب عشوائي</button>'+
+     '<button class="solid" id="allQ">اختبار كل الأقسام</button>'+
+     '<button id="miss"'+(mc?'':' disabled')+'>أخطائي ('+mc+')</button></div>';
+  var cur=GROUPS.filter(function(g){return g.id===curTab})[0]||GROUPS[0];
+  var T0=0,D0=0;GROUPS.forEach(function(g){var z=gStat(g);T0+=z.n;D0+=z.d});
+  h+='<div class="sum"><div><b>'+D0+'</b> من '+T0+' سؤال أجبته صح</div><div class="prog"><i style="width:'+(T0?Math.round(D0/T0*100):0)+'%"></i></div></div>';
+  h+='<div class="tabs" role="tablist">'+GROUPS.map(function(g){var z=gStat(g);return'<button class="tab g-'+g.c+'" role="tab" data-t="'+g.id+'" aria-selected="'+(g===cur)+'"><span>'+g.ic+'</span> '+T(g.ar)+(z.p?'<em class="pc">'+z.p+'%</em>':'')+'</button>'}).join('')+'</div>';
+  (function(g){
+    var secs=g.secs.map(function(id){return byId[id]}).filter(Boolean),n=0,d=0;
+    secs.forEach(function(s){n+=s.items.length;d+=stats(s).d});
+    var pc=n?Math.round(d/n*100):0;
+    h+='<div class="grp g-'+g.c+'" role="tabpanel"><div class="ghd"><span class="gi">'+g.ic+'</span>'+
+       '<span class="gt"><b>'+T(g.ar)+'</b><small>'+T(g.sub)+' · '+n+' سؤال</small></span>'+
+       '<span class="ring" style="--p:'+pc+'"><b>'+pc+'%</b></span></div><div class="gb">';
+    h+='<div class="tip"><b>💡 '+esc(g.tip.t)+'</b><ul>'+g.tip.b.map(function(x){return'<li>'+T(x)+'</li>'}).join('')+'</ul>';
+    if(g.tip.chips)h+='<div class="chips">'+g.tip.chips.map(function(c){return'<span class="cp en">'+esc(c)+'</span>'}).join('')+'</div>';
+    h+='</div><div class="grid">';
+    secs.forEach(function(s){
+      var si=EX.indexOf(s),sn=s.items.length,st=s.items.filter(function(x){return x.s}).length,z=stats(s);
+      h+='<div class="sec"><h2><span class="si">'+(SECICON[s.id]||'')+'</span><span class="stt">'+T(s.ar)+'</span></h2><div class="meta en">'+esc(s.en)+'</div>'+
+         '<div class="meta">'+sn+' سؤال'+(st?' · <span class="st">★ '+st+'</span>':'')+'</div>'+
+         '<div class="prog"><i style="width:'+Math.round(z.d/sn*100)+'%"></i></div>'+
+         '<div class="meta">حفظت '+z.d+' · أخطأت '+z.m+'</div>'+
+         '<div class="row"><button class="solid" data-q="'+si+'">اختبار</button><button class="ghost" data-s="'+si+'">حفظ</button></div></div>';
+    });
+    h+='</div></div></div>';
+  })(cur);
+  app.innerHTML=h;
+  var os=document.getElementById('oStar');if(os)os.onclick=function(){opt.star=!opt.star;home()};
+  document.getElementById('oShuf').onclick=function(){opt.shuffle=!opt.shuffle;home()};
+  document.getElementById('allQ').onclick=function(){start(pool(EX),'كل الأقسام')};
+  document.getElementById('miss').onclick=function(){start(missed(),'أخطائي')};
+  app.querySelectorAll('[data-q]').forEach(function(b){b.onclick=function(){var s=EX[+b.dataset.q];start(pool([s]),s.ar)}});
+  app.querySelectorAll('[data-s]').forEach(function(b){b.onclick=function(){study(EX[+b.dataset.s])}});
+  var at=app.querySelector('.tab[aria-selected="true"]');if(at&&at.scrollIntoView)at.scrollIntoView({inline:'center',block:'nearest'});
+  app.querySelectorAll('[data-t]').forEach(function(b){b.onclick=function(){curTab=b.dataset.t;try{localStorage.setItem(KEY+'-tab',curTab)}catch(e){}home()}});
+  window.scrollTo(0,0)}
+function start(deck,title){
+  if(!deck.length){alert_(title);return}
+  S={deck:opt.shuffle?shuffle(deck):deck,i:0,ok:0,bad:[],title:title,done:false};
+  quiz()}
+function alert_(t){app.innerHTML='<div class="card"><b>لا توجد أسئلة هنا بعد.</b><p class="hint">'+(opt.star?'جرّب إيقاف فلتر ★ الوزاري.':'')+'</p><button class="solid" id="bk">رجوع</button></div>';document.getElementById('bk').onclick=home}
+function quiz(){
+  if(S.i>=S.deck.length)return results();
+  var x=S.deck[S.i],it=x.it,sec=x.sec,kd=kind(it);
+  var h='<div class="qz g-'+gOf(sec).c+'"><div class="top"><button class="ghost" id="back">رجوع</button><div class="t">'+T(S.title)+'</div><div class="hint"><bdi dir="ltr">'+(S.i+1)+' / '+S.deck.length+'</bdi></div></div>';
+  h+='<div class="prog" style="margin-bottom:14px"><i style="width:'+Math.round(S.i/S.deck.length*100)+'%"></i></div>';
+  h+='<div class="card"><div class="tag"><span class="en">'+esc(it.p||'')+'</span>'+(it.s?'<span class="badge">★ وزاري</span>':'')+'</div>';
+  var bx=it.box||sec.box;if(bx&&kd!=='opt')h+='<div class="box">'+esc(bx)+'</div>';
+  h+='<div class="q">'+qhtml(it)+'</div>';
+  if(kd==='tf')h+='<div class="tfb"><button data-v="T">T · صح</button><button data-v="F">F · خطأ</button></div>';
+  else if(kd==='opt'){h+='<div class="opts">'+it.o.map(function(o,i){return'<button data-o="'+i+'">'+esc(o)+'</button>'}).join('')+'</div>'}
+  else{
+    h+=(kd==='long'?'<textarea id="ans" rows="3"':'<input id="ans" type="text"')+' autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="اكتب الجواب"'+(kd==='long'?'></textarea>':'>');
+    h+='<div class="row"><button class="solid" id="chk">تحقق</button>'+(it.ar?'<button class="ghost" id="hnt">تلميح بالعربي</button>':'')+'<button class="ghost" id="shw">أظهر الجواب</button></div><div class="hint" id="hbox"></div>'}
+  h+='<div id="fb"></div></div></div>';
+  app.innerHTML=h;
+  document.getElementById('back').onclick=home;
+  var done=false;
+  function finish(ok,you,ans,note){
+    if(done)return;done=true;
+    store[x.k]=ok?1:0;save();
+    if(ok)S.ok++;else S.bad.push(x);
+    var f='<div class="fb '+(ok?'ok':'no')+'"><b class="h">'+(ok?'صح ✓':'غلط ✗')+'</b>';
+    if(!ok&&you)f+='<div class="you">إجابتك: <bdi>'+esc(you)+'</bdi></div>';
+    f+='<div class="ans">'+esc(ans)+'</div>';
+    if(note)f+='<div class="hint en">'+esc(note)+'</div>';
+    if(it.ar)f+='<div class="hint">'+esc(it.ar)+'</div>';
+    f+='</div><div class="row">'+(!ok&&kd!=='tf'&&kd!=='opt'?'<button class="ghost" id="ovr">اعتبرها صحيحة</button>':'')+'<button class="solid" id="nx">التالي</button></div>';
+    document.getElementById('fb').innerHTML=f;
+    var nx=document.getElementById('nx');nx.focus();nx.onclick=function(){S.i++;quiz()};
+    var ov=document.getElementById('ovr');
+    if(ov)ov.onclick=function(){S.bad=S.bad.filter(function(b){return b!==x});S.ok++;store[x.k]=1;save();document.querySelector('.fb').className='fb ok';document.querySelector('.fb .h').textContent='صح ✓ (حسبتها لك)';ov.remove()}}
+  if(kd==='tf')app.querySelectorAll('[data-v]').forEach(function(b){b.onclick=function(){var ok=b.dataset.v===it.a;finish(ok,b.dataset.v,it.a==='T'?'T · صح':'F · خطأ',it.n)}});
+  else if(kd==='opt')app.querySelectorAll('[data-o]').forEach(function(b){b.onclick=function(){
+    var v=it.o[+b.dataset.o],ok=v===it.a;
+    app.querySelectorAll('[data-o]').forEach(function(c){if(it.o[+c.dataset.o]===it.a)c.classList.add('right');c.disabled=true});
+    if(!ok)b.classList.add('wrong');
+    finish(ok,v,it.a)}});
+  else{
+    var inp=document.getElementById('ans');inp.focus();
+    function check(){var v=inp.value;if(!v.trim())return;var g=grade(it,v);
+      finish(g>0,v,it.a,g===1?'الحروف صحيحة، راجع علامات الترقيم: '+it.a:'')}
+    document.getElementById('chk').onclick=check;
+    inp.onkeydown=function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();check()}};
+    var hn=document.getElementById('hnt');if(hn)hn.onclick=function(){document.getElementById('hbox').textContent=it.ar};
+    document.getElementById('shw').onclick=function(){finish(false,inp.value,it.a)}}
+  window.scrollTo(0,0)}
+function results(){
+  var n=S.deck.length,p=Math.round(S.ok/n*100);
+  var msg=p>=90?'ممتاز 🎉':p>=70?'جيد جداً 👏':p>=50?'جيد، أعد الأخطاء':'كمّل، التكرار يثبّت الحفظ';
+  var h='<div class="qz"><div class="card res"><div class="tag">'+T(S.title)+'</div><div class="rring" style="--p:'+p+'"><b>'+p+'%</b></div><p class="score"><bdi dir="ltr">'+S.ok+' / '+n+'</bdi></p><div class="msg">'+msg+'</div>'+
+    '<div class="row">'+(S.bad.length?'<button class="solid" id="rt">أعد الأخطاء ('+S.bad.length+')</button>':'')+'<button id="hm">القائمة</button></div></div></div>';
+  app.innerHTML=h;
+  var rt=document.getElementById('rt');if(rt)rt.onclick=function(){start(S.bad,'أخطاء هذه الجولة')};
+  document.getElementById('hm').onclick=home;window.scrollTo(0,0)}
+function study(sec){
+  var h='<div class="qz g-'+gOf(sec).c+'"><div class="top"><button class="ghost" id="back">رجوع</button><div class="t">'+T(sec.ar)+'</div></div>';
+  h+='<div class="bar"><button class="chip" id="cvr" aria-pressed="false">غطِّ كل الإجابات</button><span class="hint">وتحت كل سؤال زر لإخفاء جوابه أو إظهاره.</span></div>';
+  if(sec.box)h+='<div class="box" style="margin-bottom:12px">'+esc(sec.box)+'</div>';
+  h+='<div class="list" id="lst">';
+  sec.items.forEach(function(it){
+    if(opt.star&&!it.s)return;
+    var ans=it.t?(it.a==='T'?'T · صح':'F · خطأ')+(it.n?' — '+it.n:''):it.a;
+    h+='<div class="li">'+(it.box?'<div class="box">'+esc(it.box)+'</div>':'')+'<div class="pg en">'+esc(it.p||'')+(it.s?' · ★':'')+'</div><div class="q">'+qhtml(it)+'</div><div class="cv"><div class="a">'+esc(ans)+'</div>'+(it.ar?'<div class="ar">'+esc(it.ar)+'</div>':'')+'</div><button class="ghost tg" type="button">أخفِ الجواب</button></div>'});
+  app.innerHTML=h+'</div></div>';
+  document.getElementById('back').onclick=home;
+  var l=document.getElementById('lst'),b=document.getElementById('cvr');
+  function setLi(li,hide){li.classList.toggle('h',hide);li.querySelector('.tg').textContent=hide?'أظهر الجواب':'أخفِ الجواب'}
+  var all=false;
+  b.onclick=function(){all=!all;b.setAttribute('aria-pressed',all);b.textContent=all?'أظهر كل الإجابات':'غطِّ كل الإجابات';l.querySelectorAll('.li').forEach(function(li){setLi(li,all)})};
+  l.addEventListener('click',function(e){
+    var t=e.target.closest('.tg'),c=e.target.closest('.cv'),li=e.target.closest('.li');
+    if(t)setLi(li,!li.classList.contains('h'));
+    else if(c&&li.classList.contains('h'))setLi(li,false)});
+  window.scrollTo(0,0)}
+home();
+})();
+
+</script>
+
+
+</html>
