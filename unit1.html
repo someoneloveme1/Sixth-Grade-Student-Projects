@@ -597,8 +597,19 @@ S("model","How to Reduce the Number of Car Accidents · model text","نموذج 
 })();
 
 </script>
+<script>/* ===== الأهم: نسخ من أسئلة موجودة فقط، لا شيء جديد ===== */
+(function(){
+var ids=["tA","tB","tC","tD","prefix","link","phrasal","dtDef","mmfl","usedG"];
+var items=[];
+ids.forEach(function(id){var s=EX.filter(function(x){return x.id===id})[0];if(!s)return;
+ s.items.forEach(function(it){var o={};for(var k in it)o[k]=it[k];if(s.box&&!o.box)o.box=s.box;items.push(o)})});
+EX.unshift({id:"top",en:"Most important",ar:"الأهم",items:items});
+})();
+
+</script>
 <script>window.SECICON={pcB:"⏳",pcC:"✏️",pcD:"🛹",pcE:"🚗",used:"👵",usedB:"🔁",usedG:"🔂",comp:"⚖️",compC:"🆚",muchMany:"🧺",fewLittle:"🥤",mmfl:"🔢",quant:"📊",ing:"😴",ful:"🌈",edIng:"🎭",order:"🔀",essay:"🚗",model:"📝",sets:"🩺",l1c:"🤕",prefix:"➖",phrasal:"🔧",link:"🔗",amQA:"💬",amMC:"🎯",smoke:"🚭",dtLink:"🔗",dtMC:"🎯",dtGap:"🧩",dtDef:"📖",dtDlg:"🗣️",najQA:"💬",najMC:"🎯",najGap:"🧩",gloss:"🎩",pp1tf:"⚖️",pp1qa:"💬",pp1w:"🔠",pp1d:"✍️",pp2mc:"🎯",pp2tf:"⚖️",pp2w:"🔠",pp2d:"🧑‍🤝‍🧑",tA:"🅰️",tB:"➖",tC:"✏️",tD:"🔡"};
 window.GROUPS=[
+{id:"top",c:"gold",ic:"⭐",ar:"الأهم",sub:"أسئلة الاختبارات والتمارين الأكثر تكراراً بأنماط الامتحان",secs:["top"],open:1,tip:{t:"متى تستعمله",b:["إذا ضاق الوقت ابدأ بهذا القسم.","اختيار هذه الأسئلة من عندي حسب نمط الامتحانات، وكلها منسوخة من الكتاب بدون تغيير.","حلّه حتى تتجاوز 90% صح، ثم ارجع لباقي الأقسام."]}},
 {id:"book",c:"indigo",ic:"🔤",ar:"تمارين الكتاب",sub:"المجموعات · الصندوق · البادئات · الأفعال المركبة · كلمات الربط",secs:["sets","l1c","prefix","phrasal","link"],open:1,tip:{t:"طريقة الحفظ",b:["غطِّ الجواب واكتب الكلمة كاملة من ذاكرتك، القراءة وحدها لا تكفي.","المجموعات الأربع كما في الكتاب:","البادئات: im قبل m و p فقط، و il قبل l فقط، و ir قبل r فقط، و un تدخل قبل أي حرف."],chips:["Treatment: bandage · cream · medicine · plaster · pills","Joints: ankle · elbow · knee · shoulder · wrist","Verbs: breathe · cough · faint · sneeze · swallow","Inside and outside the body: blood · bones · heart · skin · stomach","give up · pick up · look after · carry on · turn off · find out"]}},
 {id:"grammar",c:"rust",ic:"📐",ar:"القواعد",sub:"الماضي المستمر · used to · المقارنة · much و many · البادئات · ed و ing",secs:["pcB","pcC","pcD","pcE","used","usedB","usedG","comp","compC","muchMany","fewLittle","mmfl","quant","ing","ful","edIng","order"],tip:{t:"طريقة الحفظ",b:["القواعد تحفظها أنت، وهذا القسم يدرّبك على تطبيقها بنفس جمل الكتاب.","ماضي مستمر + ماضي بسيط: الفعل الأطول was/were + ing، والأقصر ماضي بسيط. and في الغالب تربط فعلين وليس جملتين.","much وmany: many مع المعدود، much مع غير المعدود. a few للمعدود وa little لغير المعدود.","used to: في السؤال والنفي نحذف d (did you use to / didn’t use to)."],chips:["was + ing","used to","more … than","much / many","a few / a little"]}},
 {id:"reading",c:"teal",ic:"📰",ar:"قطع الكتاب",sub:"عمّار · التدخين · مقال الحمية · نجلاء",secs:["amQA","amMC","smoke","dtLink","dtMC","dtGap","dtDef","dtDlg","najQA","najMC","najGap"],tip:{t:"طريقة الحفظ",b:["احفظ الجواب جملة كاملة، وكثير منها يبدأ بـ Because.","كلمات الربط: اقرأ الجملة كلها وخمّن العبارة قبل أن تنظر إلى الصندوق.","انتبه للإملاء: exoskeleton و prostheses و diabetics و healthcare و determination."],chips:["Giving opinions: In my opinion · I feel that · Personally, I think · Generally speaking","Listing: Firstly · Let’s start with · Secondly · Next · In addition · Furthermore · Finally · Last but not least","Causes: One reason is that · Because of · This is caused by","Results: As a result · Consequently · Therefore"]}},
@@ -665,12 +676,12 @@ function home(){
     if(g.tip.chips)h+='<div class="chips">'+g.tip.chips.map(function(c){return'<span class="cp en">'+esc(c)+'</span>'}).join('')+'</div>';
     h+='</div><div class="grid">';
     secs.forEach(function(s){
-      var si=EX.indexOf(s),sn=s.items.length,st=s.items.filter(function(x){return x.s}).length,z=stats(s);
+      var si=EX.indexOf(s),pl=pool([s]),fo=firstOpen(pl),sn=s.items.length,st=s.items.filter(function(x){return x.s}).length,z=stats(s);
       h+='<div class="sec"><h2><span class="si">'+(SECICON[s.id]||'')+'</span><span class="stt">'+T(s.ar)+'</span></h2><div class="meta en">'+esc(s.en)+'</div>'+
          '<div class="meta">'+sn+' سؤال'+(st?' · <span class="st">★ '+st+'</span>':'')+'</div>'+
          '<div class="prog"><i style="width:'+Math.round(z.d/sn*100)+'%"></i></div>'+
          '<div class="meta">حفظت '+z.d+' · أخطأت '+z.m+'</div>'+
-         '<div class="row"><button class="solid" data-q="'+si+'">اختبار</button><button class="ghost" data-s="'+si+'">حفظ</button></div></div>';
+         '<div class="row">'+(fo>0&&fo<pl.length?'<button class="solid" data-r="'+si+'">كمّل من سؤال <bdi dir="ltr">'+(fo+1)+'</bdi></button><button class="ghost" data-q="'+si+'">من الأول</button>':'<button class="solid" data-q="'+si+'">اختبار</button>')+'<button class="ghost" data-s="'+si+'">حفظ</button></div></div>';
     });
     h+='</div></div></div>';
   })(cur);
@@ -680,13 +691,17 @@ function home(){
   document.getElementById('allQ').onclick=function(){start(pool(EX),'كل الأقسام')};
   document.getElementById('miss').onclick=function(){start(missed(),'أخطائي')};
   app.querySelectorAll('[data-q]').forEach(function(b){b.onclick=function(){var s=EX[+b.dataset.q];start(pool([s]),s.ar)}});
+  app.querySelectorAll('[data-r]').forEach(function(b){b.onclick=function(){var s=EX[+b.dataset.r];start(pool([s]),s.ar,true)}});
   app.querySelectorAll('[data-s]').forEach(function(b){b.onclick=function(){study(EX[+b.dataset.s])}});
   var at=app.querySelector('.tab[aria-selected="true"]');if(at&&at.scrollIntoView)at.scrollIntoView({inline:'center',block:'nearest'});
   app.querySelectorAll('[data-t]').forEach(function(b){b.onclick=function(){curTab=b.dataset.t;try{localStorage.setItem(KEY+'-tab',curTab)}catch(e){}home()}});
   window.scrollTo(0,0)}
-function start(deck,title){
+function firstOpen(deck){for(var i=0;i<deck.length;i++){if(store[deck[i].k]===undefined)return i}return deck.length}
+function start(deck,title,resume){
   if(!deck.length){alert_(title);return}
-  S={deck:opt.shuffle?shuffle(deck):deck,i:0,ok:0,bad:[],title:title,done:false};
+  var d=opt.shuffle&&!resume?shuffle(deck):deck,i=0,ok=0,bad=[];
+  if(resume){i=firstOpen(d);if(i>=d.length)i=0;for(var j=0;j<i;j++){if(store[d[j].k]===1)ok++;else bad.push(d[j])}}
+  S={deck:d,i:i,ok:ok,bad:bad,title:title,done:false};
   quiz()}
 function alert_(t){app.innerHTML='<div class="card"><b>لا توجد أسئلة هنا بعد.</b><p class="hint">'+(opt.star?'جرّب إيقاف فلتر ★ الوزاري.':'')+'</p><button class="solid" id="bk">رجوع</button></div>';document.getElementById('bk').onclick=home}
 function quiz(){

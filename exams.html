@@ -419,12 +419,12 @@ function home(){
     if(g.tip.chips)h+='<div class="chips">'+g.tip.chips.map(function(c){return'<span class="cp en">'+esc(c)+'</span>'}).join('')+'</div>';
     h+='</div><div class="grid">';
     secs.forEach(function(s){
-      var si=EX.indexOf(s),sn=s.items.length,st=s.items.filter(function(x){return x.s}).length,z=stats(s);
+      var si=EX.indexOf(s),pl=pool([s]),fo=firstOpen(pl),sn=s.items.length,st=s.items.filter(function(x){return x.s}).length,z=stats(s);
       h+='<div class="sec"><h2><span class="si">'+(SECICON[s.id]||'')+'</span><span class="stt">'+T(s.ar)+'</span></h2><div class="meta en">'+esc(s.en)+'</div>'+
          '<div class="meta">'+sn+' سؤال'+(st?' · <span class="st">★ '+st+'</span>':'')+'</div>'+
          '<div class="prog"><i style="width:'+Math.round(z.d/sn*100)+'%"></i></div>'+
          '<div class="meta">حفظت '+z.d+' · أخطأت '+z.m+'</div>'+
-         '<div class="row"><button class="solid" data-q="'+si+'">اختبار</button><button class="ghost" data-s="'+si+'">حفظ</button></div></div>';
+         '<div class="row">'+(fo>0&&fo<pl.length?'<button class="solid" data-r="'+si+'">كمّل من سؤال <bdi dir="ltr">'+(fo+1)+'</bdi></button><button class="ghost" data-q="'+si+'">من الأول</button>':'<button class="solid" data-q="'+si+'">اختبار</button>')+'<button class="ghost" data-s="'+si+'">حفظ</button></div></div>';
     });
     h+='</div></div></div>';
   })(cur);
@@ -434,13 +434,17 @@ function home(){
   document.getElementById('allQ').onclick=function(){start(pool(EX),'كل الأقسام')};
   document.getElementById('miss').onclick=function(){start(missed(),'أخطائي')};
   app.querySelectorAll('[data-q]').forEach(function(b){b.onclick=function(){var s=EX[+b.dataset.q];start(pool([s]),s.ar)}});
+  app.querySelectorAll('[data-r]').forEach(function(b){b.onclick=function(){var s=EX[+b.dataset.r];start(pool([s]),s.ar,true)}});
   app.querySelectorAll('[data-s]').forEach(function(b){b.onclick=function(){study(EX[+b.dataset.s])}});
   var at=app.querySelector('.tab[aria-selected="true"]');if(at&&at.scrollIntoView)at.scrollIntoView({inline:'center',block:'nearest'});
   app.querySelectorAll('[data-t]').forEach(function(b){b.onclick=function(){curTab=b.dataset.t;try{localStorage.setItem(KEY+'-tab',curTab)}catch(e){}home()}});
   window.scrollTo(0,0)}
-function start(deck,title){
+function firstOpen(deck){for(var i=0;i<deck.length;i++){if(store[deck[i].k]===undefined)return i}return deck.length}
+function start(deck,title,resume){
   if(!deck.length){alert_(title);return}
-  S={deck:opt.shuffle?shuffle(deck):deck,i:0,ok:0,bad:[],title:title,done:false};
+  var d=opt.shuffle&&!resume?shuffle(deck):deck,i=0,ok=0,bad=[];
+  if(resume){i=firstOpen(d);if(i>=d.length)i=0;for(var j=0;j<i;j++){if(store[d[j].k]===1)ok++;else bad.push(d[j])}}
+  S={deck:d,i:i,ok:ok,bad:bad,title:title,done:false};
   quiz()}
 function alert_(t){app.innerHTML='<div class="card"><b>لا توجد أسئلة هنا بعد.</b><p class="hint">'+(opt.star?'جرّب إيقاف فلتر ★ الوزاري.':'')+'</p><button class="solid" id="bk">رجوع</button></div>';document.getElementById('bk').onclick=home}
 function quiz(){
